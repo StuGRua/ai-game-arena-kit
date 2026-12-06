@@ -86,8 +86,8 @@ flowchart LR
         IMG["image-context\n历史多模态截图按需卸载\n控制视觉上下文开销"]
     end
 
-    subgraph Prompts["episodes/（提示词与公开数据）"]
-        P["玩家启动提示词\n工具 JSON Schema\n规则与 8 席结构化战报"]
+    subgraph Prompts["提示词与工具契约（episodes/*/prompts & data）"]
+        P["玩家启动提示词\n工具 JSON Schema\n构筑池与决策目录"]
     end
 
     subgraph Bridges["games/（游戏动作封装层）"]
