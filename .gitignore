@@ -25,3 +25,4 @@ BepInEx/
 *.mp4
 *.wav
 *.png
+!docs/architecture.png
