@@ -1,0 +1,30 @@
+{
+  "source_run": "batch-db34c8b1-d598-45a4-b28e-d4630ab96ee6",
+  "request": {
+    "o": "o40",
+    "target_id": "t_0217dad7b9c3",
+    "label": "床头柜",
+    "room": "Bedroom"
+  },
+  "failure": {
+    "method": "RoomEntryAvailability.CanTalk",
+    "exception": "System.NullReferenceException",
+    "navigation": "game_go_to",
+    "execution": "unknown",
+    "reason": "NATIVE_HOST_FAILED"
+  },
+  "snapshot": {
+    "pid": 48700,
+    "character_type": "TV",
+    "original_value": 1,
+    "get_room": null,
+    "data_present": true,
+    "giga_disabled": false,
+    "is_inited": true,
+    "dialog_callback_present": true,
+    "callback_owner_type": "Bedroom",
+    "owner_view_contains_character": true,
+    "owner_killed_collection_present": true
+  },
+  "boundary": "ReadProcessMemory of the still-paused failing process confirms fields and owner membership. Exception log has no argument address; TV is the initialized Bedroom character matching the failing navigation, not a captured exception argument. UI/pose details below are test stubs, not claimed runtime samples."
+}

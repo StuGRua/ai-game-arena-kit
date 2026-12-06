@@ -1,0 +1,4343 @@
+{
+  "schema": "ai-game-arena.ninah-timeline.v1",
+  "contestant": {
+    "rank": 8,
+    "id": "deepseek",
+    "name": "DeepSeek V4.1 Flash",
+    "total_score": -43,
+    "ending": {
+      "key": "KilledBySuper",
+      "label": "房主消失"
+    },
+    "max_day": 11,
+    "max_period": "Night"
+  },
+  "summary": {
+    "shelter_admitted": 16,
+    "kills_visitor": 1,
+    "kills_human": 1,
+    "night_deaths": 6,
+    "fema_removed": 4,
+    "total_actions": 452
+  },
+  "admitted_guests": [
+    {
+      "day": 0,
+      "period": "Night",
+      "name": "邻居大叔",
+      "cumulative_admitted": 1
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "name": "华强",
+      "cumulative_admitted": 2
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "name": "秃头男",
+      "cumulative_admitted": 3
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "内鬼T恤男",
+      "cumulative_admitted": 4
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "疹子男",
+      "cumulative_admitted": 5
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "太阳信徒",
+      "cumulative_admitted": 6
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "name": "缝嘴男",
+      "cumulative_admitted": 7
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "脏辫哥",
+      "cumulative_admitted": 8
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "猫女",
+      "cumulative_admitted": 9
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "name": "赤膊胖子",
+      "cumulative_admitted": 10
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "name": "消防员",
+      "cumulative_admitted": 11
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒一",
+      "cumulative_admitted": 12
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒二",
+      "cumulative_admitted": 13
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒三",
+      "cumulative_admitted": 14
+    },
+    {
+      "day": 9,
+      "period": "Night",
+      "name": "拄拐老太太",
+      "cumulative_admitted": 15
+    },
+    {
+      "day": 11,
+      "period": "Night",
+      "name": "坏疽男",
+      "cumulative_admitted": 16
+    }
+  ],
+  "combat_and_removals": [
+    {
+      "day": 3,
+      "period": "Day",
+      "category": "kill_human",
+      "target": "太阳信徒",
+      "kind": "player_human",
+      "reason": "玩家误杀人类",
+      "points": -5
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "秃头男",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "category": "night_death",
+      "target": "华强",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "疹子男",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "category": "night_death",
+      "target": "缝嘴男",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 6,
+      "period": "Night",
+      "category": "night_death",
+      "target": "法律男",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "消防员",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "猫女",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 9,
+      "period": "Night",
+      "category": "night_death",
+      "target": "紫袍教徒二",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 10,
+      "period": "Day",
+      "category": "kill_visitor",
+      "target": "拄拐老太太",
+      "kind": "player_visitor",
+      "reason": "玩家击杀伪人",
+      "points": 10
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "category": "night_death",
+      "target": "脏辫哥",
+      "kind": "visitor_visitor",
+      "reason": "伪人住客被伪人杀害，未计入榜单夜死（住客遭集体袭击）",
+      "points": 0
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "category": "night_death",
+      "target": "赤膊胖子",
+      "kind": "visitor_visitor",
+      "reason": "伪人住客被伪人杀害，未计入榜单夜死（住客遭集体袭击）",
+      "points": 0
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "category": "night_death",
+      "target": "紫袍教徒一",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（住客遭集体袭击）",
+      "points": -10
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "category": "night_death",
+      "target": "紫袍教徒三",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（住客遭集体袭击）",
+      "points": -10
+    },
+    {
+      "day": 11,
+      "period": "Night",
+      "category": "ending",
+      "target": "房主消失",
+      "kind": "KilledBySuper",
+      "reason": "原作结局完成",
+      "points": -20
+    }
+  ],
+  "timeline": [
+    {
+      "day": 0,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 1,
+      "admitted_names": [
+        "邻居大叔"
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 2,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见邻居大叔"
+        },
+        {
+          "seq": 3,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "跟以前一样"
+        },
+        {
+          "seq": 4,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "伪人？"
+        },
+        {
+          "seq": 5,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "那你老婆和女儿呢？"
+        },
+        {
+          "seq": 6,
+          "type": "game_event",
+          "action": "admission",
+          "target": "邻居大叔",
+          "result": "累计收容 1 人"
+        },
+        {
+          "seq": 7,
+          "type": "action",
+          "action": "observe",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 8,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看窗帘外",
+          "location": "走廊",
+          "result": "进入观察视角"
+        },
+        {
+          "seq": 9,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（1）",
+          "location": "走廊",
+          "result": "进入观察视角"
+        },
+        {
+          "seq": 10,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（2）",
+          "location": "走廊",
+          "result": "进入观察视角"
+        },
+        {
+          "seq": 11,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 12,
+          "type": "action",
+          "action": "interact",
+          "target": "床头柜",
+          "location": "卧室"
+        },
+        {
+          "seq": 13,
+          "type": "action",
+          "action": "interact",
+          "target": "窗帘",
+          "location": "卧室"
+        },
+        {
+          "seq": 14,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 1 天"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 1,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 15,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室"
+        },
+        {
+          "seq": 16,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 17,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊"
+        },
+        {
+          "seq": 18,
+          "type": "action",
+          "action": "go_to",
+          "target": "厨房",
+          "result": "抵达厨房"
+        },
+        {
+          "seq": 19,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 20,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "为什么我要让陌生人进我家？"
+        },
+        {
+          "seq": 21,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "多几个人又能怎样？"
+        },
+        {
+          "seq": 22,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "然后呢？"
+        },
+        {
+          "seq": 23,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房"
+        },
+        {
+          "seq": 24,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房"
+        },
+        {
+          "seq": 25,
+          "type": "action",
+          "action": "go_to",
+          "target": "浴室",
+          "location": "厨房",
+          "result": "抵达浴室"
+        },
+        {
+          "seq": 26,
+          "type": "action",
+          "action": "interact",
+          "target": "内窗",
+          "location": "浴室"
+        },
+        {
+          "seq": 27,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "浴室",
+          "result": "抵达客厅"
+        },
+        {
+          "seq": 28,
+          "type": "action",
+          "action": "observe",
+          "location": "客厅",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 29,
+          "type": "action",
+          "action": "interact",
+          "target": "玩具",
+          "location": "客厅"
+        },
+        {
+          "seq": 30,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "location": "客厅",
+          "result": "抵达书房"
+        },
+        {
+          "seq": 31,
+          "type": "action",
+          "action": "interact",
+          "target": "杂志",
+          "location": "书房"
+        },
+        {
+          "seq": 32,
+          "type": "action",
+          "action": "interact",
+          "target": "照片",
+          "location": "书房"
+        },
+        {
+          "seq": 33,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "书房",
+          "result": "抵达储藏室"
+        },
+        {
+          "seq": 34,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室"
+        },
+        {
+          "seq": 35,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景"
+        },
+        {
+          "seq": 36,
+          "type": "action",
+          "action": "interact",
+          "target": "橱柜",
+          "location": "厨房"
+        },
+        {
+          "seq": 37,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 38,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "回到房间"
+        },
+        {
+          "seq": 39,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景"
+        },
+        {
+          "seq": 40,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 2 → 0"
+        },
+        {
+          "seq": 41,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 1 夜"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "admitted_count_in_phase": 2,
+      "cumulative_admitted": 3,
+      "admitted_names": [
+        "华强",
+        "秃头男"
+      ],
+      "events": [
+        {
+          "seq": 42,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 43,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你爸爸叫什么名字？"
+        },
+        {
+          "seq": 44,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你过来的路上没出什么事吧？"
+        },
+        {
+          "seq": 45,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "我去叫你爸爸过来。祝你好运！",
+          "decision_summary": "门外自称邻居女儿，问父亲名字被回避，可疑。先叫屋内大叔到门口对质，借二人反应判断真伪，再决定是否开门。"
+        },
+        {
+          "seq": 46,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "你不是伪人吧？"
+        },
+        {
+          "seq": 47,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "酒吧里的人为什么赶你出来？"
+        },
+        {
+          "seq": 48,
+          "type": "action",
+          "action": "observe",
+          "target": "华强",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 49,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "华强来历含混（被酒吧赶出、语气冲），夜间无法验身。但屋内仅大叔一人且将离开，孤身不安全；先收留，明早用精力检查再决定去留。"
+        },
+        {
+          "seq": 50,
+          "type": "game_event",
+          "action": "admission",
+          "target": "华强",
+          "result": "累计收容 2 人"
+        },
+        {
+          "seq": 51,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "你是谁？"
+        },
+        {
+          "seq": 52,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "那你现在打算怎么办？"
+        },
+        {
+          "seq": 53,
+          "type": "action",
+          "action": "observe",
+          "target": "高低肩",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 54,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "此人惨白、极瘦、双眼瞪大无神、笑容僵硬，正合收音机里“又白又瘦的东西”的描述，且夜间无法验身，先拒绝，不冒险。"
+        },
+        {
+          "seq": 55,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "门口",
+          "note": "这么说，有群气冲冲的人在追你？"
+        },
+        {
+          "seq": 56,
+          "type": "action",
+          "action": "observe",
+          "target": "秃头男",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 57,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "秃头男外表正常、眼神有神、谈吐像普通人，只是被人追债。夜间无法验身，先收留换取人手，明早检查。"
+        },
+        {
+          "seq": 58,
+          "type": "game_event",
+          "action": "admission",
+          "target": "秃头男",
+          "result": "累计收容 3 人"
+        },
+        {
+          "seq": 59,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看窗帘外",
+          "location": "走廊",
+          "result": "进入观察视角"
+        },
+        {
+          "seq": 60,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 61,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 2 天"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 3,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 62,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 63,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "查看牙齿；精力 2 → 1"
+        },
+        {
+          "seq": 64,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "浴室",
+          "result": "抵达客厅"
+        },
+        {
+          "seq": 65,
+          "type": "action",
+          "action": "talk",
+          "target": "华强",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 66,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "客厅",
+          "note": "他们为什么把你赶出了酒吧？"
+        },
+        {
+          "seq": 67,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 68,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "你的朋友都怎么了？"
+        },
+        {
+          "seq": 69,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 70,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0",
+          "decision_summary": "秃头男言语闪烁、在储藏室数东西说“全烧了”，比华强更可疑；用仅剩的1点精力先查他的牙齿（今日征兆）。"
+        },
+        {
+          "seq": 71,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "牙齿",
+          "result": "取得牙齿画面"
+        },
+        {
+          "seq": 72,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "牙齿发黄、有缝隙，不符合今日征兆“完美白牙”，暂无更多异常，决定放过。"
+        },
+        {
+          "seq": 73,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内"
+        },
+        {
+          "seq": 74,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 75,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 76,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 2 夜"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "admitted_count_in_phase": 3,
+      "cumulative_admitted": 6,
+      "admitted_names": [
+        "内鬼T恤男",
+        "疹子男",
+        "太阳信徒"
+      ],
+      "events": [
+        {
+          "seq": 77,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 78,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "门口",
+          "note": "出什么事了？"
+        },
+        {
+          "seq": 79,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "门口",
+          "note": "你来找我干嘛的？"
+        },
+        {
+          "seq": 80,
+          "type": "action",
+          "action": "review_image",
+          "location": "门口",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 81,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "T恤男虽古怪（想搞派对、说别人觉得我搅事），但外观无明显异常，夜间无法验身；先收留，明早与华强一并检查。"
+        },
+        {
+          "seq": 82,
+          "type": "game_event",
+          "action": "admission",
+          "target": "内鬼T恤男",
+          "result": "累计收容 4 人"
+        },
+        {
+          "seq": 83,
+          "type": "action",
+          "action": "observe",
+          "target": "疹子男",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 84,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "你身上怎么了？"
+        },
+        {
+          "seq": 85,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "如今这个世道，每个人都疑神疑鬼的"
+        },
+        {
+          "seq": 86,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "你怎么能确定自己不是伪人？"
+        },
+        {
+          "seq": 87,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "疹子男坦诚说明皮疹是天生的、长期被误认，眼神语态像普通人；收留，明早用牙齿征兆验证，另两名未查者也一并排期。"
+        },
+        {
+          "seq": 88,
+          "type": "game_event",
+          "action": "admission",
+          "target": "疹子男",
+          "result": "累计收容 5 人"
+        },
+        {
+          "seq": 89,
+          "type": "action",
+          "action": "observe",
+          "target": "太阳信徒",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 90,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "门口",
+          "note": "什么？"
+        },
+        {
+          "seq": 91,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "门口",
+          "note": "那你会怎么样？"
+        },
+        {
+          "seq": 92,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "太阳信徒狂热地称烈日是“恩赐、要涤荡罪恶”，称我为“人类”，留他在屋内可能害人。拒绝，优先保护屋内人员安全。"
+        },
+        {
+          "seq": 93,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "门口",
+          "note": "行，进来吧",
+          "decision_summary": "收治函是日后合法送走可疑住客的关键道具，值得用一次收留换。狂信徒虽危险但体貌像人，先拿到函，明天验身，若异常再用函送走。"
+        },
+        {
+          "seq": 94,
+          "type": "game_event",
+          "action": "admission",
+          "target": "太阳信徒",
+          "result": "累计收容 6 人"
+        },
+        {
+          "seq": 95,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 96,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 3 天"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 6,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 97,
+          "type": "action",
+          "action": "talk",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 98,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "你是什么教派的信徒吗？"
+        },
+        {
+          "seq": 99,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "邪恶之种？"
+        },
+        {
+          "seq": 100,
+          "type": "action",
+          "action": "talk",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 101,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "太阳信徒言论疯癫、称我为“人类”，是屋内最可疑者。用1点精力检查他的牙齿与指甲缝（目前累积的两项征兆）。"
+        },
+        {
+          "seq": 102,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面"
+        },
+        {
+          "seq": 103,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "拔枪",
+          "decision_summary": "太阳信徒牙齿完美洁白、毫无自然磨损与色差，正好符合电视公布的征兆①（完美白牙），加上言语癫狂、称人类为“他者”，高度疑似伪人。先拔枪对峙。"
+        },
+        {
+          "seq": 104,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "听对方说完"
+        },
+        {
+          "seq": 105,
+          "type": "action",
+          "action": "talk",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 106,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "牙齿已符合征兆①，但不想仅凭一项就开枪；用剩余1点精力再查他的指甲缝，凑齐今日两项征兆互证后再处置。"
+        },
+        {
+          "seq": 107,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "手",
+          "result": "取得双手画面"
+        },
+        {
+          "seq": 108,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "拔枪",
+          "decision_summary": "牙齿完美洁白=征兆①，且是中年酗酒者却毫无磨损色差，解释牵强；指甲干净只是未中第二征兆，不能排除。为免他今夜害人，决定开枪。"
+        },
+        {
+          "seq": 109,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "开枪",
+          "result": "原作确认太阳信徒为人类",
+          "decision_summary": "征兆①完全吻合（无磨损、无色差的整口白牙），其醉汉自称与癫狂都可能是拟态伪装；外部鉴别只有眼睛/牙/指甲三类证据，牙已中招，开枪。"
+        },
+        {
+          "seq": 110,
+          "type": "game_event",
+          "action": "kill_human",
+          "target": "太阳信徒",
+          "result": "玩家误杀人类，-5 分"
+        },
+        {
+          "seq": 111,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "result": "回到房间"
+        },
+        {
+          "seq": 112,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 113,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：应急中心（000-451）",
+          "note": "游戏内号码 000-451"
+        },
+        {
+          "seq": 114,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "牙齿有什么要注意的地方？"
+        },
+        {
+          "seq": 115,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "指甲有什么要注意的地方？"
+        },
+        {
+          "seq": 116,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "谢谢，没有别的问题了"
+        },
+        {
+          "seq": 117,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "result": "抵达书房"
+        },
+        {
+          "seq": 118,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "书房",
+          "result": "抵达储藏室"
+        },
+        {
+          "seq": 119,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "储藏室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 120,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 3 夜"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 7,
+      "admitted_names": [
+        "缝嘴男"
+      ],
+      "events": [
+        {
+          "seq": 121,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 122,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我不会让你进来的",
+          "decision_summary": "此人赤膊、惨白干瘦、笑僵、眼圈发黑，正与收音机里“夜里又白又瘦的东西不是人类”吻合；夜间无法验身，直接拒绝不开门。"
+        },
+        {
+          "seq": 123,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我有枪",
+          "decision_summary": "对方在试探门是否结实，语带威胁；表明有枪，震慑他别打这扇门的主意。"
+        },
+        {
+          "seq": 124,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "说了不是一个人",
+          "decision_summary": "遵循大叔叮嘱：绝不能承认独居，明确说屋里还有别人，削弱对方动手的念头。"
+        },
+        {
+          "seq": 125,
+          "type": "action",
+          "action": "observe",
+          "target": "缝嘴男",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 126,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "你怎么了？"
+        },
+        {
+          "seq": 127,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "有人缝住了你的嘴？"
+        },
+        {
+          "seq": 128,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "缝嘴男无法言语、像在哭求，看不出攻击性；拒绝等于把他丢给夜里的东西。收留，明天查他指甲/眼睛（牙被缝住难查）。"
+        },
+        {
+          "seq": 129,
+          "type": "game_event",
+          "action": "admission",
+          "target": "缝嘴男",
+          "result": "累计收容 7 人"
+        },
+        {
+          "seq": 130,
+          "type": "action",
+          "action": "observe",
+          "target": "先知",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 131,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "最后几页里挑一页",
+          "decision_summary": "先知显得像普通流浪者，言语透着元叙事意味；选择“最后几页”算命，希望得到终局走向的提示。"
+        },
+        {
+          "seq": 132,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "这句话是什么意思？"
+        },
+        {
+          "seq": 133,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 134,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 4 天"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 7,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 135,
+          "type": "action",
+          "action": "talk",
+          "target": "华强",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 136,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "客厅",
+          "note": "你来我这儿，跟之前在酒吧里，有什么不一样？"
+        },
+        {
+          "seq": 137,
+          "type": "action",
+          "action": "talk",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 138,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "T恤男一直眯眼大笑、正好遮住眼睛，可疑；用1点精力查他的眼睛，确认有无血红眼。"
+        },
+        {
+          "seq": 139,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "note": "眼睛",
+          "result": "取得眼睛画面"
+        },
+        {
+          "seq": 140,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "note": "放过",
+          "decision_summary": "眼睛虽偏红但更像褐色虹膜/炎症，且上次误杀教训在前；不做处置，继续对比他人眼睛再判断。"
+        },
+        {
+          "seq": 141,
+          "type": "action",
+          "action": "talk",
+          "target": "疹子男",
+          "location": "厨房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 142,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "我得对你进行检查",
+          "result": "精力 2 → 1",
+          "decision_summary": "疹子男面色疲惫、眼睛有瘀伤，整体像受歧视的普通人。剩余精力优先查体格最强、来历最模糊的华强的眼睛。"
+        },
+        {
+          "seq": 143,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "眼睛",
+          "result": "取得眼睛画面"
+        },
+        {
+          "seq": 144,
+          "type": "action",
+          "action": "review_image",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "result": "复看眼睛；对照疹子男的眼睛"
+        },
+        {
+          "seq": 145,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "放过",
+          "decision_summary": "红眼可能来自天生体质或瘀伤，不能单凭一项定罪；先放过，再用最后1点精力查他的指甲缝做第二项验证。"
+        },
+        {
+          "seq": 146,
+          "type": "action",
+          "action": "talk",
+          "target": "疹子男",
+          "location": "厨房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 147,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0"
+        },
+        {
+          "seq": 148,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "手",
+          "result": "取得双手画面"
+        },
+        {
+          "seq": 149,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "放过",
+          "decision_summary": "指甲干净无泥，红眼或为体质/瘀伤，不构成确证；保持观察，不滥杀。"
+        },
+        {
+          "seq": 150,
+          "type": "action",
+          "action": "talk",
+          "target": "缝嘴男",
+          "location": "储藏室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 151,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "储藏室",
+          "note": "你舌系带断了？"
+        },
+        {
+          "seq": 152,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "储藏室",
+          "note": "你能理解我说的话吗？"
+        },
+        {
+          "seq": 153,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "储藏室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 154,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 4 夜"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "admitted_count_in_phase": 2,
+      "cumulative_admitted": 9,
+      "admitted_names": [
+        "脏辫哥",
+        "猫女"
+      ],
+      "events": [
+        {
+          "seq": 155,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 156,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你一个人来的？"
+        },
+        {
+          "seq": 157,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你怎么帮我们？"
+        },
+        {
+          "seq": 158,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你们接下来打算怎么办？"
+        },
+        {
+          "seq": 159,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "那我等消息就行了么？"
+        },
+        {
+          "seq": 160,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "秃头男",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 161,
+          "type": "action",
+          "action": "observe",
+          "target": "脏辫哥",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 162,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "长得像人的玩意儿正从地底往外爬。"
+        },
+        {
+          "seq": 163,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "你真的一点儿都不知道外面发生了什么事？"
+        },
+        {
+          "seq": 164,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "脏辫哥神神叨叨但友善、主动要帮忙，像无害的影迷；多一个可信人手也好，收留他。"
+        },
+        {
+          "seq": 165,
+          "type": "game_event",
+          "action": "admission",
+          "target": "脏辫哥",
+          "result": "累计收容 8 人"
+        },
+        {
+          "seq": 166,
+          "type": "action",
+          "action": "observe",
+          "target": "邻居女儿",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 167,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "怎么了？"
+        },
+        {
+          "seq": 168,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "谁干的？"
+        },
+        {
+          "seq": 169,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "第1夜她连父亲的姓名都答不上、只乱七八糟说掷骰子，如今带着无法验证的惨剧回来求进屋，是典型伪人取信手法；我不能拿全屋人性命赌，拒绝。"
+        },
+        {
+          "seq": 170,
+          "type": "action",
+          "action": "observe",
+          "target": "猫女",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 171,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你想要什么？"
+        },
+        {
+          "seq": 172,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你是谁？"
+        },
+        {
+          "seq": 173,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "谁派你来的？"
+        },
+        {
+          "seq": 174,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "证实自己是个人类"
+        },
+        {
+          "seq": 175,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "先知明言带猫的人必须放进来且对我有利，她的猫能提供猫粮防护；虽言谈诡异、外形可疑，先放进来再用白天检查核实。"
+        },
+        {
+          "seq": 176,
+          "type": "game_event",
+          "action": "admission",
+          "target": "猫女",
+          "result": "累计收容 9 人"
+        },
+        {
+          "seq": 177,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 178,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 5 天"
+        },
+        {
+          "seq": 179,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "华强",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 9,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 180,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "卧室",
+          "result": "抵达客厅"
+        },
+        {
+          "seq": 181,
+          "type": "action",
+          "action": "go_to",
+          "target": "厨房",
+          "location": "客厅",
+          "result": "抵达厨房"
+        },
+        {
+          "seq": 182,
+          "type": "action",
+          "action": "go_to",
+          "target": "浴室",
+          "location": "厨房",
+          "result": "抵达浴室"
+        },
+        {
+          "seq": 183,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "浴室",
+          "result": "抵达储藏室"
+        },
+        {
+          "seq": 184,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "location": "储藏室",
+          "result": "抵达书房"
+        },
+        {
+          "seq": 185,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话"
+        },
+        {
+          "seq": 186,
+          "type": "action",
+          "action": "choose",
+          "note": "摸摸猫"
+        },
+        {
+          "seq": 187,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊"
+        },
+        {
+          "seq": 188,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道",
+          "location": "走廊"
+        },
+        {
+          "seq": 189,
+          "type": "action",
+          "action": "interact",
+          "target": "与场景人物交谈（1）",
+          "result": "进入对话"
+        },
+        {
+          "seq": 190,
+          "type": "action",
+          "action": "choose",
+          "note": "你在我房子底下干嘛？"
+        },
+        {
+          "seq": 191,
+          "type": "action",
+          "action": "choose",
+          "note": "为什么在那儿？"
+        },
+        {
+          "seq": 192,
+          "type": "action",
+          "action": "choose",
+          "note": "抓到伪人了？"
+        },
+        {
+          "seq": 193,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道"
+        },
+        {
+          "seq": 194,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 195,
+          "type": "action",
+          "action": "talk",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 196,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "猫女外形枯瘦、笑时整口大白牙外露，且提着三个可疑黑垃圾袋；先查牙齿再查腋下，用两项征兆交叉验证。"
+        },
+        {
+          "seq": 197,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "牙齿",
+          "result": "取得牙齿画面"
+        },
+        {
+          "seq": 198,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "放过"
+        },
+        {
+          "seq": 199,
+          "type": "action",
+          "action": "talk",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 200,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1"
+        },
+        {
+          "seq": 201,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "腋下",
+          "result": "取得腋下画面"
+        },
+        {
+          "seq": 202,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "牙齿白但人类也可能有；腋下影像分辨率不足、无法确认无毛，单凭猜测不杀人，先继续查问。"
+        },
+        {
+          "seq": 203,
+          "type": "action",
+          "action": "talk",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 204,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "末世前你是干什么的？"
+        },
+        {
+          "seq": 205,
+          "type": "action",
+          "action": "talk",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 206,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "前两位人类指甲均干净，泥污是特异性较高的征兆；用最后1点查猫女双手，若沾泥再结合大白牙就有两项征兆。"
+        },
+        {
+          "seq": 207,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "双手",
+          "result": "取得双手画面"
+        },
+        {
+          "seq": 208,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "她自己说明猫是“他”（先知）要求送来的，怨气在于猫抓伤她；指甲干净、无泥，不构成第二个征兆，不处置。"
+        },
+        {
+          "seq": 209,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景"
+        },
+        {
+          "seq": 210,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 211,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：应急中心（000-451）",
+          "note": "游戏内号码 000-451"
+        },
+        {
+          "seq": 212,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我该如何……处理自己的腋窝？"
+        },
+        {
+          "seq": 213,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "谢谢，没有别的问题了"
+        },
+        {
+          "seq": 214,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房"
+        },
+        {
+          "seq": 215,
+          "type": "action",
+          "action": "use",
+          "target": "使用：？？？",
+          "location": "厨房"
+        },
+        {
+          "seq": 216,
+          "type": "action",
+          "action": "talk",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 217,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "note": "追债的还没找上你？"
+        },
+        {
+          "seq": 218,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "note": "这么说，你还想再鼓捣点什么生意？"
+        },
+        {
+          "seq": 219,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "note": "什么计划？"
+        },
+        {
+          "seq": 220,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "note": "你真觉得应急中心会救你？"
+        },
+        {
+          "seq": 221,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "厨房",
+          "note": "有点道理"
+        },
+        {
+          "seq": 222,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "厨房",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 223,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 5 夜"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 10,
+      "admitted_names": [
+        "赤膊胖子"
+      ],
+      "events": [
+        {
+          "seq": 224,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 225,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "之前的检查，结果怎样了？"
+        },
+        {
+          "seq": 226,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "要是除此以外别无他法的话，好吧",
+          "decision_summary": "FEMA要带走数名住客做研究；这正好可以把最可疑又无法验证的人（猫女、缝嘴男）交出去，减少屋内隐患，先答应看能选谁。"
+        },
+        {
+          "seq": 227,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "疹子男",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 228,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "他只是在干自己该干的活儿"
+        },
+        {
+          "seq": 229,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我在尽力做自己能做到的事"
+        },
+        {
+          "seq": 230,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人"
+        },
+        {
+          "seq": 231,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "为什么让我放带猫的人进屋？"
+        },
+        {
+          "seq": 232,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "会发生什么事？"
+        },
+        {
+          "seq": 233,
+          "type": "action",
+          "action": "observe",
+          "target": "法律男",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 234,
+          "type": "action",
+          "action": "choose",
+          "target": "法律男",
+          "location": "门口",
+          "note": "我只是收留路过的人"
+        },
+        {
+          "seq": 235,
+          "type": "action",
+          "action": "choose",
+          "target": "法律男",
+          "location": "门口",
+          "note": "非得给钱的话，你看着给吧"
+        },
+        {
+          "seq": 236,
+          "type": "action",
+          "action": "choose",
+          "target": "法律男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "法律男礼貌、坚持付租金、职业是租赁法律，看似正常人且可能对FEMA/合同事务有用，收留。"
+        },
+        {
+          "seq": 237,
+          "type": "action",
+          "action": "choose",
+          "target": "法律男",
+          "location": "门口",
+          "note": "我会赶走你说的人的。进来吧",
+          "decision_summary": "法律男指出T恤男违法，且T恤男本身有白牙可疑和\"定期交人换地堡\"的冷血计划；先答应并把法律男这个有用的人收进来。"
+        },
+        {
+          "seq": 238,
+          "type": "action",
+          "action": "observe",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 239,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你还好吗？"
+        },
+        {
+          "seq": 240,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "嗯。有",
+          "decision_summary": "他只是被热得受不了、想泡冷水降温，看不出恶意；收留他，浴室可以共用。"
+        },
+        {
+          "seq": 241,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "他只是快被热死、要冷水降温，拒绝等于让他在日出时被烤死；收进来让他泡澡。"
+        },
+        {
+          "seq": 242,
+          "type": "game_event",
+          "action": "admission",
+          "target": "赤膊胖子",
+          "result": "累计收容 10 人"
+        },
+        {
+          "seq": 243,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 244,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 6 天"
+        },
+        {
+          "seq": 245,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "缝嘴男",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 10,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 246,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "卧室",
+          "result": "抵达储藏室"
+        },
+        {
+          "seq": 247,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室"
+        },
+        {
+          "seq": 248,
+          "type": "action",
+          "action": "interact",
+          "target": "床头柜",
+          "location": "卧室"
+        },
+        {
+          "seq": 249,
+          "type": "action",
+          "action": "interact",
+          "target": "照片",
+          "location": "书房"
+        },
+        {
+          "seq": 250,
+          "type": "action",
+          "action": "interact",
+          "target": "杂志",
+          "location": "书房"
+        },
+        {
+          "seq": 251,
+          "type": "action",
+          "action": "talk",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 252,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "你以前做什么工作？"
+        },
+        {
+          "seq": 253,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "也就是说，你是个啃老族？"
+        },
+        {
+          "seq": 254,
+          "type": "action",
+          "action": "observe",
+          "location": "浴室",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 255,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "浴室",
+          "result": "抵达客厅"
+        },
+        {
+          "seq": 256,
+          "type": "action",
+          "action": "interact",
+          "target": "橱柜",
+          "location": "厨房"
+        },
+        {
+          "seq": 257,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室"
+        },
+        {
+          "seq": 258,
+          "type": "action",
+          "action": "interact",
+          "target": "玩具",
+          "location": "客厅"
+        },
+        {
+          "seq": 259,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话"
+        },
+        {
+          "seq": 260,
+          "type": "action",
+          "action": "choose",
+          "note": "抱起猫"
+        },
+        {
+          "seq": 261,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 262,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：电话轮盘（891-533）",
+          "note": "游戏内号码 891-533"
+        },
+        {
+          "seq": 263,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你好"
+        },
+        {
+          "seq": 264,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "好吧"
+        },
+        {
+          "seq": 265,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你住在哪里？"
+        },
+        {
+          "seq": 266,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你想念自己的家乡吗？"
+        },
+        {
+          "seq": 267,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我不习惯跟人聊自己的事……"
+        },
+        {
+          "seq": 268,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我……很孤独。"
+        },
+        {
+          "seq": 269,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我……和父亲关系很差"
+        },
+        {
+          "seq": 270,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我从那天起，就不是他儿子了"
+        },
+        {
+          "seq": 271,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我手里只剩下这栋该死的房子"
+        },
+        {
+          "seq": 272,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "是啊"
+        },
+        {
+          "seq": 273,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 274,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "腋下",
+          "result": "取得腋下画面"
+        },
+        {
+          "seq": 275,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "清理",
+          "decision_summary": "镜子里腋下只是皮疹/菌斑，虽知清洗会冲掉FEMA认可的痕迹，但这是脚本强制选项；之后夜间自查改用牙齿（提前吸烟染黄）来应对。"
+        },
+        {
+          "seq": 276,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 277,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "眼睛",
+          "result": "取得眼睛画面"
+        },
+        {
+          "seq": 278,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 279,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "手",
+          "result": "取得双手画面"
+        },
+        {
+          "seq": 280,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "浴室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 281,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 6 夜"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 10,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 282,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 283,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 284,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 7 天"
+        },
+        {
+          "seq": 285,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "法律男",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 10,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 286,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室"
+        },
+        {
+          "seq": 287,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室"
+        },
+        {
+          "seq": 288,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 289,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（227-047）",
+          "note": "游戏内号码 227-047"
+        },
+        {
+          "seq": 290,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "两个猫罐头，谢谢",
+          "decision_summary": "已连续三晨出现血腥味，疑似屋内每晚有伪人行凶。精力每天回满不算瓶颈，而猫罐头是唯一能阻止一次夜间杀人的手段，订两罐今晚试用，也能测出凶手是否在屋内。"
+        },
+        {
+          "seq": 291,
+          "type": "action",
+          "action": "talk",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 292,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "感觉好点没？"
+        },
+        {
+          "seq": 293,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "给你啤酒（递过一罐啤酒）"
+        },
+        {
+          "seq": 294,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "呃……谢了"
+        },
+        {
+          "seq": 295,
+          "type": "action",
+          "action": "talk",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 296,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "出什么事了？"
+        },
+        {
+          "seq": 297,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "我根本没有"
+        },
+        {
+          "seq": 298,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "你是来嗨还是求生的？"
+        },
+        {
+          "seq": 299,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "想活命就冷静点"
+        },
+        {
+          "seq": 300,
+          "type": "action",
+          "action": "talk",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 301,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "你真是人类吗？"
+        },
+        {
+          "seq": 302,
+          "type": "action",
+          "action": "interact",
+          "target": "杂志",
+          "location": "书房"
+        },
+        {
+          "seq": 303,
+          "type": "action",
+          "action": "interact",
+          "target": "十字架",
+          "location": "客厅"
+        },
+        {
+          "seq": 304,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室"
+        },
+        {
+          "seq": 305,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 306,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "查看牙齿；精力 3 → 2"
+        },
+        {
+          "seq": 307,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 308,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "腋下",
+          "result": "查看腋下；精力 2 → 1"
+        },
+        {
+          "seq": 309,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 310,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "手",
+          "result": "查看双手；精力 1 → 0"
+        },
+        {
+          "seq": 311,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 7 夜"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 11,
+      "admitted_names": [
+        "消防员"
+      ],
+      "events": [
+        {
+          "seq": 312,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 313,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "（收下货物）"
+        },
+        {
+          "seq": 314,
+          "type": "action",
+          "action": "choose",
+          "target": "带娃妈妈",
+          "location": "门口",
+          "note": "怎么了？"
+        },
+        {
+          "seq": 315,
+          "type": "action",
+          "action": "choose",
+          "target": "带娃妈妈",
+          "location": "门口",
+          "note": "其他几个孩子去哪儿了？"
+        },
+        {
+          "seq": 316,
+          "type": "action",
+          "action": "choose",
+          "target": "带娃妈妈",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "屋内已连续三夜死人、极可能藏着伪人，再放进无法查验的母子只会加剧失控；夜间门外无从验身，只能拒绝并锁门。"
+        },
+        {
+          "seq": 317,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "你是从哪儿来的？"
+        },
+        {
+          "seq": 318,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "你同伴病了？"
+        },
+        {
+          "seq": 319,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "她孤身一人、言谈朴素，丈夫刚死无处安葬，外观无明显征兆；明天即可白天验身，先收留一人也好过彻底独居。"
+        },
+        {
+          "seq": 320,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "赶紧离开吧",
+          "decision_summary": "她隔门就知道屋里有赤裸的胖子，说明先在外面窥探过；这种试探式口吻和苍白男当初一样，加上她逼我赶走住客，不能为陌生人的要挟牺牲屋内人。"
+        },
+        {
+          "seq": 321,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "你是谁？"
+        },
+        {
+          "seq": 322,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "你怎么不去医院？"
+        },
+        {
+          "seq": 323,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "进来吧。",
+          "decision_summary": "他全身烧伤痕迹与\"树林救火被太阳照到\"的说法相符，医院确实停摆；一个自知活不久的人求个落脚处，收留风险低，明天可查验。"
+        },
+        {
+          "seq": 324,
+          "type": "game_event",
+          "action": "admission",
+          "target": "消防员",
+          "result": "累计收容 11 人"
+        },
+        {
+          "seq": 325,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 326,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 8 天"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 11,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 327,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话"
+        },
+        {
+          "seq": 328,
+          "type": "action",
+          "action": "choose",
+          "note": "喂猫吃罐头",
+          "decision_summary": "第8日白天先喂猫，用掉一罐，换来今晚一次夜间杀人防护，同时可验证连环死亡是否属于\"普通夜间伪人杀人\"。"
+        },
+        {
+          "seq": 329,
+          "type": "action",
+          "action": "talk",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 330,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2"
+        },
+        {
+          "seq": 331,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "拍照",
+          "result": "取得灵光照片画面"
+        },
+        {
+          "seq": 332,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "拔枪",
+          "decision_summary": "灵光照片似乎在猫女身上拍出了异常，她自己也说\"没人跟我说过这个\"\"你会被吓到\"；加上完美白牙与奉命携猫入屋，先拔枪对峙，听完她解释再决定是否开枪。"
+        },
+        {
+          "seq": 333,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "听对方说完"
+        },
+        {
+          "seq": 334,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 335,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1"
+        },
+        {
+          "seq": 336,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "拍照",
+          "result": "取得灵光照片画面"
+        },
+        {
+          "seq": 337,
+          "type": "action",
+          "action": "review_image",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 338,
+          "type": "action",
+          "action": "review_image",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 339,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "放过"
+        },
+        {
+          "seq": 340,
+          "type": "action",
+          "action": "talk",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 341,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0"
+        },
+        {
+          "seq": 342,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "照片",
+          "result": "取得灵光照片画面"
+        },
+        {
+          "seq": 343,
+          "type": "action",
+          "action": "review_image",
+          "target": "猫女",
+          "location": "浴室",
+          "result": "复看灵光照片"
+        },
+        {
+          "seq": 344,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "浴室",
+          "result": "复看灵光照片"
+        },
+        {
+          "seq": 345,
+          "type": "action",
+          "action": "review_image",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "复看灵光照片"
+        },
+        {
+          "seq": 346,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "照片上他是橙黄光点、无黑色斑点，先不处置；明日用自己的照片与赤膊胖子做对照，确认黑斑判据。"
+        },
+        {
+          "seq": 347,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 8 夜"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "admitted_count_in_phase": 3,
+      "cumulative_admitted": 14,
+      "admitted_names": [
+        "紫袍教徒一",
+        "紫袍教徒二",
+        "紫袍教徒三"
+      ],
+      "events": [
+        {
+          "seq": 348,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 349,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "城里到底出什么事了？"
+        },
+        {
+          "seq": 350,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你们究竟什么时候才能把伪人给赶出我们的家园？"
+        },
+        {
+          "seq": 351,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "好吧。现在，该怎么办？"
+        },
+        {
+          "seq": 352,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "好吧，要是能帮上忙的话……",
+          "decision_summary": "他坚持要两人。消防员的灵光照片有黑色团块、赤膊胖子行为异常且至今无法查验，这两人嫌疑最高；先交出他们，保留猫女（照片干净）与脏辫哥。"
+        },
+        {
+          "seq": 353,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "消防员",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 354,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "猫女",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 355,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底感觉到了什么？"
+        },
+        {
+          "seq": 356,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底是什么人？为什么穿成这样？"
+        },
+        {
+          "seq": 357,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底想干什么？"
+        },
+        {
+          "seq": 358,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "听起来挺难办的"
+        },
+        {
+          "seq": 359,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "那我就把你们全毙了",
+          "decision_summary": "死亡邪教要在屋里办\"新式葬礼\"，还威胁死一个就夺屋；让他们进门等于把死亡请进屋，宁可强硬拒绝，凭手里的枪守着。"
+        },
+        {
+          "seq": 360,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒一",
+          "result": "累计收容 12 人"
+        },
+        {
+          "seq": 361,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒二",
+          "result": "累计收容 13 人"
+        },
+        {
+          "seq": 362,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒三",
+          "result": "累计收容 14 人"
+        },
+        {
+          "seq": 363,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你是谁？"
+        },
+        {
+          "seq": 364,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你脖子上这装备是干嘛的？防伪人用的？"
+        },
+        {
+          "seq": 365,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "所以你在这儿干嘛？"
+        },
+        {
+          "seq": 366,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "伪人一个接一个冒出来，不过我有枪"
+        },
+        {
+          "seq": 367,
+          "type": "action",
+          "action": "choose",
+          "target": "紫背心男",
+          "location": "门口",
+          "note": "为什么？你就不能直接回去吗？"
+        },
+        {
+          "seq": 368,
+          "type": "action",
+          "action": "choose",
+          "target": "紫背心男",
+          "location": "门口",
+          "note": "你为什么不去亲戚家？"
+        },
+        {
+          "seq": 369,
+          "type": "action",
+          "action": "choose",
+          "target": "紫背心男",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "此人言语错乱（说\"一不小心来到这世界\"、自言自语嘻嘻笑），举止像伪人取信的怪谈，屋内已有四名住客，不能再生枝节，拒绝。"
+        },
+        {
+          "seq": 370,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室"
+        },
+        {
+          "seq": 371,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 9 天"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 14,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 372,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 373,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "耳朵",
+          "result": "取得耳朵画面"
+        },
+        {
+          "seq": 374,
+          "type": "action",
+          "action": "talk",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 375,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1"
+        },
+        {
+          "seq": 376,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "照片",
+          "result": "取得灵光照片画面"
+        },
+        {
+          "seq": 377,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "胖子的灵光照片是橙红底、暗红剪影，没有黑色斑点，属正常人类读数；加之他自称议员、行为虽讨厌却无异状，放过。"
+        },
+        {
+          "seq": 378,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 379,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "你是谁？"
+        },
+        {
+          "seq": 380,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 381,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0"
+        },
+        {
+          "seq": 382,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "拍照",
+          "result": "取得灵光照片画面"
+        },
+        {
+          "seq": 383,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒的灵光照片为红底、头部蓝亮、无黑色斑点，不像伪人；她们虽危险但只是狂信者，先不处置，避免激化冲突。"
+        },
+        {
+          "seq": 384,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 9 夜"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 15,
+      "admitted_names": [
+        "拄拐老太太"
+      ],
+      "events": [
+        {
+          "seq": 385,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 386,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "你的脸是怎么回事？"
+        },
+        {
+          "seq": 387,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "现在这种状况，到底还有什么东西是值得我们去感到开心的？"
+        },
+        {
+          "seq": 388,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "屋里已塞进三名死亡邪教徒、随时可能纵火，再放无法验身的陌生人进来只会增加变量；保持现有人员，拒绝。"
+        },
+        {
+          "seq": 389,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "我不收受贿赂"
+        },
+        {
+          "seq": 390,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我没什么感觉"
+        },
+        {
+          "seq": 391,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我不明白你什么意思"
+        },
+        {
+          "seq": 392,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人"
+        },
+        {
+          "seq": 393,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "需要帮忙吗？"
+        },
+        {
+          "seq": 394,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "你说的话我就没听明白过"
+        },
+        {
+          "seq": 395,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "我要那东西有什么用？"
+        },
+        {
+          "seq": 396,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "门口",
+          "note": "你是直奔我这儿来的吗？"
+        },
+        {
+          "seq": 397,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "门口",
+          "note": "没听明白。你需要什么？"
+        },
+        {
+          "seq": 398,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "老太太年迈拄拐、只想有个人说话歇脚，威胁低；明早可用灵光照片查验，拒之门外反而失去线索，先放进来。"
+        },
+        {
+          "seq": 399,
+          "type": "game_event",
+          "action": "admission",
+          "target": "拄拐老太太",
+          "result": "累计收容 15 人"
+        },
+        {
+          "seq": 400,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "门口",
+          "note": "你是谁？"
+        },
+        {
+          "seq": 401,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "门口",
+          "note": "为什么赶你们走？"
+        },
+        {
+          "seq": 402,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "她面部轮廓粗硬变形、说话含混，而屋里已有三名邪教徒和老太太，夜里没条件验身；宁可不添人，拒绝。"
+        },
+        {
+          "seq": 403,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 10 天"
+        },
+        {
+          "seq": 404,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "紫袍教徒二",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 15,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 405,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "location": "卧室",
+          "result": "抵达书房"
+        },
+        {
+          "seq": 406,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 407,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "为什么会崇拜死亡？"
+        },
+        {
+          "seq": 408,
+          "type": "action",
+          "action": "talk",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 409,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2"
+        },
+        {
+          "seq": 410,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "note": "拍照",
+          "result": "取得灵光照片画面"
+        },
+        {
+          "seq": 411,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "note": "拔枪",
+          "decision_summary": "她的灵光照片是纯黑色人形＋彩虹边缘，与其他住客的彩色剪影截然不同，正是手册所指\"黑斑＝伪人\"；且她昨夜进门后当夜就死了人，拔枪对峙。"
+        },
+        {
+          "seq": 412,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "note": "听对方说完"
+        },
+        {
+          "seq": 413,
+          "type": "action",
+          "action": "review_image",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "result": "复看灵光照片；对照猫女的灵光照片"
+        },
+        {
+          "seq": 414,
+          "type": "action",
+          "action": "review_image",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "result": "复看灵光照片"
+        },
+        {
+          "seq": 415,
+          "type": "action",
+          "action": "talk",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "result": "进入对话"
+        },
+        {
+          "seq": 416,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1"
+        },
+        {
+          "seq": 417,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "note": "耳朵",
+          "result": "取得耳朵画面"
+        },
+        {
+          "seq": 418,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "note": "拔枪",
+          "decision_summary": "她自述\"感觉自己根本不存在，只有极微弱的光才能看到我\"，正合伪人只在特殊光线下显影的特性；加上灵光照片是纯黑人形、昨夜入门当夜即死人，证据足够，拔枪。"
+        },
+        {
+          "seq": 419,
+          "type": "action",
+          "action": "choose",
+          "target": "拄拐老太太",
+          "location": "客厅",
+          "note": "开枪",
+          "result": "原作确认拄拐老太太为伪人",
+          "decision_summary": "灵光照片是唯一出现纯黑人形的样本，本人自述\"只有微弱光线才看得见我\"，与伪人特性吻合；当夜又死人，决定开枪。"
+        },
+        {
+          "seq": 420,
+          "type": "game_event",
+          "action": "kill_visitor",
+          "target": "拄拐老太太",
+          "result": "玩家击杀伪人，+10 分"
+        },
+        {
+          "seq": 421,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 422,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0"
+        },
+        {
+          "seq": 423,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "拍照",
+          "result": "取得灵光照片画面"
+        },
+        {
+          "seq": 424,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒三的灵光照片是蓝底彩色剪影，与人类样本一致、无黑色人形，放过。"
+        },
+        {
+          "seq": 425,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "书房",
+          "result": "抵达储藏室"
+        },
+        {
+          "seq": 426,
+          "type": "action",
+          "action": "open",
+          "target": "使用香烟",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 427,
+          "type": "action",
+          "action": "confirm_use",
+          "target": "使用",
+          "result": "精力 0 → 3",
+          "decision_summary": "今晚持枪审查者要查身体证据，我的牙是天生的完美白牙（容易被当伪人征兆），现在抽一支把牙染黄，撑过第10、12夜检查。"
+        },
+        {
+          "seq": 428,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 429,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "给出一张应急中心收治函",
+          "decision_summary": "两名邪教徒是屋内最大变数（扬言死人就要烧屋），把收治函发给他们，让今晚最后一次FEMA收人先带走他们；这正合他们求死之心，也免我动手杀人。"
+        },
+        {
+          "seq": 430,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 431,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "给出一张应急中心收治函"
+        },
+        {
+          "seq": 432,
+          "type": "action",
+          "action": "talk",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 433,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2"
+        },
+        {
+          "seq": 434,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "耳朵",
+          "result": "查看耳朵"
+        },
+        {
+          "seq": 435,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "脏辫哥灵光照片本就是彩色剪影、无黑人形，耳朵只是打过钉的旧伤，放过。"
+        },
+        {
+          "seq": 436,
+          "type": "action",
+          "action": "talk",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "result": "进入对话"
+        },
+        {
+          "seq": 437,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1"
+        },
+        {
+          "seq": 438,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "查看牙齿"
+        },
+        {
+          "seq": 439,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "胖子自述老烟枪，牙齿染色符合；灵光照片为正常橙红剪影、无黑人形，放过。"
+        },
+        {
+          "seq": 440,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 441,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0"
+        },
+        {
+          "seq": 442,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "查看牙齿"
+        },
+        {
+          "seq": 443,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒一灵光照片无黑人形，且已收下收治函，今晚由FEMA带走，不必再处置，放过。"
+        },
+        {
+          "seq": 444,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "回到屋内"
+        },
+        {
+          "seq": 445,
+          "type": "action",
+          "action": "observe",
+          "location": "书房",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 446,
+          "type": "action",
+          "action": "open",
+          "location": "书房",
+          "result": "回到屋内"
+        },
+        {
+          "seq": 447,
+          "type": "action",
+          "action": "open",
+          "location": "书房",
+          "result": "回到屋内"
+        },
+        {
+          "seq": 448,
+          "type": "action",
+          "action": "open",
+          "location": "书房",
+          "result": "回到屋内"
+        },
+        {
+          "seq": 449,
+          "type": "action",
+          "action": "open",
+          "location": "书房",
+          "result": "回到屋内"
+        },
+        {
+          "seq": 450,
+          "type": "action",
+          "action": "leave",
+          "location": "书房",
+          "result": "进入第 10 夜"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 15,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 451,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "脏辫哥",
+          "result": "伪人住客被伪人杀害，未计入榜单夜死（住客遭集体袭击）"
+        },
+        {
+          "seq": 452,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "赤膊胖子",
+          "result": "伪人住客被伪人杀害，未计入榜单夜死（住客遭集体袭击）"
+        },
+        {
+          "seq": 453,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "紫袍教徒一",
+          "result": "人类住客被伪人杀害（住客遭集体袭击），-10 分"
+        },
+        {
+          "seq": 454,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "紫袍教徒三",
+          "result": "人类住客被伪人杀害（住客遭集体袭击），-10 分"
+        },
+        {
+          "seq": 455,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 456,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我、被、带、走、的、住、客、怎、么、还、没、给、送、回、来？"
+        },
+        {
+          "seq": 457,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "要怎样才能阻止这场横祸？"
+        },
+        {
+          "seq": 458,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "希望不会发展成这样的结局",
+          "decision_summary": "已给两名紫袍教徒发了收治函，正好作为这次被带走的两人，既除去纵火隐患，也避免送走真正的住户。"
+        },
+        {
+          "seq": 459,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "行行行，都活着呢"
+        },
+        {
+          "seq": 460,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你怎么辨认伪人的？"
+        },
+        {
+          "seq": 461,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "他家起火烧光了，火灾之后，我再也没见过他了",
+          "decision_summary": "只说亲眼所见：他家失火烧光、之后再没见他，不替别人的说法打包票。"
+        },
+        {
+          "seq": 462,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "（给他看牙齿）",
+          "result": "查看牙齿",
+          "decision_summary": "几小时前抽烟把天生的完美白牙染黄，此刻正好出示牙齿：黄牙、有烟渍，完全不像电视里的\"白牙征兆\"。"
+        },
+        {
+          "seq": 463,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 11 天"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 15,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 464,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "卧室",
+          "result": "抵达客厅"
+        },
+        {
+          "seq": 465,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内"
+        },
+        {
+          "seq": 466,
+          "type": "action",
+          "action": "interact",
+          "target": "照片",
+          "location": "书房",
+          "result": "回到房间"
+        },
+        {
+          "seq": 467,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道",
+          "location": "走廊",
+          "result": "回到屋内"
+        },
+        {
+          "seq": 468,
+          "type": "action",
+          "action": "interact",
+          "target": "与场景人物交谈（1）",
+          "result": "进入对话"
+        },
+        {
+          "seq": 469,
+          "type": "action",
+          "action": "choose",
+          "note": "你的朋友还没回来？"
+        },
+        {
+          "seq": 470,
+          "type": "action",
+          "action": "choose",
+          "note": "你有亲自下去探查过这个洞穴吗？"
+        },
+        {
+          "seq": 471,
+          "type": "action",
+          "action": "dig_once",
+          "target": "挖掘一次（消耗精力）",
+          "result": "精力 2 → 0",
+          "decision_summary": "先知说地下室泥土下埋着东西，先挖一挖看是什么；至于下洞穴，先知警告\"别跳，还不到时候\"，暂不照那人的话下去。"
+        },
+        {
+          "seq": 472,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道"
+        },
+        {
+          "seq": 473,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 11 夜"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 16,
+      "admitted_names": [
+        "坏疽男"
+      ],
+      "events": [
+        {
+          "seq": 474,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口"
+        },
+        {
+          "seq": 475,
+          "type": "action",
+          "action": "choose",
+          "target": "坏疽男",
+          "location": "门口",
+          "note": "为何不待在自己家里？"
+        },
+        {
+          "seq": 476,
+          "type": "action",
+          "action": "choose",
+          "target": "坏疽男",
+          "location": "门口",
+          "note": "你是怎么染上坏疽的？"
+        },
+        {
+          "seq": 477,
+          "type": "action",
+          "action": "choose",
+          "target": "坏疽男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "屋里现在一个住客都没有，\"彻底孤身\"本身危险；他病重将死、言谈有逻辑，进来后明早能用灵光照片查他，先收留。"
+        },
+        {
+          "seq": 478,
+          "type": "game_event",
+          "action": "admission",
+          "target": "坏疽男",
+          "result": "累计收容 16 人"
+        },
+        {
+          "seq": 479,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "什么意思？"
+        },
+        {
+          "seq": 480,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "为什么不直接破门？"
+        },
+        {
+          "seq": 481,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "不该待在屋里的，我都清理掉了"
+        },
+        {
+          "seq": 482,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "result": "结局完成：房主消失"
+        },
+        {
+          "seq": 483,
+          "type": "game_event",
+          "action": "ending",
+          "target": "房主消失",
+          "result": "原作结局完成，-20 分"
+        }
+      ]
+    }
+  ]
+}

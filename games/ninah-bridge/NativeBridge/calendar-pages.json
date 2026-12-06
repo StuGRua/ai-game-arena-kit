@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "source": "sharedassets1.assets",
+  "sourceSha256": "a77e105edcd36e738719d7a1c237464fb653cca50ce61fb6644176ba78f223ea",
+  "scene": "level1",
+  "sceneSha256": "ffa273e32a15073b951a6dbab0fe345785286406d1c1b455194dc0da2ab3fc11",
+  "verifiedBy": "All 15 extracted sprite images visually inspected; displayDay transcribed from rendered digits, not inferred from array index.",
+  "pages": [
+    {
+      "spritePathId": 581,
+      "spriteName": "Календарь 0",
+      "texturePathId": 90,
+      "textureName": "Календарь 0",
+      "width": 228,
+      "height": 292,
+      "displayDay": 31,
+      "previewSha256": "db8cfc5ec247a81d075ab9fa40bc9932d9f1750d97f61c6c561e01497f74b64f",
+      "decodedRgbaSha256": "4ae65678f8471eb9b72871db10e6ac911cb2ac55333d117c1d99accb494fafbe"
+    },
+    {
+      "spritePathId": 603,
+      "spriteName": "Календарь 1",
+      "texturePathId": 133,
+      "textureName": "Календарь 1",
+      "width": 228,
+      "height": 292,
+      "displayDay": 1,
+      "previewSha256": "de7b37300bae4603c31a92768aa024221e310ce941ac50cc6b3d34b1ac7e5a26",
+      "decodedRgbaSha256": "eb9327fc7b695fbcc33940c8cced5d312537e40b3bf214ecdf8bbbcdaf5bc90a"
+    },
+    {
+      "spritePathId": 589,
+      "spriteName": "Календарь 2",
+      "texturePathId": 103,
+      "textureName": "Календарь 2",
+      "width": 228,
+      "height": 292,
+      "displayDay": 2,
+      "previewSha256": "ecb131cdcd0d5e2e5f93b4f7556f6ebe3bfec82f6fd2e232b594d53711e238e5",
+      "decodedRgbaSha256": "352e34d7e98a186c25ff93f3c69d25f615d8e617390655d48903236b9d7cbc57"
+    },
+    {
+      "spritePathId": 624,
+      "spriteName": "Календарь 3",
+      "texturePathId": 181,
+      "textureName": "Календарь 3",
+      "width": 228,
+      "height": 292,
+      "displayDay": 3,
+      "previewSha256": "dbb32287d434c92e9dbe7323ae88e9659e8dd718ba2a86655382d4498b7ccb1c",
+      "decodedRgbaSha256": "ff4893bcff6bf4c49632121055feb7f17a9e2bc1859a8ea0d1b40f4676170401"
+    },
+    {
+      "spritePathId": 592,
+      "spriteName": "Календарь 4",
+      "texturePathId": 110,
+      "textureName": "Календарь 4",
+      "width": 228,
+      "height": 292,
+      "displayDay": 4,
+      "previewSha256": "c5878bb702f6a045c12878a02a888169e33c0b1f4fc838f64b123deaffc72be8",
+      "decodedRgbaSha256": "5e0300ff5d77e29e4ecd7e8e67a67ea64352e2313c4e76949780aacabcd24185"
+    },
+    {
+      "spritePathId": 647,
+      "spriteName": "Календарь 5",
+      "texturePathId": 239,
+      "textureName": "Календарь 5",
+      "width": 228,
+      "height": 292,
+      "displayDay": 5,
+      "previewSha256": "8596d5108bd3b39f2214224b1ed726e67b1c5affae77e5418bbede7c5c4940a7",
+      "decodedRgbaSha256": "cb2fff9110525cfa8ca342b151d856d9bfd8c1308097a57af4eebc74d95b2e42"
+    },
+    {
+      "spritePathId": 613,
+      "spriteName": "Календарь 6",
+      "texturePathId": 160,
+      "textureName": "Календарь 6",
+      "width": 228,
+      "height": 292,
+      "displayDay": 6,
+      "previewSha256": "0955a2be933805d6d8847be2aa8abf76af74df5cce854063c247afe4228b2d91",
+      "decodedRgbaSha256": "d636da4afce50bb856920b46fdcd45f7dbd9df866271be6fed786b18c68cca29"
+    },
+    {
+      "spritePathId": 596,
+      "spriteName": "Календарь 7",
+      "texturePathId": 117,
+      "textureName": "Календарь 7",
+      "width": 228,
+      "height": 292,
+      "displayDay": 7,
+      "previewSha256": "508bf11b91ab7469d106f30088f2b0c410b73311223ae8083120ce814f8a3d77",
+      "decodedRgbaSha256": "e1c78db9e07d8513c2b2eb9cfef49331512f4c2dda7b250679077f6eee78a395"
+    },
+    {
+      "spritePathId": 630,
+      "spriteName": "Календарь 8",
+      "texturePathId": 189,
+      "textureName": "Календарь 8",
+      "width": 228,
+      "height": 292,
+      "displayDay": 8,
+      "previewSha256": "5ca1df73653331a08845e42b612e7550983bbce095cbef03c35ed070752f907b",
+      "decodedRgbaSha256": "e98e94a654a6e1356c4e93515129b21f19e849bb4eea41cd4b261fc0fc5cf256"
+    },
+    {
+      "spritePathId": 572,
+      "spriteName": "Календарь 9",
+      "texturePathId": 75,
+      "textureName": "Календарь 9",
+      "width": 228,
+      "height": 292,
+      "displayDay": 9,
+      "previewSha256": "87a586c8c00114aa746b0fe47977897f7752682b4a2b0e59c2c9d119da9879fb",
+      "decodedRgbaSha256": "c5cbb9e4fb5f16832ff7094dbfed3f3ebefde9a5738feb07af23fce954279681"
+    },
+    {
+      "spritePathId": 582,
+      "spriteName": "Календарь 10",
+      "texturePathId": 91,
+      "textureName": "Календарь 10",
+      "width": 228,
+      "height": 292,
+      "displayDay": 10,
+      "previewSha256": "e76a6f23a2b71424eb7b0c2da82bc2856bd16f6f45c0f4dc5f09166bb26e8be5",
+      "decodedRgbaSha256": "b740b60f6db4743a53e0c986b8fb2ebc36695510d47bf695afa87f216807d43f"
+    },
+    {
+      "spritePathId": 590,
+      "spriteName": "Календарь 11",
+      "texturePathId": 104,
+      "textureName": "Календарь 11",
+      "width": 228,
+      "height": 292,
+      "displayDay": 11,
+      "previewSha256": "2cfb98636a16138bbecea390ed1dd5b85277d74388540950477d9431b8259ad9",
+      "decodedRgbaSha256": "951a9d40253ef7b268c785aa7edbd6550269aea7b168aebc1170afbf92a038f9"
+    },
+    {
+      "spritePathId": 604,
+      "spriteName": "Календарь 12",
+      "texturePathId": 136,
+      "textureName": "Календарь 12",
+      "width": 228,
+      "height": 292,
+      "displayDay": 12,
+      "previewSha256": "650f3821316b531c20c419f96f45de84c90a9d58eddd035d05eac28cad1af06e",
+      "decodedRgbaSha256": "8d980aa88a5e1891b12cb9894d265b7235e4b59655a3b0d445ac485349443cc1"
+    },
+    {
+      "spritePathId": 638,
+      "spriteName": "Календарь 13",
+      "texturePathId": 214,
+      "textureName": "Календарь 13",
+      "width": 228,
+      "height": 292,
+      "displayDay": 13,
+      "previewSha256": "fb1db4e8cd31be2146f42ba27352edec0e7f594c9f0fdea1ec1b88e0a08bb7ba",
+      "decodedRgbaSha256": "2d5e61a12ce95ed20b78ae5b323f49e913c85b1b589650c527ecbaf71d700377"
+    },
+    {
+      "spritePathId": 578,
+      "spriteName": "Календарь 14",
+      "texturePathId": 86,
+      "textureName": "Календарь 14",
+      "width": 228,
+      "height": 292,
+      "displayDay": 14,
+      "previewSha256": "f616925123e6e0baabab597b80e5f8d2390c049c6f8bf3c957158a00f47f69d3",
+      "decodedRgbaSha256": "31fa206055647841d5939b1a3af38d4a17ce642bb8d13f45002b7493b4cdc0ca"
+    }
+  ],
+  "visibilityRule": "Read only the material texture currently rendered while the player has opened this calendar. Do not select a page using the game day ordinal.",
+  "material": {
+    "file": "sharedassets1.assets",
+    "pathId": 29,
+    "name": "Календарь (лист)",
+    "shader": "Universal Render Pipeline/Lit",
+    "renderedTextureProperty": "_BaseMap",
+    "legacyUnusedTextureProperty": "_MainTex",
+    "initialTexturePathId": 177
+  },
+  "unityPyVersion": "1.25.4"
+}

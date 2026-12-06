@@ -1,0 +1,124 @@
+[
+  {
+    "id": "game-of-the-year",
+    "points": 2,
+    "source": "https://thegameawards.com/categories/game-of-the-year",
+    "nominees": [
+      "007 First Light",
+      "Control Resonant",
+      "Grand Theft Auto VI",
+      "Phantom Blade Zero",
+      "Resident Evil Requiem",
+      "The Legend of Zelda: Ocarina of Time"
+    ]
+  },
+  {
+    "id": "best-narrative",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-narrative",
+    "nominees": [
+      "007 First Light",
+      "Control Resonant",
+      "Grand Theft Auto VI",
+      "Resident Evil Requiem",
+      "The Blood of Dawnwalker"
+    ]
+  },
+  {
+    "id": "best-art-direction",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-art-direction",
+    "nominees": [
+      "Control Resonant",
+      "Grand Theft Auto VI",
+      "Mouse: P.I. For Hire",
+      "Phantom Blade Zero",
+      "The Legend of Zelda: Ocarina of Time"
+    ]
+  },
+  {
+    "id": "best-score-and-music",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-score-and-music",
+    "nominees": [
+      "Ace Combat 8: Wings of Theve",
+      "Grand Theft Auto VI",
+      "Mixtape",
+      "Phantom Blade Zero",
+      "The Legend of Zelda: Ocarina of Time"
+    ]
+  },
+  {
+    "id": "best-audio-design",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-audio-design",
+    "nominees": [
+      "Ace Combat 8: Wings of Theve",
+      "Control Resonant",
+      "Grand Theft Auto VI",
+      "Resident Evil Requiem",
+      "Star Wars: Galactic Racer"
+    ]
+  },
+  {
+    "id": "best-independent-game",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-independent-game",
+    "nominees": [
+      "Big Walk",
+      "Cairn",
+      "Denshattack!",
+      "Mewgenics",
+      "Mina the Hollower"
+    ]
+  },
+  {
+    "id": "best-action",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-action",
+    "nominees": [
+      "Ace Combat 8: Wings of Theve",
+      "Gears of War: E-Day",
+      "Onimusha: Way of the Sword",
+      "Phantom Blade Zero",
+      "Saros"
+    ]
+  },
+  {
+    "id": "best-role-playing",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-role-playing",
+    "nominees": [
+      "Final Fantasy Resonance",
+      "Fire Emblem Fortune’s Weave",
+      "Monster Hunter Stories 3: Twisted Reflection",
+      "The Blood of Dawnwalker",
+      "Trails in the Sky 2nd Chapter"
+    ]
+  },
+  {
+    "id": "best-sim-strategy",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-sim-strategy",
+    "nominees": [
+      "Mewgenics",
+      "Planet Zoo 2",
+      "Pokémon Pokopia",
+      "Slay the Spire 2",
+      "Star Wars Zero Company"
+    ]
+  },
+  {
+    "id": "best-multiplayer",
+    "points": 1,
+    "source": "https://thegameawards.com/categories/best-multiplayer",
+    "nominees": [
+      "Big Walk",
+      "Call of Duty: Modern Warfare 4",
+      "Gears of War: E-Day",
+      "Marathon",
+      "Meccha Chameleon",
+      "Orbitals"
+    ]
+  }
+]

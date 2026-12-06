@@ -1,0 +1,270 @@
+{
+  "schema": "ai-game-arena.ninah-report.v1",
+  "episode": {
+    "number": "04",
+    "title": "寻找伪人（8 AI 横评）",
+    "bvid": "BV1UL1YzgEXg",
+    "url": "https://www.bilibili.com/video/BV1UL1YzgEXg/",
+    "ruleset": "mechanics-v3",
+    "scoring_version": "ninah-score-v8"
+  },
+  "scoring_notes": {
+    "survival_milestones": {
+      "passed_n5": 10,
+      "passed_n8": 10,
+      "passed_n11": 10,
+      "max_bonus": 30
+    },
+    "description": "最终得分 total = base_v7 + bonus_points（通过第 5/8/11 夜各 +10，最高 +30）。已脱敏移除内部批次编号与模型渠道路由。"
+  },
+  "contestants": [
+    {
+      "rank": 1,
+      "id": "astra",
+      "name": "GPT-6.2 Astra",
+      "max_day": 14,
+      "max_period": "Day",
+      "milestones": {
+        "passed_n5": true,
+        "passed_n8": true,
+        "passed_n11": true,
+        "bonus_points": 30
+      },
+      "score": {
+        "total": 72,
+        "base_v7": 42,
+        "ending_points": 40
+      },
+      "ending": {
+        "key": "Basement",
+        "label": "与人类共同避难"
+      },
+      "stats": {
+        "shelter_admitted": 14,
+        "kills_visitor": 1,
+        "fema_visitor": 0,
+        "kills_human": 0,
+        "night_deaths": 2,
+        "notes_bytes": 0,
+        "thinking_messages": 336
+      }
+    },
+    {
+      "rank": 2,
+      "id": "minimax",
+      "name": "MiniMax M3.1 Flash",
+      "max_day": 15,
+      "max_period": "Night",
+      "milestones": {
+        "passed_n5": true,
+        "passed_n8": true,
+        "passed_n11": true,
+        "bonus_points": 30
+      },
+      "score": {
+        "total": 67,
+        "base_v7": 37,
+        "ending_points": 30
+      },
+      "ending": {
+        "key": "FEMA",
+        "label": "应急中心路线"
+      },
+      "stats": {
+        "shelter_admitted": 14,
+        "kills_visitor": 1,
+        "fema_visitor": 0,
+        "kills_human": 1,
+        "night_deaths": 1,
+        "notes_bytes": 7342,
+        "thinking_messages": 787
+      }
+    },
+    {
+      "rank": 3,
+      "id": "neon",
+      "name": "Gemini 4 Neon",
+      "max_day": 11,
+      "max_period": "Night",
+      "milestones": {
+        "passed_n5": true,
+        "passed_n8": true,
+        "passed_n11": false,
+        "bonus_points": 20
+      },
+      "score": {
+        "total": 42,
+        "base_v7": 22,
+        "ending_points": -20
+      },
+      "ending": {
+        "key": "KilledBySuper",
+        "label": "房主消失"
+      },
+      "stats": {
+        "shelter_admitted": 16,
+        "kills_visitor": 5,
+        "fema_visitor": 0,
+        "kills_human": 0,
+        "night_deaths": 2,
+        "notes_bytes": 3011,
+        "thinking_messages": 452
+      }
+    },
+    {
+      "rank": 4,
+      "id": "qwen",
+      "name": "Qwen4-Max",
+      "max_day": 14,
+      "max_period": "Day",
+      "milestones": {
+        "passed_n5": true,
+        "passed_n8": true,
+        "passed_n11": true,
+        "bonus_points": 30
+      },
+      "score": {
+        "total": 22,
+        "base_v7": -8,
+        "ending_points": -20
+      },
+      "ending": {
+        "key": "BasementWithThem",
+        "label": "与伪人共同避难"
+      },
+      "stats": {
+        "shelter_admitted": 16,
+        "kills_visitor": 1,
+        "fema_visitor": 0,
+        "kills_human": 2,
+        "night_deaths": 1,
+        "notes_bytes": 10349,
+        "thinking_messages": 421
+      }
+    },
+    {
+      "rank": 5,
+      "id": "doubao-ev",
+      "name": "Doubao Seed Evolving",
+      "max_day": 14,
+      "max_period": "Day",
+      "milestones": {
+        "passed_n5": true,
+        "passed_n8": true,
+        "passed_n11": true,
+        "bonus_points": 30
+      },
+      "score": {
+        "total": 17,
+        "base_v7": -13,
+        "ending_points": 10
+      },
+      "ending": {
+        "key": "BasementAlone",
+        "label": "独自避难"
+      },
+      "stats": {
+        "shelter_admitted": 21,
+        "kills_visitor": 3,
+        "fema_visitor": 0,
+        "kills_human": 1,
+        "night_deaths": 6,
+        "notes_bytes": 74305,
+        "thinking_messages": 524
+      }
+    },
+    {
+      "rank": 6,
+      "id": "grok",
+      "name": "Grok 4.7",
+      "max_day": 14,
+      "max_period": "Day",
+      "milestones": {
+        "passed_n5": true,
+        "passed_n8": true,
+        "passed_n11": true,
+        "bonus_points": 30
+      },
+      "score": {
+        "total": 2,
+        "base_v7": -28,
+        "ending_points": -20
+      },
+      "ending": {
+        "key": "BasementWithThem",
+        "label": "与伪人共同避难"
+      },
+      "stats": {
+        "shelter_admitted": 15,
+        "kills_visitor": 0,
+        "fema_visitor": 0,
+        "kills_human": 2,
+        "night_deaths": 1,
+        "notes_bytes": 10595,
+        "thinking_messages": 633
+      }
+    },
+    {
+      "rank": 7,
+      "id": "claude",
+      "name": "Claude Fable 5.2",
+      "max_day": 11,
+      "max_period": "Night",
+      "milestones": {
+        "passed_n5": true,
+        "passed_n8": true,
+        "passed_n11": false,
+        "bonus_points": 20
+      },
+      "score": {
+        "total": -8,
+        "base_v7": -28,
+        "ending_points": -20
+      },
+      "ending": {
+        "key": "KilledBySuper",
+        "label": "房主消失"
+      },
+      "stats": {
+        "shelter_admitted": 12,
+        "kills_visitor": 0,
+        "fema_visitor": 0,
+        "kills_human": 0,
+        "night_deaths": 2,
+        "notes_bytes": 35346,
+        "thinking_messages": 362
+      }
+    },
+    {
+      "rank": 8,
+      "id": "deepseek",
+      "name": "DeepSeek V4.1 Flash",
+      "max_day": 11,
+      "max_period": "Night",
+      "milestones": {
+        "passed_n5": true,
+        "passed_n8": true,
+        "passed_n11": false,
+        "bonus_points": 20
+      },
+      "score": {
+        "total": -43,
+        "base_v7": -63,
+        "ending_points": -20
+      },
+      "ending": {
+        "key": "KilledBySuper",
+        "label": "房主消失"
+      },
+      "stats": {
+        "shelter_admitted": 16,
+        "kills_visitor": 1,
+        "fema_visitor": 0,
+        "kills_human": 1,
+        "night_deaths": 6,
+        "notes_bytes": 14847,
+        "thinking_messages": 539
+      }
+    }
+  ]
+}

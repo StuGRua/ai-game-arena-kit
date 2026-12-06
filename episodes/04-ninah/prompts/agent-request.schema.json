@@ -1,0 +1,284 @@
+{
+  "": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "const": "mcp__game__game_observe"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "o": {
+              "type": "string",
+              "pattern": "^o[0-9]+$",
+              "description": "当前观察编号，取自最新回包的 observation.o。"
+            },
+            "include_image": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "required": [
+            "o"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "const": "mcp__game__game_go_to"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "o": {
+              "type": "string",
+              "pattern": "^o[0-9]+$",
+              "description": "当前观察编号，取自最新回包的 observation.o。"
+            },
+            "place_id": {
+              "type": "string",
+              "minLength": 1,
+              "description": "当前回包 places 中的稳定地点编号；不随列表顺序改变。"
+            },
+            "decision_summary": {
+              "type": "string",
+              "maxLength": 160,
+              "description": "重要决定的依据、打算和取舍；最多160字。"
+            },
+            "include_image": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "required": [
+            "o",
+            "place_id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "const": "mcp__game__game_choose"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "o": {
+              "type": "string",
+              "pattern": "^o[0-9]+$",
+              "description": "当前观察编号，取自最新回包的 observation.o。"
+            },
+            "choice_index": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "当前选项序号，从1开始。"
+            },
+            "decision_summary": {
+              "type": "string",
+              "maxLength": 160,
+              "description": "重要决定的依据、打算和取舍；最多160字。"
+            },
+            "include_image": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "required": [
+            "o",
+            "choice_index"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "const": "mcp__game__game_interact"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "o": {
+              "type": "string",
+              "pattern": "^o[0-9]+$",
+              "description": "当前观察编号，取自最新回包的 observation.o。"
+            },
+            "target_id": {
+              "type": "string",
+              "minLength": 1,
+              "description": "当前回包 targets 中的稳定入口编号；同一局不因列表排序或人物换房间改变。"
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1,
+              "description": "当前回包中该 target_id 对应的 action。"
+            },
+            "decision_summary": {
+              "type": "string",
+              "maxLength": 160,
+              "description": "重要决定的依据、打算和取舍；最多160字。"
+            },
+            "include_image": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "required": [
+            "o",
+            "target_id",
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "const": "mcp__game__game_back"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "o": {
+              "type": "string",
+              "pattern": "^o[0-9]+$",
+              "description": "当前观察编号，取自最新回包的 observation.o。"
+            },
+            "decision_summary": {
+              "type": "string",
+              "maxLength": 160,
+              "description": "重要决定的依据、打算和取舍；最多160字。"
+            },
+            "include_image": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "required": [
+            "o"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "const": "mcp__game__game_dial"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "o": {
+              "type": "string",
+              "pattern": "^o[0-9]+$",
+              "description": "当前观察编号，取自最新回包的 observation.o。"
+            },
+            "number": {
+              "type": "string",
+              "pattern": "^[0-9]{6}$",
+              "description": "六位电话号码，保留前导0。"
+            },
+            "decision_summary": {
+              "type": "string",
+              "maxLength": 160,
+              "description": "重要决定的依据、打算和取舍；最多160字。"
+            },
+            "include_image": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "required": [
+            "o",
+            "number"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "args"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "const": "mcp__game__game_review_image"
+        },
+        "args": {
+          "type": "object",
+          "properties": {
+            "o": {
+              "type": "string",
+              "pattern": "^o[0-9]+$",
+              "description": "当前观察编号，取自最新回包的 observation.o。"
+            },
+            "image_id": {
+              "type": "string",
+              "minLength": 1,
+              "description": "本局已交付图像的 image_id。"
+            },
+            "compare_image_id": {
+              "type": "string",
+              "minLength": 1,
+              "description": "可选。需要对照的另一张已交付图像，须与 image_id 不同。"
+            }
+          },
+          "required": [
+            "o",
+            "image_id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "tool",
+        "args"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

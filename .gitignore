@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+dist/
+bin/
+obj/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.venv/
+
+# Local inputs and generated state
+.env
+.env.*
+runtime/
+logs/
+BridgeRuntime/
+BepInEx/
+.verification/
+*.log
+*.rvdata2
+*.rgss3a
+*.dll
+*.exe
+*.zip
+*.mp4
+*.wav
+*.png

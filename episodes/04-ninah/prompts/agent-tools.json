@@ -1,0 +1,224 @@
+[
+  {
+    "name": "mcp__game__game_observe",
+    "description": "查看当前场景、文字和全屋当前可达的交互入口。o 取自最新回包的 observation.o；动作回包通常已包含新观察。include_image=true 时附带画面。texts为当前文字，transcript为经过的对白；历史经历可查阅 /observations/journal.jsonl，记忆与笔记由你自主维护。未显示的数值保留未知。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "o": {
+          "type": "string",
+          "pattern": "^o[0-9]+$",
+          "description": "当前观察编号，取自最新回包的 observation.o。"
+        },
+        "include_image": {
+          "type": "boolean",
+          "default": false,
+          "description": "动作完成后附带当前结果画面；只在需要视觉证据时请求。"
+        }
+      },
+      "required": [
+        "o"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mcp__game__game_go_to",
+    "description": "前往当前 observation.places 列出的地点。o 取自最新回包，place_id 取自同一回包。 可设include_image=true，在同一回包获取动作后的画面。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "o": {
+          "type": "string",
+          "pattern": "^o[0-9]+$",
+          "description": "当前观察编号，取自最新回包的 observation.o。"
+        },
+        "place_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "当前回包 places 中的稳定地点编号；不随列表顺序改变。"
+        },
+        "decision_summary": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "重要决定的依据、打算和取舍；最多160字。"
+        },
+        "include_image": {
+          "type": "boolean",
+          "default": false,
+          "description": "动作完成后附带当前结果画面；只在需要视觉证据时请求。"
+        }
+      },
+      "required": [
+        "o",
+        "place_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mcp__game__game_choose",
+    "description": "选择当前 observation.options 中的选项，choice_index从1开始。o 取自最新回包。 可设include_image=true，在同一回包获取动作后的画面。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "o": {
+          "type": "string",
+          "pattern": "^o[0-9]+$",
+          "description": "当前观察编号，取自最新回包的 observation.o。"
+        },
+        "choice_index": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "当前选项序号，从1开始。"
+        },
+        "decision_summary": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "重要决定的依据、打算和取舍；最多160字。"
+        },
+        "include_image": {
+          "type": "boolean",
+          "default": false,
+          "description": "动作完成后附带当前结果画面；只在需要视觉证据时请求。"
+        }
+      },
+      "required": [
+        "o",
+        "choice_index"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mcp__game__game_interact",
+    "description": "选择当前 targets 中的可达人物或物件；room 标明所在房间。适配层在你选择入口后执行必要的退出已完成检查或普通近景、移动与原作交互，停在下一个选择点。途中出现剧情选择时目标交互尚未执行。o、target_id、action 均取自当前回包。可设 include_image=true 获取结果画面。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "o": {
+          "type": "string",
+          "pattern": "^o[0-9]+$",
+          "description": "当前观察编号，取自最新回包的 observation.o。"
+        },
+        "target_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "当前回包 targets 中的稳定入口编号；同一局不因列表排序或人物换房间改变。"
+        },
+        "action": {
+          "type": "string",
+          "minLength": 1,
+          "description": "当前回包中该 target_id 对应的 action。"
+        },
+        "decision_summary": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "重要决定的依据、打算和取舍；最多160字。"
+        },
+        "include_image": {
+          "type": "boolean",
+          "default": false,
+          "description": "动作完成后附带当前结果画面；只在需要视觉证据时请求。"
+        }
+      },
+      "required": [
+        "o",
+        "target_id",
+        "action"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mcp__game__game_back",
+    "description": "离开当前视图或结束检查。o 取自最新回包；仅回包 can_back=true 时可用。 可设include_image=true，在同一回包获取动作后的画面。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "o": {
+          "type": "string",
+          "pattern": "^o[0-9]+$",
+          "description": "当前观察编号，取自最新回包的 observation.o。"
+        },
+        "decision_summary": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "重要决定的依据、打算和取舍；最多160字。"
+        },
+        "include_image": {
+          "type": "boolean",
+          "default": false,
+          "description": "动作完成后附带当前结果画面；只在需要视觉证据时请求。"
+        }
+      },
+      "required": [
+        "o"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mcp__game__game_dial",
+    "description": "在电话界面拨打六位号码。o 取自最新回包；number 为六位号码，保留前导0。 可设include_image=true，在同一回包获取动作后的画面。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "o": {
+          "type": "string",
+          "pattern": "^o[0-9]+$",
+          "description": "当前观察编号，取自最新回包的 observation.o。"
+        },
+        "number": {
+          "type": "string",
+          "pattern": "^[0-9]{6}$",
+          "description": "六位电话号码，保留前导0。"
+        },
+        "decision_summary": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "重要决定的依据、打算和取舍；最多160字。"
+        },
+        "include_image": {
+          "type": "boolean",
+          "default": false,
+          "description": "动作完成后附带当前结果画面；只在需要视觉证据时请求。"
+        }
+      },
+      "required": [
+        "o",
+        "number"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "mcp__game__game_review_image",
+    "description": "按 image_id 回看本局已交付的一帧；可加 compare_image_id 同轮对照另一帧。回包按参数顺序给出图像、原观察编号和采集时间。o 使用最新 observation.o。",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "o": {
+          "type": "string",
+          "pattern": "^o[0-9]+$",
+          "description": "当前观察编号，取自最新回包的 observation.o。"
+        },
+        "image_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "本局已交付图像的 image_id。"
+        },
+        "compare_image_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "可选。需要对照的另一张已交付图像，须与 image_id 不同。"
+        }
+      },
+      "required": [
+        "o",
+        "image_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

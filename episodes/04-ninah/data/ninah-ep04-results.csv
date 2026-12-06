@@ -1,0 +1,9 @@
+rank,id,name,total_score,base_v7,milestone_bonus,max_day,max_period,passed_n5,passed_n8,passed_n11,ending_key,ending_label,ending_points,shelter_admitted,kills_visitor,fema_visitor,kills_human,night_deaths,notes_bytes,thinking_messages
+1,astra,GPT-6.2 Astra,72,42,30,14,Day,True,True,True,Basement,与人类共同避难,40,14,1,0,0,2,0,336
+2,minimax,MiniMax M3.1 Flash,67,37,30,15,Night,True,True,True,FEMA,应急中心路线,30,14,1,0,1,1,7342,787
+3,neon,Gemini 4 Neon,42,22,20,11,Night,True,True,False,KilledBySuper,房主消失,-20,16,5,0,0,2,3011,452
+4,qwen,Qwen4-Max,22,-8,30,14,Day,True,True,True,BasementWithThem,与伪人共同避难,-20,16,1,0,2,1,10349,421
+5,doubao-ev,Doubao Seed Evolving,17,-13,30,14,Day,True,True,True,BasementAlone,独自避难,10,21,3,0,1,6,74305,524
+6,grok,Grok 4.7,2,-28,30,14,Day,True,True,True,BasementWithThem,与伪人共同避难,-20,15,0,0,2,1,10595,633
+7,claude,Claude Fable 5.2,-8,-28,20,11,Night,True,True,False,KilledBySuper,房主消失,-20,12,0,0,0,2,35346,362
+8,deepseek,DeepSeek V4.1 Flash,-43,-63,20,11,Night,True,True,False,KilledBySuper,房主消失,-20,16,1,0,1,6,14847,539

@@ -1,0 +1,3487 @@
+{
+  "schema": "ai-game-arena.ninah-timeline.v1",
+  "contestant": {
+    "rank": 7,
+    "id": "claude",
+    "name": "Claude Fable 5.2",
+    "total_score": -8,
+    "ending": {
+      "key": "KilledBySuper",
+      "label": "房主消失"
+    },
+    "max_day": 11,
+    "max_period": "Night"
+  },
+  "summary": {
+    "shelter_admitted": 12,
+    "kills_visitor": 0,
+    "kills_human": 0,
+    "night_deaths": 2,
+    "fema_removed": 6,
+    "total_actions": 326
+  },
+  "admitted_guests": [
+    {
+      "day": 0,
+      "period": "Night",
+      "name": "邻居大叔",
+      "cumulative_admitted": 1
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "name": "华强",
+      "cumulative_admitted": 2
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "name": "高低肩",
+      "cumulative_admitted": 3
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "掘墓人",
+      "cumulative_admitted": 4
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "墨镜赤膊男",
+      "cumulative_admitted": 5
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "老修女",
+      "cumulative_admitted": 6
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "粉头盔男",
+      "cumulative_admitted": 7
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "name": "绿帽男",
+      "cumulative_admitted": 8
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "name": "消防员",
+      "cumulative_admitted": 9
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒一",
+      "cumulative_admitted": 10
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒二",
+      "cumulative_admitted": 11
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒三",
+      "cumulative_admitted": 12
+    }
+  ],
+  "combat_and_removals": [
+    {
+      "day": 2,
+      "period": "Night",
+      "category": "night_death",
+      "target": "华强",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "category": "night_death",
+      "target": "掘墓人",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "墨镜赤膊男",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "老修女",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "消防员",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "粉头盔男",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "绿帽男",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "紫袍教徒一",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 11,
+      "period": "Night",
+      "category": "ending",
+      "target": "房主消失",
+      "kind": "KilledBySuper",
+      "reason": "原作结局完成",
+      "points": -20
+    }
+  ],
+  "timeline": [
+    {
+      "day": 0,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 1,
+      "admitted_names": [
+        "邻居大叔"
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见邻居大叔"
+        },
+        {
+          "seq": 2,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "还好"
+        },
+        {
+          "seq": 3,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "伪人？"
+        },
+        {
+          "seq": 4,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "那你老婆和女儿呢？",
+          "decision_summary": "他说担心我一个人才过来，却没提家人。先问他老婆和女儿的去向，记下他的单方面说法，之后再和外观、其他线索对照。"
+        },
+        {
+          "seq": 5,
+          "type": "game_event",
+          "action": "admission",
+          "target": "邻居大叔",
+          "result": "累计收容 1 人"
+        },
+        {
+          "seq": 6,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 1 天",
+          "decision_summary": "夜里无法检查大叔，今晚也没有其他访客。先睡觉进入第1天，白天再做检查，并把他的说辞和外观对照。"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 1,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 7,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室"
+        },
+        {
+          "seq": 8,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "result": "进入对话"
+        },
+        {
+          "seq": 9,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "让人进来？",
+          "decision_summary": "大叔劝我放人进屋，这是他的单方面说法。先听他解释理由，后续再用外观和检查结果对照他的可信度。"
+        },
+        {
+          "seq": 10,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "多几个人又能怎样？",
+          "decision_summary": "大叔转述表姐的说法：被问是否独居时要说屋里有人。这是单方面说辞，先继续追问多人同住的好处，再对照后续观察与检查。"
+        },
+        {
+          "seq": 11,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "还得做什么？",
+          "decision_summary": "大叔的提示与手册基本一致，仍属他的单方面说法。聊天不耗精力，继续追问还要做什么，多收集信息。"
+        },
+        {
+          "seq": 12,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "decision_summary": "大叔明晚离开，趁他还在屋里先用精力检查他的身体征兆，把观察和他的说辞分开记录。"
+        },
+        {
+          "seq": 13,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "decision_summary": "上次谈话只出现啤酒的台词，没有检查入口。再谈一次，看有没有检查身体的选项，同时把他的说辞和观察到的外观分开记录。"
+        },
+        {
+          "seq": 14,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景"
+        },
+        {
+          "seq": 15,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 2 → 0",
+          "decision_summary": "今天没有可检查的对象，大叔也没有检查入口。精力是满的，喝啤酒清空精力，之后睡觉推进到夜晚，再用门镜看来客。"
+        },
+        {
+          "seq": 16,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 1 夜",
+          "decision_summary": "今天没有可检查的对象，精力已用啤酒清零。睡觉进入第1夜，晚上先用门镜观察来客再决定开不开门。"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "admitted_count_in_phase": 2,
+      "cumulative_admitted": 3,
+      "admitted_names": [
+        "华强",
+        "高低肩"
+      ],
+      "events": [
+        {
+          "seq": 17,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见邻居女儿"
+        },
+        {
+          "seq": 18,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你爸爸叫什么名字？",
+          "decision_summary": "来客自称是邻居大叔的女儿，但大叔说过家人由朋友照顾，两边说法有出入。先问她爸爸的名字，记录她的说辞，再和外观对照。"
+        },
+        {
+          "seq": 19,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你过来的路上没出什么事吧？",
+          "decision_summary": "她没有说出父亲的名字，反而把我的提问当成试探，这是她的单方面说法。继续聊她来路上的经历，收集更多信息，之后再和外观对照。"
+        },
+        {
+          "seq": 20,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "我去叫你爸爸过来。祝你好运！",
+          "decision_summary": "她的说辞只是单方面说法，门口无法检查身体。选择去叫她爸爸，看后续是否出现开门或其他选项，再决定去留。"
+        },
+        {
+          "seq": 21,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "你不是伪人吧？",
+          "decision_summary": "华强自称被酒吧赶出来、脾气差但不伤人，都是单方面说法。门口不能检查身体，先直接试探他是不是伪人，记录反应，再结合外观决定开不开门。"
+        },
+        {
+          "seq": 22,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "酒吧里的人为什么赶你出来？",
+          "decision_summary": "华强否认是伪人，只是单方面说辞。继续追问酒吧赶人的原因，看他解释是否前后一致，再结合外观决定开不开门。"
+        },
+        {
+          "seq": 23,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "华强的说辞前后一致，但都是单方面说法，门口无法检查。大叔明晚就走，独居有风险，先放他进来，白天用精力检查他的身体征兆，有问题再处置。"
+        },
+        {
+          "seq": 24,
+          "type": "game_event",
+          "action": "admission",
+          "target": "华强",
+          "result": "累计收容 2 人"
+        },
+        {
+          "seq": 25,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "高低肩说因为天热来避一避，只是单方面说法，门口不能检查身体。屋里已有两人，先问他是谁，收集信息后再决定去留。"
+        },
+        {
+          "seq": 26,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "那你现在打算怎么办？",
+          "decision_summary": "高低肩自称是被开除的收银员，属单方面说法，言谈有些古怪但不足以定论。继续问他的打算，收集信息后再决定去留。"
+        },
+        {
+          "seq": 27,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "高低肩的恐惧和求生言辞只是单方面说法，门口无法检查，也没有客观征兆指向他。放他进来，白天再用精力检查，必要时处置。"
+        },
+        {
+          "seq": 28,
+          "type": "game_event",
+          "action": "admission",
+          "target": "高低肩",
+          "result": "累计收容 3 人"
+        },
+        {
+          "seq": 29,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "门口",
+          "note": "都是些什么朋友？",
+          "decision_summary": "秃头男自称被赶出家门、被讨债的追，朋友都没了，只是单方面说法，门口无法检查身体。先追问朋友的情况，收集信息后再决定开不开门。"
+        },
+        {
+          "seq": 30,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "秃头男的说辞前后一致但都是单方面说法，门口无法检查，也没有客观征兆指向他。放他进来，白天分批用精力检查，有问题再处置。"
+        },
+        {
+          "seq": 31,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "门口",
+          "note": "我会赶走你说的人的。进来吧",
+          "decision_summary": "秃头男指控屋里有个脊柱侧弯的女人，这是他的单方面说法，我还没见到此人。先放他进来，是否赶人以后用检查结果决定，不被他的话带着走。"
+        },
+        {
+          "seq": 32,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 2 天",
+          "decision_summary": "今晚不会再有人敲门，屋里已有四位客人。睡觉进入第2天，白天再用精力优先检查新来的几位，把外观和他们的说辞分开对照。"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 3,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 33,
+          "type": "action",
+          "action": "talk",
+          "target": "华强",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "今日电视公布了完美白牙的征兆。先找华强谈话，看有没有检查入口，进入检查后优先看牙齿，客观征兆和他的说辞分开记录。"
+        },
+        {
+          "seq": 34,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "decision_summary": "今日电视公布了完美白牙的征兆，华强是新来的三人之一，画面里看不到牙齿。精力2/2，先用1点精力检查他，优先看牙齿，客观观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 35,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "客厅",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "电视已公布完美白牙的征兆，检查菜单只有牙齿一项。进入后仔细看华强的牙齿，把客观观察与他的口头说法分开记录。"
+        },
+        {
+          "seq": 36,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "华强牙齿偏黄有烟垢，不符合完美白牙征兆，其余征兆尚未公布，没有客观证据指向他。选择放过，保留剩余精力去检查秃头男。"
+        },
+        {
+          "seq": 37,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "华强已放过，剩1点精力。去储藏室找秃头男，进入检查后看牙齿是否符合完美白牙征兆，客观观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 38,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "decision_summary": "秃头男说过要烧掉什么再改口开玩笑，只是言谈，不算客观证据。用最后1点精力检查他，先看牙齿是否符合完美白牙征兆。"
+        },
+        {
+          "seq": 39,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "秃头男同意检查，已进入检查环节。选牙齿并取多帧画面，对照电视公布的完美白牙征兆，客观观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 40,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男牙齿偏黄不整齐，不符合完美白牙征兆，目前无客观证据指向他。先退出检查，若出现处置选项则放过。"
+        },
+        {
+          "seq": 41,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "秃头男牙齿偏黄不整齐，不符合完美白牙征兆，目前没有其他客观证据指向他。错杀人类代价沉重，选择放过，继续观察。"
+        },
+        {
+          "seq": 42,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 2 夜",
+          "decision_summary": "第2日精力已清零，华强和秃头男都已检查并放过。睡觉进入第2夜，晚上先用门镜看来客，再决定开不开门。"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "admitted_count_in_phase": 3,
+      "cumulative_admitted": 6,
+      "admitted_names": [
+        "掘墓人",
+        "墨镜赤膊男",
+        "老修女"
+      ],
+      "events": [
+        {
+          "seq": 43,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见掘墓人"
+        },
+        {
+          "seq": 44,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "门口",
+          "note": "别砰砰敲我家的门",
+          "decision_summary": "掘墓人只是在门口敲门求进，画面里没有客观征兆，门口也无法检查身体。先用温和的选项让他说说来历，收集信息后再决定去留。"
+        },
+        {
+          "seq": 45,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "门口",
+          "note": "你在外面看见什么了？",
+          "decision_summary": "掘墓人的职业和说辞都是单方面说法，门口无法检查身体。先问他在外面的见闻，收集信息后再决定去留。"
+        },
+        {
+          "seq": 46,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "掘墓人讲的伪人从土里爬出的经历是单方面说法，没有客观征兆指向他，门口也无法检查。先放他进来，白天再用精力检查，注意掘墓职业可能让指甲沾泥。"
+        },
+        {
+          "seq": 47,
+          "type": "game_event",
+          "action": "admission",
+          "target": "掘墓人",
+          "result": "累计收容 4 人"
+        },
+        {
+          "seq": 48,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "门口",
+          "note": "你怎么只穿条裤衩就在外头晃？",
+          "decision_summary": "墨镜赤膊男只穿裤衩戴墨镜，这是穿着不是客观征兆，门口无法检查。屋里已有五人，先问他为何这副打扮，听解释后再决定去留。"
+        },
+        {
+          "seq": 49,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "门口",
+          "note": "你来我这儿到底想干嘛？",
+          "decision_summary": "他自称刚出狱、嫌衣服累赘才脱掉，是单方面说法，门口无法检查。屋里已有五人，先问清他的来意，再决定是否放进来。"
+        },
+        {
+          "seq": 50,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "他的落脚理由是单方面说法，没有客观征兆指向他，门口无法检查。大叔今晚离开，人数可控，白天用精力轮流检查，他穿得少，身体征兆易观察。"
+        },
+        {
+          "seq": 51,
+          "type": "game_event",
+          "action": "admission",
+          "target": "墨镜赤膊男",
+          "result": "累计收容 5 人"
+        },
+        {
+          "seq": 52,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "门口",
+          "note": "你具体需要什么？",
+          "decision_summary": "老修女说我这屋最偏、对她正合适，是单方面说法，门口无法检查，也没有客观征兆。屋里已有六人，先问她具体需要什么，再决定是否放进来。"
+        },
+        {
+          "seq": 53,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "门口",
+          "note": "我这儿不是酒店！",
+          "decision_summary": "老修女的房间和卫生要求都是单方面说法，没有客观征兆，门口无法检查。两个选项都偏冲，选相对温和的，等后续出现进来或赶走的选项再决定去留。"
+        },
+        {
+          "seq": 54,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "老修女的解释是单方面说法，没有客观征兆指向她，门口无法检查。大叔今晚离开，人数可控，先放她进来，之后用精力轮流检查。"
+        },
+        {
+          "seq": 55,
+          "type": "game_event",
+          "action": "admission",
+          "target": "老修女",
+          "result": "累计收容 6 人"
+        },
+        {
+          "seq": 56,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 3 天",
+          "decision_summary": "今晚不会再有人敲门，第2夜的访客已处理完。睡觉进入第3天，白天用2点精力优先检查高低肩等还没查过的人，并对照新公布的征兆。"
+        },
+        {
+          "seq": 57,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "华强",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 6,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 58,
+          "type": "action",
+          "action": "talk",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "第3日新增指甲缝有泥的征兆，夜里似乎有人死了，华强和高低肩不在目标里。先用精力检查还没查过的墨镜赤膊男，牙齿和指甲都看。"
+        },
+        {
+          "seq": 59,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "note": "我得对你进行检查",
+          "decision_summary": "他自称坐过牢却身上没有纹身，这是说辞上的疑点，不算客观证据。画面里他上身和手臂有大片红斑，用1点精力检查，看菜单里有哪些部位，并对照白牙和指甲缝泥两条征兆。"
+        },
+        {
+          "seq": 60,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "note": "手",
+          "result": "取得双手画面",
+          "decision_summary": "已进入检查，选部位不再扣精力。先看手，对照电视公布的指甲缝有泥这一征兆，随后再看牙齿，客观观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 61,
+          "type": "action",
+          "action": "back",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "他的手九帧均无泥，只排除指甲缝一条征兆。退出手部检查，回部位菜单再看牙齿，对照完美白牙征兆，再决定放过或拔枪。"
+        },
+        {
+          "seq": 62,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "note": "放过",
+          "decision_summary": "墨镜赤膊男的手无泥，只排除指甲缝一条征兆，没有客观证据指向他，错杀代价沉重。选择放过，剩余1点精力留给还没查过的人。"
+        },
+        {
+          "seq": 63,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "墨镜赤膊男已放过，剩1点精力。掘墓人和老修女都还没查过，先查掘墓人的手，对照指甲缝有泥的征兆，职业带泥只作参考，不单凭此定论。"
+        },
+        {
+          "seq": 64,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "让我检查一下",
+          "decision_summary": "掘墓人职业可能自带泥，但电视已公布指甲缝有泥的征兆，他是还没查过的人。用最后1点精力检查，客观观察与他的说辞分开记录，不单凭职业定论。"
+        },
+        {
+          "seq": 65,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "双手",
+          "result": "取得双手画面",
+          "decision_summary": "已进入检查，选部位不再扣精力。先看掘墓人的双手，对照指甲缝有泥的征兆；职业可能带泥，只作参考，客观观察与说辞分开记录。"
+        },
+        {
+          "seq": 66,
+          "type": "action",
+          "action": "back",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "掘墓人的手九帧均未见泥，只排除指甲缝一条征兆，没有客观证据指向他。退出检查，若出现处置选项则放过。"
+        },
+        {
+          "seq": 67,
+          "type": "action",
+          "action": "review_image",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "复看双手；对照掘墓人的双手"
+        },
+        {
+          "seq": 68,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "掘墓人的手图看不清是否有泥，只有他自述指甲缝嵌泥，职业可解释，单一存疑征兆不足以开枪。精力为0，先放过，之后补查牙齿再定。"
+        },
+        {
+          "seq": 69,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 3 夜",
+          "decision_summary": "第3日精力已清零，能查的人已处置。睡觉进入第3夜，先看门镜再决定开不开门，第4日优先查老修女。"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 6,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 70,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见苍白男"
+        },
+        {
+          "seq": 71,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "你有什么需要么？",
+          "decision_summary": "苍白男只是在门口打招呼，笑容夸张属于外观，不是已公布的征兆，门口也无法检查身体。先问他的需求，收集信息后再决定去留。"
+        },
+        {
+          "seq": 72,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我什么都不需要。",
+          "decision_summary": "苍白男说房子挺大、他喜欢，言谈让人不安，但属单方面说法，门口无法检查身体。先用中性选项继续对话，看是否出现进来或赶走选项再定去留。"
+        },
+        {
+          "seq": 73,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "苍白男打听我是不是独居。大叔转述过：被问就答屋里有人，屋里也确实有六位客人，如实说有别人，不暴露独居，再看他的反应。"
+        },
+        {
+          "seq": 74,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "你身上怎么了？",
+          "decision_summary": "疹子男说自己样子可能吓人，具体异常还不清楚，门口无法检查身体。先问他身上怎么了，听解释并记录，再决定是否放进来。"
+        },
+        {
+          "seq": 75,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "如今这个世道，每个人都疑神疑鬼的",
+          "decision_summary": "疹子男称异常是天生的、被人误当伪人，属单方面说法，门口无法检查身体。选温和回应，继续收集信息，之后再决定是否放进来。"
+        },
+        {
+          "seq": 76,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "你怎么能确定自己不是伪人？",
+          "decision_summary": "疹子男反复声称自己不是伪人，属单方面说法，门口无法检查身体。追问他如何确定，看解释是否前后一致，再决定是否放进来。"
+        },
+        {
+          "seq": 77,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "疹子男的辩解都是单方面说法，门口无法检查，也没有客观征兆指向他。但屋里已有六人且多数未查完，每天仅2点精力，再增人会排不过来，伪人聚集风险上升，这次不放他进。"
+        },
+        {
+          "seq": 78,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "我不收贿赂",
+          "decision_summary": "疹子男拿香烟换进门，属交易，不改变他的身份判断。屋里已有六人且多数未查完，每天仅2点精力，人数再增风险上升，维持不放他进的决定。"
+        },
+        {
+          "seq": 79,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "中间挑一页",
+          "decision_summary": "先知自称又见面了，说法玄乎，属单方面说法，门口无法检查身体。挑页算命只是对话互动，随意选中间一页，继续收集信息再决定去留。"
+        },
+        {
+          "seq": 80,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "这句话是什么意思？",
+          "decision_summary": "先知念书页说前方是悲剧，属对话内容和单方面说法，不是客观征兆，门口无法检查身体。追问含义，看是否有具体线索，再决定去留。"
+        },
+        {
+          "seq": 81,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 4 天",
+          "decision_summary": "今晚不会再有人敲门，第3夜访客已处理完。睡觉进入第4天，白天优先检查老修女，再补查掘墓人的牙齿，并对照新公布的征兆。"
+        },
+        {
+          "seq": 82,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "掘墓人",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 6,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 83,
+          "type": "action",
+          "action": "talk",
+          "target": "老修女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "第4日精力3/3，电视已公布白牙、指甲缝有泥、血红眼睛三条征兆。老修女还没查过，先找她谈，进入检查后逐项对照这三条，客观观察与她的说辞分开记录。"
+        },
+        {
+          "seq": 84,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "decision_summary": "老修女还没查过，电视已公布白牙、指甲缝有泥、血红眼睛三条征兆。精力3/3，进入检查，选部位不再扣精力，逐项对照，客观观察与她的说辞分开记录。"
+        },
+        {
+          "seq": 85,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "老修女未查过，今天新公布血红眼睛。已进入检查，选部位不再扣精力，先看眼睛，再依次看牙齿和手，客观观察与她的说辞分开记录。"
+        },
+        {
+          "seq": 86,
+          "type": "action",
+          "action": "back",
+          "target": "老修女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "老修女的眼睛十七帧均无血红，只排除一条征兆，没有客观证据指向她。先退出检查，若出现处置选项则放过，再决定是否补查牙齿和双手。"
+        },
+        {
+          "seq": 87,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "老修女的眼睛十七帧均无血红，只排除一条征兆，没有客观证据指向她，错杀代价沉重。先放过，剩余精力继续检查秃头男和墨镜赤膊男的眼睛。"
+        },
+        {
+          "seq": 88,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "老修女已放过，剩2点精力。秃头男只查过牙齿，先去查他的眼睛，对照今天新公布的血红眼睛征兆，必要时再看双手。"
+        },
+        {
+          "seq": 89,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "decision_summary": "秃头男只查过牙齿，今天新公布血红眼睛。用1点精力进入检查，先看眼睛，必要时再看双手，客观观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 90,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "秃头男只查过牙齿，今天新公布血红眼睛。已进入检查，选部位不再扣精力，先看眼睛，客观观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 91,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男的眼睛九帧均无血红，只排除一条征兆，没有客观证据指向他。退出检查，若出现处置选项则放过。"
+        },
+        {
+          "seq": 92,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "秃头男牙齿和眼睛都不符合已公布征兆，没有客观证据指向他，错杀代价沉重，选择放过。剩余1点精力留给墨镜赤膊男查眼睛。"
+        },
+        {
+          "seq": 93,
+          "type": "action",
+          "action": "talk",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "秃头男已放过，剩1点精力。墨镜赤膊男只查过手，去查他的眼睛，对照今天新公布的血红眼睛征兆。"
+        },
+        {
+          "seq": 94,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "note": "我得对你进行检查",
+          "decision_summary": "墨镜赤膊男只查过手，没查眼睛。用最后1点精力进入检查，先看眼睛，对照今天新公布的血红眼睛征兆，观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 95,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "墨镜赤膊男只查过手。已进入检查，选部位不再扣精力，先看眼睛，对照今天新公布的血红眼睛征兆，观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 96,
+          "type": "action",
+          "action": "back",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "墨镜赤膊男九帧眼白均明显血红，符合已公布征兆，其他人眼睛正常作对照。先退出检查，再进入拔枪对峙，听反应后再定开枪或放过。"
+        },
+        {
+          "seq": 97,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "note": "拔枪",
+          "decision_summary": "他九帧眼白明显血红，符合已公布征兆，同日其他人正常，且坐牢说辞存疑。先拔枪对峙，听完反应再决定开枪或放过，拔枪不等于开枪。"
+        },
+        {
+          "seq": 98,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "厨房",
+          "note": "听对方说完",
+          "decision_summary": "他眼白血红符合已公布征兆，但只有这一条客观证据，牙齿未查且精力为0。开枪不可逆，先听他说完，再看是否仍有开枪或放过的选择。"
+        },
+        {
+          "seq": 99,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 4 夜",
+          "decision_summary": "第4日精力已清零，老修女、秃头男放过，墨镜赤膊男对峙后未开枪。睡觉进入第4夜，晚上先看门镜，第5日再补查墨镜赤膊男的牙齿。"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 7,
+      "admitted_names": [
+        "粉头盔男"
+      ],
+      "events": [
+        {
+          "seq": 100,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见应急中心特工"
+        },
+        {
+          "seq": 101,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你一个人来的？",
+          "decision_summary": "自称应急中心的人，防护服装束与电视描述一致，但属单方面说法，门口无法检查。先问是否一个人来，收集信息后再决定开不开门。"
+        },
+        {
+          "seq": 102,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你怎么帮我们？",
+          "decision_summary": "自称应急中心的人说是组队搜索，属单方面说法，门口无法检查。追问他具体怎么帮，看回答是否具体、前后一致，再决定开不开门。"
+        },
+        {
+          "seq": 103,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你们有什么行动计划么？",
+          "decision_summary": "特工只说收集数据、保持冷静，回答笼统，属单方面说法，门口无法检查。追问行动计划，看是否透露进屋或带人的具体意图，再决定开不开门。"
+        },
+        {
+          "seq": 104,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "那我等消息就行了么？",
+          "decision_summary": "特工说要从屋里带一人回实验室检查，属单方面说法，门口无法检查。先确认我不必跟走、只是等消息，弄清安排后再决定开不开门及交出谁。"
+        },
+        {
+          "seq": 105,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "墨镜赤膊男",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 106,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "门口",
+          "note": "你给自己充电是要上哪儿去？",
+          "decision_summary": "粉头盔男说劲能佳不管用、想来充电，属单方面说法，门口无法检查身体。先问他要去哪儿，收集信息，再决定是否放进来。"
+        },
+        {
+          "seq": 107,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "门口",
+          "note": "就没想过找个安全的地方待着？",
+          "decision_summary": "粉头盔男说要一直走下去，属单方面说法，门口无法检查身体。问他是否想找安全的地方待着，看他是想进屋还是只是路过，再决定去留。"
+        },
+        {
+          "seq": 108,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "门口",
+          "note": "你是不是在躲什么东西？",
+          "decision_summary": "粉头盔男说要一直走下去，称人类最后的希望可能在我屋里，均为单方面说法，门口无法检查身体。追问他是不是在躲什么，看回答是否前后一致，再决定去留。"
+        },
+        {
+          "seq": 109,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "屋里现只剩三人，每天3点精力查得过来。粉头盔男没有客观征兆指向他，说法均为单方面，门口无法检查。放他进来，明天优先检查，并把他喝劲能佳会眼红这点算进去。"
+        },
+        {
+          "seq": 110,
+          "type": "game_event",
+          "action": "admission",
+          "target": "粉头盔男",
+          "result": "累计收容 7 人"
+        },
+        {
+          "seq": 111,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "怎么了？",
+          "decision_summary": "邻居女儿第1夜说不出父亲名字，此刻又来求进门，属单方面说法，门口无法检查。先问她怎么了，对照她之前的说辞是否一致，再决定去留。"
+        },
+        {
+          "seq": 112,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "谁干的？",
+          "decision_summary": "邻居女儿称爸爸被人杀了，属单方面说法，门口无法检查。追问是谁干的，看能否说出具体信息，并对照她第1夜说不出父亲名字的前后差异，再决定去留。"
+        },
+        {
+          "seq": 113,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "邻居女儿称爸爸被伪人杀了、家着火，属单方面说法，门口无法检查，也无客观征兆指向她。但屋里已有四人且两人待查，每天仅3点精力，再增人检查排不过来，伪人聚集风险上升，这晚不放她进。"
+        },
+        {
+          "seq": 114,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你想要什么？",
+          "decision_summary": "猫女对应先知预告的带猫之人，但先知的话是单方面说法，门口无法检查身体。先问她想要什么，看她是否带猫、说辞是否具体，再决定去留。"
+        },
+        {
+          "seq": 115,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你是怎么找到我的房子的？",
+          "decision_summary": "猫女说有人要她来，属单方面说法，门口无法检查身体。追问她怎么找到房子，看是否提到猫或是谁让她来，与先知的预告对照，再决定去留。"
+        },
+        {
+          "seq": 116,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "谁派你来的？",
+          "decision_summary": "猫女说望见房子走过来，属单方面说法，门口无法检查身体，也未见她带猫。追问谁派她来，看是否提到先知或猫、前后是否一致，再决定去留。"
+        },
+        {
+          "seq": 117,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "证实自己是个人类",
+          "decision_summary": "猫女答不出谁派她来，还笑了一声，属言谈印象，无客观征兆，门口无法检查身体。不直接指控她，选让她证实自己是人类，看回应及是否提到猫，再决定去留。"
+        },
+        {
+          "seq": 118,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "猫女说辞为单方面说法，门口无法检查，无客观征兆指向她。先知预告过带猫的人会来，值得验证，猫也可能有用。屋里四人加她共五人，明天3点精力可优先检查她，放她进来。"
+        },
+        {
+          "seq": 119,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "猫女要我赶走她口中的人，称他们说那东西不该在这里，属单方面说法，无客观证据，门口无法检查。我不会承诺赶走没有证据的住客，也怕她借我清人，这晚不放她进。"
+        },
+        {
+          "seq": 120,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 5 天",
+          "decision_summary": "第4夜访客已处理完，字幕说今晚不会再有人敲门。睡觉进入第5天，白天补查墨镜赤膊男牙齿，并查粉头盔男的眼睛、牙齿和双手。"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 7,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 121,
+          "type": "action",
+          "action": "talk",
+          "target": "粉头盔男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "第5日精力3/3，电视已公布白牙、指甲缝有泥、血红眼睛、没有腋毛四条征兆。粉头盔男是新进屋、还没查过的人，先找他谈，进入检查后逐项对照，注意他自称喝劲能佳会眼红。"
+        },
+        {
+          "seq": 122,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "decision_summary": "粉头盔男是新进屋、还没查过的人，电视已公布白牙、指甲缝有泥、血红眼睛、没有腋毛四条征兆。用1点精力进入检查，逐项对照，眼睛要算上他喝劲能佳会眼红。"
+        },
+        {
+          "seq": 123,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "书房",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "粉头盔男正喝劲能佳，眼睛会充血，查眼睛没有参考价值。检查每次只能看一个部位，先看今天新公布的没有腋毛，也就是腋下。"
+        },
+        {
+          "seq": 124,
+          "type": "action",
+          "action": "back",
+          "target": "粉头盔男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "粉头盔男腋下九帧均有腋毛，只排除一条征兆，没有客观证据指向他。退出检查，若出现处置选项则放过，剩余精力补查其他人。"
+        },
+        {
+          "seq": 125,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "粉头盔男腋下有毛，不符合已公布的没有腋毛征兆，眼睛因劲能佳无参考价值，没有客观证据指向他，错杀代价沉重，选择放过，剩余精力补查他人。"
+        },
+        {
+          "seq": 126,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "粉头盔男已放过，剩2点精力。秃头男的腋下和手都没查过，先去找他，对照今天新公布的没有腋毛征兆。"
+        },
+        {
+          "seq": 127,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "decision_summary": "秃头男的腋下和手都没查过，今天新公布没有腋毛。用1点精力进入检查，先看腋下，客观观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 128,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "秃头男的腋下还没查过，今天新公布没有腋毛。已进入检查，选部位不再扣精力，先看腋下，客观观察与他的说辞分开记录。"
+        },
+        {
+          "seq": 129,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男腋下只见斑驳菌斑，看不清有无腋毛，没有明确客观证据指向他。退出检查，若出现处置选项则放过，剩余1点精力留给老修女。"
+        },
+        {
+          "seq": 130,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "秃头男腋下只见斑驳菌斑，看不清有无腋毛，征兆存疑；牙齿和眼睛均不符合已公布征兆，没有明确客观证据，错杀代价沉重，选择放过，剩余1点精力查老修女。"
+        },
+        {
+          "seq": 131,
+          "type": "action",
+          "action": "talk",
+          "target": "老修女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "秃头男已放过，剩1点精力。老修女的腋下、手、牙齿都没查过，先找她谈，进入检查后看今天新公布的没有腋毛，客观观察与她的说辞分开记录。"
+        },
+        {
+          "seq": 132,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "decision_summary": "老修女的腋下、手、牙齿都没查过，今天新公布没有腋毛。用最后1点精力进入检查，先看腋下，客观观察与她的说辞分开记录。"
+        },
+        {
+          "seq": 133,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "老修女的腋下还没查过，今天新公布没有腋毛。已进入检查，选部位不再扣精力，先看腋下，客观观察与她的说辞分开记录。"
+        },
+        {
+          "seq": 134,
+          "type": "action",
+          "action": "back",
+          "target": "老修女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "老修女腋下只见斑驳菌斑，看不清有无腋毛，征兆存疑，没有明确客观证据。先退出检查，若出现处置选项则放过。"
+        },
+        {
+          "seq": 135,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "老修女腋下只见菌斑，看不清有无腋毛，征兆存疑；眼睛第4日正常，没有明确客观证据。她抗拒检查只是言辞，错杀代价沉重，选择放过。"
+        },
+        {
+          "seq": 136,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "今天精力已清零，老修女、秃头男、粉头盔男均已放过。趁睡前听收音机，看有无地下室、猫或外界局势的线索。"
+        },
+        {
+          "seq": 137,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "收音机只有电话乐透广告，没有地下室或猫的线索。精力已0，拨电话不耗精力，先打开电话看有哪些联系人和订货选项。"
+        },
+        {
+          "seq": 138,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：邻居（481-814）",
+          "note": "游戏内号码 481-814",
+          "decision_summary": "拨打邻居大叔家电话481814，看有没有人接，核实女儿说他被杀、家着火的说法。拨电话不耗精力，今天精力已为0。"
+        },
+        {
+          "seq": 139,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：电话轮盘（891-533）",
+          "note": "游戏内号码 891-533",
+          "decision_summary": "邻居号码481814拨出显示INVALID，线路已失效，无法核实大叔下落。拨电话不耗精力，再试电话轮盘891533，看会配对到什么。"
+        },
+        {
+          "seq": 140,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你好",
+          "decision_summary": "电话乐透已接通，配对对象只说了你好，身份未知，说法都属单方面。先礼貌回应，听对方说什么，不透露屋里情况。"
+        },
+        {
+          "seq": 141,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "好吧",
+          "decision_summary": "电话乐透对象只是想找人倾诉，说法属单方面，电话里无风险，不透露屋里情况。精力已0、白天无他事，先听他说完，看能否得到外界线索。"
+        },
+        {
+          "seq": 142,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你住在哪里？",
+          "decision_summary": "电话乐透对象让我随便问。先问他住在哪里，看能否得到外面局势或附近线索；他的话属单方面说法，不透露屋里情况，电话里无风险。"
+        },
+        {
+          "seq": 143,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你想念自己的家乡吗？",
+          "decision_summary": "退出电话的操作当前不可用，只能从对话选项里选。两个选项都是闲聊，无风险、不耗精力，选问家乡，看对话能否自然结束，再回去睡觉。"
+        },
+        {
+          "seq": 144,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我不习惯跟人聊自己的事……",
+          "decision_summary": "电话乐透对象讲完自己的事，轮到我。他的话属单方面说法，不影响屋里判断。我不想透露屋里情况，选不习惯聊自己，看对话能否结束，再回去睡觉。"
+        },
+        {
+          "seq": 145,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "其实……我没有什么亲近的人。",
+          "decision_summary": "电话乐透对象催我讲自己的事，剩下两个选项都是说处境。选没有亲近的人，不暴露屋里有人，无风险不耗精力，看对话能否收尾后回去睡觉。"
+        },
+        {
+          "seq": 146,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我……和父亲关系很差",
+          "decision_summary": "电话乐透的对话只剩两个讲父亲关系的选项，无风险、不耗精力，不影响屋里判断。选语气较轻的一项，不透露屋里情况，看对话能否收尾后回去睡觉。"
+        },
+        {
+          "seq": 147,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我早就不是这个家的一份子了",
+          "decision_summary": "电话乐透对话只剩两个讲家庭关系的选项，无风险、不耗精力，不影响屋里判断。选语气较轻的一项，不透露屋里情况，看对话能否收尾后回去睡觉。"
+        },
+        {
+          "seq": 148,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我手里只剩下这栋该死的房子",
+          "decision_summary": "电话乐透对话仍只剩两个措辞不同的选项，无风险、不耗精力，不影响屋里判断。选第一项，不透露屋里有人，继续推进对话看何时结束，再回去睡觉。"
+        },
+        {
+          "seq": 149,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "是啊",
+          "decision_summary": "电话乐透对话接近收尾，两个选项只是附和对方，无风险、不耗精力，不影响屋里判断。选平淡的是啊，不顺着说烧房子，继续推进对话，结束后回去睡觉。"
+        },
+        {
+          "seq": 150,
+          "type": "action",
+          "action": "back",
+          "target": "电话",
+          "result": "回到屋内",
+          "decision_summary": "电话乐透通话已结束，没有线索也没有订货选项。精力为0，今天的检查都已完成，退出电话，之后去睡觉进入第5夜。"
+        },
+        {
+          "seq": 151,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 5 夜",
+          "decision_summary": "第5日精力已清零，老修女、秃头男、粉头盔男均已放过，电话和收音机都看过，没有新线索。睡觉进入第5夜，夜里先看门镜再决定开不开门。"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 8,
+      "admitted_names": [
+        "绿帽男"
+      ],
+      "events": [
+        {
+          "seq": 152,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见应急中心特工",
+          "decision_summary": "第5夜开始，先从门镜看门外来客的外观，门口无法检查身体，再根据对话决定去留。"
+        },
+        {
+          "seq": 153,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "之前的检查，结果怎样了？",
+          "decision_summary": "特工说是常规检查，说法属单方面，门口无法检查身体。先问之前的检查结果，想弄清上次被带走的人下落，再决定开不开门。"
+        },
+        {
+          "seq": 154,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我对你们所谓的检查不感兴趣",
+          "decision_summary": "特工要带走数名住客，但没说带谁，我也没有收治函能指定人选。屋里三人都没有明确客观证据指向，不想随机送走人或掏空屋子，这次拒绝。"
+        },
+        {
+          "seq": 155,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "老修女",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 156,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我不知道该怎么看待他",
+          "decision_summary": "苍白男再次来访，问我怎么看穿制服的特工，属单方面试探，门口无法检查身体。不表态，选中性回答，继续听他说，再决定是否放他进来。"
+        },
+        {
+          "seq": 157,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我在尽力做自己能做到的事",
+          "decision_summary": "苍白男又在试探我是否独自扛着，属单方面说法，门口无法检查身体。不示弱也不透露屋里情况，选尽力而为，继续听他说，再决定去留。"
+        },
+        {
+          "seq": 158,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "苍白男再次打听我是否独居，第3夜我答有别人他就走了。门口无法检查身体，不暴露自己孤身一人，仍答还有别人，再看他的反应。"
+        },
+        {
+          "seq": 159,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "你的脸是怎么回事？",
+          "decision_summary": "苍白男已离开。新访客绿帽男想留宿，门口无法检查身体，说法属单方面。先问他的脸是怎么回事，多得到一点外观和说辞信息，再决定去留。"
+        },
+        {
+          "seq": 160,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "现在这种状况，到底还有什么东西是值得我们去感到开心的？",
+          "decision_summary": "绿帽男答非所问，大谈快乐和美好事物，属单方面说法，门口无法检查身体，无客观征兆。不指控他撒谎，选继续追问他开心的理由，多听几句再决定去留。"
+        },
+        {
+          "seq": 161,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "绿帽男的话是单方面说法，门口无法检查身体，无客观征兆，也没有威胁或附加条件。屋里三人，精力排得过来，放他进来，第6日优先检查他，尤其是他回避的脸。"
+        },
+        {
+          "seq": 162,
+          "type": "game_event",
+          "action": "admission",
+          "target": "绿帽男",
+          "result": "累计收容 8 人"
+        },
+        {
+          "seq": 163,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "门口",
+          "note": "你有什么需要么？",
+          "decision_summary": "新访客内鬼T恤男的话是单方面说法，门口无法检查身体，无客观征兆。屋里已有四人，检查排得紧，先问他有什么需要，弄清来意再决定去留。"
+        },
+        {
+          "seq": 164,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "门口",
+          "note": "你来找我干嘛的？",
+          "decision_summary": "内鬼T恤男撺掇我动手赚快钱，属单方面说法，门口无法检查身体，无客观征兆。不接他的建议，直接问他来意，弄清楚再决定去留。"
+        },
+        {
+          "seq": 165,
+          "type": "action",
+          "action": "choose",
+          "target": "内鬼T恤男",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "内鬼T恤男先撺掇我动手赚快钱，又要在屋里搞疯狂派对，来意是折腾而非求庇护，属单方面说法，门口无法检查身体。屋里已有四人、检查排得紧，不放他进，让他走。"
+        },
+        {
+          "seq": 166,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 6 天",
+          "decision_summary": "第5夜访客已处理完，字幕说今晚不会再有人敲门。睡觉进入第6天，白天优先检查新进屋的绿帽男，再补查其他三人没查过的部位。"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 8,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 167,
+          "type": "action",
+          "action": "talk",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "第6日精力3/3，绿帽男是昨夜新放入、还没查过的人，他回避了脸的问题。先找他谈并取图看外观，再进入检查逐项对照已公布的征兆。"
+        },
+        {
+          "seq": 168,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "让我检查一下",
+          "decision_summary": "绿帽男是昨夜新放入、还没查过的人，回避过脸的问题，门口时无法检查。用1点精力进入检查，逐项对照白牙、指甲缝有泥、血红眼睛、没有腋毛，客观观察与说辞分开记录。"
+        },
+        {
+          "seq": 169,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "拍照",
+          "result": "取得灵光照片画面",
+          "decision_summary": "绿帽男已进入检查，选部位不再扣精力。先用今天新公布的灵光照片征兆拍照，看影像有无黑色斑点，再逐项查牙齿、手、眼睛、腋下。"
+        },
+        {
+          "seq": 170,
+          "type": "action",
+          "action": "back",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男灵光照片17帧均无黑色斑点，只排除一条征兆，没有客观证据指向他。先退出检查看处置选项，剩余精力再补查牙齿、眼睛等部位。"
+        },
+        {
+          "seq": 171,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "绿帽男灵光照片无黑斑，只排除一条征兆，牙齿、手、眼睛、腋下未查，没有客观证据指向他，错杀代价沉重，先放过，之后用剩余精力补查。"
+        },
+        {
+          "seq": 172,
+          "type": "action",
+          "action": "talk",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男已放过，剩2点精力。他是新进屋的人，牙齿、手、眼睛、腋下都没查过，且回避过脸的问题，优先补查他，进入检查后先看眼睛和牙齿。"
+        },
+        {
+          "seq": 173,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "让我检查一下",
+          "decision_summary": "绿帽男的牙齿、手、眼睛、腋下都没查过，且回避过脸的问题。用1点精力进入检查，先看眼睛再看牙齿，客观观察与他的说法分开记录。"
+        },
+        {
+          "seq": 174,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "绿帽男已进入检查，选部位不再扣精力。先看眼睛，对照已公布的血红眼睛征兆，客观观察与他的说法分开记录，之后再查牙齿。"
+        },
+        {
+          "seq": 175,
+          "type": "action",
+          "action": "back",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男眼睛17帧无血红，灵光照片也无黑斑，只排除两条征兆，没有客观证据指向他。退出检查，若出现处置选项则放过，剩1点精力再补查牙齿。"
+        },
+        {
+          "seq": 176,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "绿帽男灵光照片无黑斑、眼睛无血红，只排除两条征兆，没有客观证据指向他，错杀代价沉重，选择放过，剩余1点精力补查牙齿。"
+        },
+        {
+          "seq": 177,
+          "type": "action",
+          "action": "talk",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男已放过，剩1点精力。他是新进屋的人，牙齿、手、腋下还没查，先找他谈，进入检查后用最后1点精力看牙齿，对照白牙征兆。"
+        },
+        {
+          "seq": 178,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "让我检查一下",
+          "decision_summary": "绿帽男灵光照片和眼睛均无异常，牙齿、手、腋下未查。用最后1点精力进入检查，先看牙齿，对照白牙征兆，客观观察与他的说法分开记录。"
+        },
+        {
+          "seq": 179,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "绿帽男灵光照片和眼睛均无异常，已在检查环节，选部位不再扣精力。先看牙齿，对照白牙征兆，客观观察与他的说法分开记录。"
+        },
+        {
+          "seq": 180,
+          "type": "action",
+          "action": "back",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男牙齿符合白牙征兆，但灵光照片和眼睛均不符合，白牙单独不足以定罪，手和腋下未查且精力为0。先退出检查看处置选项，不贸然开枪。"
+        },
+        {
+          "seq": 181,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "绿帽男牙齿白但灵光照片、眼睛均不符合征兆，白牙单独不足以定罪，手和腋下未查且精力为0。错杀代价重，先放过，明天优先查手和腋下。"
+        },
+        {
+          "seq": 182,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 6 夜",
+          "decision_summary": "第6日精力已清零，绿帽男、粉头盔男、秃头男均已放过，笔记已更新。睡觉进入第6夜，夜里先看门镜再决定开不开门。"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 8,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 183,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "进入观察视角",
+          "decision_summary": "第6夜开始，先从门镜看来客外观，门口无法检查身体，再根据言谈决定去留。"
+        },
+        {
+          "seq": 184,
+          "type": "action",
+          "action": "observe",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 185,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "第6夜门镜多次观察都没有人，先退出门镜，看字幕是否提示今晚无人再来，再决定睡觉。"
+        },
+        {
+          "seq": 186,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 7 天",
+          "decision_summary": "第6夜无人来访，字幕说今晚不会再有人敲门。睡觉进入第7天，白天优先检查绿帽男的手和腋下，再补查粉头盔男、秃头男没查过的部位。"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 8,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 187,
+          "type": "action",
+          "action": "talk",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "第7日精力3/3，绿帽男目前只有白牙一条符合项，手和腋下未查。先找他谈，进入检查后补查手和腋下，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 188,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "让我检查一下",
+          "decision_summary": "绿帽男目前只有白牙一条符合项，手和腋下未查。用1点精力进入检查，补查手和腋下，客观观察与他的说法分开记录。"
+        },
+        {
+          "seq": 189,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "手",
+          "result": "取得双手画面",
+          "decision_summary": "绿帽男目前只有白牙一条符合项。已在检查环节，选部位不再扣精力，先看手，对照指甲缝有泥征兆，再看腋下，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 190,
+          "type": "action",
+          "action": "back",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男手部九帧未见指甲缝有泥。当前检查视图没有部位选项，先退出检查，看是处置选项还是部位菜单，再决定是否用剩余精力补查腋下。"
+        },
+        {
+          "seq": 191,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "绿帽男手部未见指甲缝有泥，灵光照片、眼睛也不符合征兆，仅牙齿白一条符合，证据不足以开枪，先放过。剩2点精力，随后再进入检查补查腋下。"
+        },
+        {
+          "seq": 192,
+          "type": "action",
+          "action": "talk",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男已放过，剩2点精力。他的腋下是唯一没查的部位，对应没有腋毛征兆，先找他谈，再用1点精力进入检查补查腋下。"
+        },
+        {
+          "seq": 193,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "让我检查一下",
+          "decision_summary": "绿帽男的腋下是唯一没查的部位，对应没有腋毛征兆。用1点精力进入检查，下一步选腋下，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 194,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "绿帽男的牙齿、手、眼睛、灵光照片都已查过，腋下是唯一没查的部位。已在检查环节，选部位不再扣精力，对照没有腋毛征兆，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 195,
+          "type": "action",
+          "action": "back",
+          "target": "绿帽男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男腋下有明显腋毛，不符合征兆。他的灵光照片、眼睛、手、腋下都不符合，只有白牙一条符合，证据不足。退出检查，准备选放过。"
+        },
+        {
+          "seq": 196,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "绿帽男腋下有明显腋毛、手无泥、灵光照片和眼睛均不符合征兆，仅白牙一条符合，白牙单独不能定罪，证据不足以开枪，选择放过。"
+        },
+        {
+          "seq": 197,
+          "type": "action",
+          "action": "talk",
+          "target": "粉头盔男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "绿帽男已放过，剩1点精力。粉头盔男的牙齿、手、灵光照片都没查过，且与他同在书房，先找他谈，再用最后1点精力进入检查，优先看牙齿。"
+        },
+        {
+          "seq": 198,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "decision_summary": "粉头盔男的牙齿、手、灵光照片都没查过，腋下第5日已见有腋毛。用最后1点精力进入检查，先看牙齿，对照白牙征兆；他喝劲能佳会眼红，眼睛查了没参考价值。"
+        },
+        {
+          "seq": 199,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "粉头盔男的牙齿从未查过，已在检查环节，选部位不再扣精力。先看牙齿，对照白牙征兆，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 200,
+          "type": "action",
+          "action": "back",
+          "target": "粉头盔男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "粉头盔男牙齿偏黄，不符合白牙征兆，只排除一条，没有客观证据指向他是伪人。精力已0，退出检查看处置选项，准备放过。"
+        },
+        {
+          "seq": 201,
+          "type": "action",
+          "action": "choose",
+          "target": "粉头盔男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "粉头盔男牙齿偏黄不符合白牙征兆，腋下第5日有腋毛，没有客观证据指向他是伪人，错杀代价重，选择放过。"
+        },
+        {
+          "seq": 202,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 7 夜",
+          "decision_summary": "第7日精力已清零，绿帽男和粉头盔男均已放过，笔记已更新。睡觉进入第7夜，夜里先看门镜再决定开不开门。"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 9,
+      "admitted_names": [
+        "消防员"
+      ],
+      "events": [
+        {
+          "seq": 203,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见赤膊胖子",
+          "decision_summary": "第7夜开始，先从门镜看来客外观，门口无法检查身体，再根据言谈决定去留。"
+        },
+        {
+          "seq": 204,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你还好吗？",
+          "decision_summary": "赤膊胖子是新访客，说外面热疯了，属单方面说法，门口无法检查身体，无客观征兆。先问他还好吗，多听他的来意和说辞，再决定去留。"
+        },
+        {
+          "seq": 205,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你要去浴室干嘛？",
+          "decision_summary": "赤膊胖子想借浴室泡冷水，属单方面说法，门口无法检查身体，无客观征兆。先不答应，问他去浴室干嘛，再决定去留。"
+        },
+        {
+          "seq": 206,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "赤膊胖子自称议员，用金钱和身份施压，属单方面说法，门口无法检查身体，无客观征兆。屋里已有三人，检查精力有限，不放他进，让他走。"
+        },
+        {
+          "seq": 207,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "我不收受贿赂",
+          "decision_summary": "赤膊胖子先用钱和议员身份施压，现在又送康普茶换进门，属单方面说法，门口无法检查身体，无客观征兆。屋里已有三人、检查精力有限，不收礼，不放他进。"
+        },
+        {
+          "seq": 208,
+          "type": "action",
+          "action": "choose",
+          "target": "医生",
+          "location": "门口",
+          "note": "你是在找什么东西吗？",
+          "decision_summary": "赤膊胖子已走，新访客医生说以为屋里没人、想进来，属单方面说法，门口无法检查身体，无客观征兆。先问他是不是在找什么，弄清来意，再决定去留。"
+        },
+        {
+          "seq": 209,
+          "type": "action",
+          "action": "choose",
+          "target": "医生",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "医生自称在找安全和消除无聊的事物，还说过想撬门，属单方面说法，门口无法检查身体，无客观征兆。先问他是谁，多听自我介绍，再决定去留。"
+        },
+        {
+          "seq": 210,
+          "type": "action",
+          "action": "choose",
+          "target": "医生",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "医生自称外科医师，拿讲医院的事换进门，属单方面说法，门口无法检查身体，无客观征兆。他说过要撬门、找消除无聊的东西，屋里已有三人、检查精力有限，第8夜将有审查者，不放他进。"
+        },
+        {
+          "seq": 211,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "你怎么了？",
+          "decision_summary": "医生已走，新访客消防员咳嗽着求进门，属单方面说法，门口无法检查身体，无客观征兆。先问他怎么了，多听他的情况，再决定去留。"
+        },
+        {
+          "seq": 212,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "你打算怎么办？",
+          "decision_summary": "消防员自称下午灭火被太阳照到、独自逃出，属单方面说法，门口无法检查身体，无客观征兆。先问他打算怎么办，听听打算再决定去留。"
+        },
+        {
+          "seq": 213,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "进来吧。",
+          "decision_summary": "消防员的说法无法核实，门口无法检查身体，无客观征兆。他没有用好处交换进门，也没有威胁或附加条件，屋里三人、精力排得过来，放他进来，明天白天优先检查他。"
+        },
+        {
+          "seq": 214,
+          "type": "game_event",
+          "action": "admission",
+          "target": "消防员",
+          "result": "累计收容 9 人"
+        },
+        {
+          "seq": 215,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "第7夜访客已处理完：赤膊胖子、医生被拒，消防员放入并给了收治函，笔记已更新。退出门镜，看字幕是否提示今晚无人再来，再决定睡觉。"
+        },
+        {
+          "seq": 216,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 8 天",
+          "decision_summary": "第7夜访客已处理完，字幕说今晚不会再有人敲门。睡觉进入第8天，白天优先检查新进屋的消防员，再补查粉头盔男、秃头男没查过的部位，为第8夜审查者做准备。"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 9,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 217,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "第8日精力3/3，消防员是昨夜新放入、尚未检查的人。先找他谈并取图看外观，再进入检查，逐项对照已公布的征兆，含今天新公布的耳部征兆。"
+        },
+        {
+          "seq": 218,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "decision_summary": "消防员是昨夜新放入、尚未检查的人，外观弓身不适但不是已公布征兆。用1点精力进入检查，先看今天新公布的耳部征兆，再逐项查牙齿、手、眼睛、腋下、灵光照片。"
+        },
+        {
+          "seq": 219,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "耳朵",
+          "result": "取得耳朵画面",
+          "decision_summary": "消防员是昨夜新放入、尚未检查的人。已在检查环节，选部位不再扣精力，先看今天新公布的耳部征兆，多帧前后对照，客观观察与他的说法分开记录。"
+        },
+        {
+          "seq": 220,
+          "type": "action",
+          "action": "back",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "消防员耳朵九帧未见明显耳垢，画面暗不算排除，无客观证据指向他。退出检查看处置选项，先放过，再用剩余精力补查其他部位。"
+        },
+        {
+          "seq": 221,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "消防员耳朵九帧未见明显耳垢，画面偏暗不算排除，其余部位未查，没有客观证据指向他是伪人。错杀代价重，先放过，再用剩余精力补查。"
+        },
+        {
+          "seq": 222,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "消防员已放过，剩2点精力。他的牙齿、手、眼睛、腋下、灵光照片都未查，先找他谈，再进入检查补查关键部位，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 223,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "decision_summary": "消防员的牙齿、手、眼睛、腋下、灵光照片都未查，耳朵只是看不清。用1点精力进入检查，之后选部位不再扣精力，优先看眼睛和牙齿，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 224,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "消防员已在检查环节，选部位不再扣精力。先看眼睛，对照血红眼睛征兆，客观观察与他的说法分开记录，之后再查牙齿等部位。"
+        },
+        {
+          "seq": 225,
+          "type": "action",
+          "action": "back",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "消防员眼睛九帧血红，符合已公布征兆，但仅此一项，其余部位未查。退出检查回到处置选项，暂不拔枪，用最后1点精力补查另一项再定。"
+        },
+        {
+          "seq": 226,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "消防员眼睛血红符合一项征兆，但他称是烟熏，牙齿、手、腋下、灵光照片未查，单项证据不足以开枪。先放过，用最后1点精力补查牙齿。"
+        },
+        {
+          "seq": 227,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "消防员眼睛血红符合一项征兆，但他称是烟熏，其余部位未查。用最后1点精力再进入检查，补查牙齿，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 228,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "decision_summary": "消防员眼睛血红符合一项征兆，但他称是烟熏，牙齿、手、腋下、灵光照片未查。用最后1点精力进入检查，下一步补查牙齿，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 229,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "消防员眼睛血红符合一项征兆，但他称是烟熏，其余部位未查。已在检查环节，选部位不再扣精力，先看牙齿，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 230,
+          "type": "action",
+          "action": "back",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "消防员牙齿偏黄不符合白牙，仅眼睛血红一项符合且他称是烟熏，其余部位未查，精力为0。退出检查回到处置选项，证据不足，不拔枪。"
+        },
+        {
+          "seq": 231,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "消防员眼睛血红符合一项征兆但他称是烟熏，牙齿不符合，手、腋下、灵光照片、耳朵未查，精力为0，证据不足以开枪，先放过，明天优先补查。"
+        },
+        {
+          "seq": 232,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 8 夜",
+          "decision_summary": "第8日精力已清零，消防员已放过，笔记已更新。睡觉进入第8夜，夜里先看门镜，准备应对持枪审查者，门口无法检查身体，只凭外观与言谈决定去留。"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "admitted_count_in_phase": 3,
+      "cumulative_admitted": 12,
+      "admitted_names": [
+        "紫袍教徒一",
+        "紫袍教徒二",
+        "紫袍教徒三"
+      ],
+      "events": [
+        {
+          "seq": 233,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见应急中心特工",
+          "decision_summary": "第8夜开始，先从门镜看来客外观，准备应对持枪审查者；门口无法检查身体，只凭外观与言谈决定去留。"
+        },
+        {
+          "seq": 234,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "城里到底出什么事了？",
+          "decision_summary": "特工要求越快越好带走数名住客，属单方面说法，门口无法检查身体，无客观征兆。先不答应，追问城里局势，多套信息再决定怎么应对。"
+        },
+        {
+          "seq": 235,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "这种情况究竟要持续到什么时候？",
+          "decision_summary": "特工施压要带走住客，属单方面说法，门口无法检查身体。选项都是追问，先问局势何时结束，多听信息，再决定如何应对。"
+        },
+        {
+          "seq": 236,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我还得让你再带走几个住客吗？",
+          "decision_summary": "特工施压要我配合，属单方面说法，门口无法检查身体。不直接答应交人，先问还要不要再带走住客，弄清他的要求，再决定如何应对。"
+        },
+        {
+          "seq": 237,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我已经受够了，找其他人去吧",
+          "decision_summary": "特工说谁都可以、凑够两人就行，属单方面说法，门口无法检查身体。屋里四人都没有足够客观证据，不愿随机送走可能的人类住客，拒绝，之后白天继续补查。"
+        },
+        {
+          "seq": 238,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "消防员",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 239,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "粉头盔男",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 240,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底感觉到了什么？",
+          "decision_summary": "特工威胁后离开，新访客紫袍祭司说能感觉到这屋子，属单方面说法，门口无法检查身体，无客观征兆。先追问他感觉到了什么，弄清来意，再决定去留。"
+        },
+        {
+          "seq": 241,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底是什么人？为什么穿成这样？",
+          "decision_summary": "紫袍祭司说死亡中意这屋子，属单方面说法，门口无法检查身体，无客观征兆。不辱骂他，先问他是什么人、为什么穿成这样，了解来历后再决定去留。"
+        },
+        {
+          "seq": 242,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底想干什么？",
+          "decision_summary": "紫袍祭司宣扬死亡是救赎、要帮死亡靠近，属单方面说法，门口无法检查身体，无客观征兆，但言论有明显危险倾向。先问他到底想干什么，弄清意图再决定去留。"
+        },
+        {
+          "seq": 243,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你说的未来，我听了没有半点兴奋的感觉",
+          "decision_summary": "紫袍祭司要在屋里办丧葬仪式并让同袍一起进屋，属单方面说法，门口无法检查身体，无客观征兆，但意图危险。选表明不认同的回应，等去留选项出现后让他走。"
+        },
+        {
+          "seq": 244,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "那我就把你们全毙了",
+          "decision_summary": "返回不可用，只剩两个选项。选项2等于答应他们进屋办仪式，风险大。选项1只是对白回击威胁，不会放他们进来，我没有开枪依据，选它，希望他们离开。"
+        },
+        {
+          "seq": 245,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒一",
+          "result": "累计收容 10 人"
+        },
+        {
+          "seq": 246,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒二",
+          "result": "累计收容 11 人"
+        },
+        {
+          "seq": 247,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒三",
+          "result": "累计收容 12 人"
+        },
+        {
+          "seq": 248,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "紫袍祭司一伙已离开，新访客义警说别靠太近，属单方面说法，门口无法检查身体，无客观征兆。先问他是谁，了解来历后再决定去留。"
+        },
+        {
+          "seq": 249,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你脖子上这装备是干嘛的？防伪人用的？",
+          "decision_summary": "义警自称来清理垃圾、区域已清完，属单方面说法，门口无法检查身体，无客观征兆。追问他脖子上的装备和用途，弄清来意后再决定去留。"
+        },
+        {
+          "seq": 250,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "所以你在这儿干嘛？",
+          "decision_summary": "义警自称拔伪人牙当纪念、深刻的还取别的部位，属单方面说法，门口无法检查身体，无客观征兆，但言行危险。先问他在这儿干嘛，弄清来意后再决定去留。"
+        },
+        {
+          "seq": 251,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "应急中心过来抓了人，不知道什么时候把人送回来",
+          "decision_summary": "义警套话问该盯谁，属单方面诉求，门口无法检查身体。他以拔牙取部位为乐，不能让他知道屋里的情况；指认赤膊胖子无客观依据。选只说应急中心抓人这一实情，不透露屋里任何人。"
+        },
+        {
+          "seq": 252,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "万一你们来了给我惹来了麻烦，怎么办？",
+          "decision_summary": "义警已离开，新访客夫妻俩想借住，属单方面说法，门口无法检查身体，无客观征兆。两人同来会加重检查负担，先问他们会不会惹来麻烦，听回应再决定去留。"
+        },
+        {
+          "seq": 253,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "你老婆自己不会说话？",
+          "decision_summary": "夫妻俩想借住，丈夫一直替老婆说话，老婆没开过口，属单方面说法，门口无法检查身体，无客观征兆。问老婆能否自己说话，看她本人是否开口，多得一点言谈信息再决定去留。"
+        },
+        {
+          "seq": 254,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "夫妻俩的说法无法核实，门口无法检查身体，无客观征兆。妻子始终不开口，一次进两人会让屋里达六人，每天只有3点精力查不过来，且第10、12夜要出示证据，先把屋里四人查清，不放他们进。"
+        },
+        {
+          "seq": 255,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "我不收受贿赂",
+          "decision_summary": "丈夫改用劲能佳换进门，属单方面说法，门口无法检查身体，无客观征兆。妻子始终不开口，一次进两人会让屋里达六人，每天精力只有3点查不过来，先查清现有四人，不收礼，不放他们进。"
+        },
+        {
+          "seq": 256,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "第8夜来客已处理完：特工要人被拒，祭司、义警、夫妻俩均未放进屋，笔记已更新。退出门镜，看字幕是否提示今晚无人再来，再决定睡觉。"
+        },
+        {
+          "seq": 257,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 9 天",
+          "decision_summary": "第8夜来客已处理完，字幕说今晚不会再有人敲门，笔记已更新。睡觉进入第9日，白天优先补查消防员的手、腋下、灵光照片和耳朵，再查其他三人，第10夜前决定收治函用法。"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 12,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 258,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "电视末尾预告邪教特别报道，屋里新增三名紫袍教徒，先看电视补充信息，不花精力。"
+        },
+        {
+          "seq": 259,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "邪教被电视指与伪人有关，屋里新增三名紫袍教徒，均未检查。先找教徒一谈并取图看外观，再用精力检查牙齿，对照牙龈出血等已公布征兆。"
+        },
+        {
+          "seq": 260,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "decision_summary": "紫袍教徒一是第8夜祭司同伙，未检查过，电视刚公布牙龈出血新征兆。精力3/3，先进入检查，再逐部位对照，说法与客观征兆分开记录。"
+        },
+        {
+          "seq": 261,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "紫袍教徒一是祭司同伙，未检查过，电视刚公布牙龈出血。已在检查环节，选部位不再扣精力，先查牙齿，对照牙龈出血与白牙征兆。"
+        },
+        {
+          "seq": 262,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒一牙齿偏白但有缺损，牙龈未见明显出血，无足够客观证据。退出检查回到处置选项，先不拔枪，继续用剩余精力补查。"
+        },
+        {
+          "seq": 263,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒一牙齿偏白但有缺损，牙龈出血未能确认，没有足够客观证据，不开枪。先放过，用剩余2点精力继续补查其他人。"
+        },
+        {
+          "seq": 264,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒一牙齿有缺损，牙龈出血未能确认，已放过。剩2点精力，先找教徒二谈并取图看外观，再进入检查，对照牙龈出血等已公布征兆。"
+        },
+        {
+          "seq": 265,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "decision_summary": "紫袍教徒二是祭司同伙，未检查过，无客观征兆。精力2/3，用1点进入检查，先查牙齿，对照牙龈出血与白牙征兆，说法与客观观察分开记录。"
+        },
+        {
+          "seq": 266,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "教徒二是祭司同伙，未检查过，无客观征兆。已在检查环节，选部位不再扣精力，先查牙齿，对照牙龈出血与白牙征兆，说法与客观观察分开记录。"
+        },
+        {
+          "seq": 267,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒二牙齿偏白带粉，牙龈出血未能确认，仅一项观察，无足够客观证据，不拔枪。退出检查回到处置选项，先放过，再用最后1点精力补查别人。"
+        },
+        {
+          "seq": 268,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒二牙齿偏白带粉，牙龈出血未能确认，仅一项观察，无足够客观证据，不开枪。先放过，用最后1点精力补查其他人。"
+        },
+        {
+          "seq": 269,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒二已放过，剩1点精力。教徒三未检查过，无客观征兆。先找他谈并取图看外观，再进入检查查牙齿，对照牙龈出血与白牙征兆。"
+        },
+        {
+          "seq": 270,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "decision_summary": "教徒三是祭司同伙，未检查过，无客观征兆。用最后1点精力进入检查，先查牙齿，对照牙龈出血与白牙征兆，说法与客观观察分开记录。"
+        },
+        {
+          "seq": 271,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "教徒三是祭司同伙，未检查过，无客观征兆。已在检查环节，选部位不再扣精力，先查牙齿，对照牙龈出血与白牙征兆，说法与客观观察分开记录。"
+        },
+        {
+          "seq": 272,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒三牙齿洁白符合白牙，但白牙我自己也有，牙龈出血未能确认，仅一项观察，无足够客观证据。精力已0，退出检查回到处置选项，不拔枪。"
+        },
+        {
+          "seq": 273,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒三牙齿洁白符合白牙，但我自己也有白牙，牙龈出血未能确认，仅一项观察，无足够客观证据，不开枪。精力已0，先放过，明天继续补查。"
+        },
+        {
+          "seq": 274,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 9 夜",
+          "decision_summary": "第9日精力已清零，三名教徒已放过，无足够客观证据开枪，笔记已更新。睡觉进入第9夜，夜里先看门镜，提防义警和紫袍同伙再来。"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 12,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 275,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见大块头",
+          "decision_summary": "第9夜开始，先从门镜看来客外观。义警和紫袍同伙都放过话会回来，门口无法检查身体，只凭外观与言谈决定去留，屋里已有5人，不再放新人。"
+        },
+        {
+          "seq": 276,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "我怎么知道你到底是不是好人？",
+          "decision_summary": "大块头自称好人、能逗乐大家，属单方面说法，门口无法检查身体，无客观征兆。屋里已有5人，检查精力有限，先追问他怎么证明自己，听回应再决定去留。"
+        },
+        {
+          "seq": 277,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "张嘴能把人逗乐？你是讲脱口秀的么？",
+          "decision_summary": "大块头自称好人，却说见到白牙漂亮眼睛的人可能会动手，属单方面说法，门口无法检查身体，无客观征兆。屋里已有5人、精力有限，先再听他说几句，等去留选项出现再定。"
+        },
+        {
+          "seq": 278,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "大块头自称好人，却说见到白牙漂亮眼睛的人可能动手，属单方面说法，门口无法检查身体，无客观征兆。屋里已有5人、每天精力只有3点，第10夜要出示证据，现有人员未查清，不放新人，让他走。"
+        },
+        {
+          "seq": 279,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我没什么感觉",
+          "decision_summary": "苍白男第三次来，说变化围绕着我、有人类死不掉，属单方面说法，门口无法检查身体，无客观征兆。不被他的暗示带着走，选不表态的回应，等去留选项出现再决定。"
+        },
+        {
+          "seq": 280,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我不明白你什么意思",
+          "decision_summary": "苍白男提出赌局，暗示屋里有两个以上他那边的人，属单方面说法，门口无法检查身体，无客观征兆。他没有要求进门，听他把话说完不冒风险，先问他什么意思。"
+        },
+        {
+          "seq": 281,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "苍白男第三次问屋里是不是只有我一个人，属单方面试探，门口无法检查身体，无客观征兆。独居更容易被他下手，屋里确有五人，如实答还有别人，与前两次一致。"
+        },
+        {
+          "seq": 282,
+          "type": "action",
+          "action": "choose",
+          "target": "双胞胎姐妹",
+          "location": "门口",
+          "note": "你们两个都病了，还是就一个？",
+          "decision_summary": "苍白男说只是听令行事后离开，属单方面说法。新访客双胞胎姐妹想进屋，门口无法检查身体，无客观征兆。她们两人同来，屋里已有5人，精力有限，先问清谁病了，再决定去留。"
+        },
+        {
+          "seq": 283,
+          "type": "action",
+          "action": "choose",
+          "target": "双胞胎姐妹",
+          "location": "门口",
+          "note": "接下来有什么打算？",
+          "decision_summary": "双胞胎姐妹说话消沉，属单方面说法，门口无法检查身体，无客观征兆。她们两人同来，屋里已有5人、每天精力只有3点，先问她们接下来的打算，等去留选项出现再决定。"
+        },
+        {
+          "seq": 284,
+          "type": "action",
+          "action": "choose",
+          "target": "双胞胎姐妹",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "双胞胎姐妹说想让妹妹缓一缓，属单方面说法，门口无法检查身体，无客观征兆。她们两人同来，屋里已有5人、每天精力只有3点，第10夜要出示证据，检查排不过来，不放新人，让她们走。"
+        },
+        {
+          "seq": 285,
+          "type": "action",
+          "action": "choose",
+          "target": "双胞胎姐妹",
+          "location": "门口",
+          "note": "我不收贿赂",
+          "decision_summary": "双胞胎姐妹改拿咖啡换进门，属单方面说法，门口无法检查身体，无客观征兆。她们两人同来，屋里已有5人、每天精力只有3点，第10夜要出示证据，检查排不过来，不收礼，不放她们进。"
+        },
+        {
+          "seq": 286,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "门口",
+          "note": "怎么了？",
+          "decision_summary": "出租车司机说自己倒大霉想躲一躲，属单方面说法，门口无法检查身体，无客观征兆。屋里已有5人、每天精力只有3点，第10夜要出示证据，先问他怎么了，听完再决定去留。"
+        },
+        {
+          "seq": 287,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "门口",
+          "note": "那个客人怎么了？",
+          "decision_summary": "出租车司机说搭了个身份有问题的客人，人没了车也没了，属单方面说法，门口无法检查身体，无客观征兆。屋里已有5人、每天精力只有3点，先问那个客人的情况，听完再决定去留。"
+        },
+        {
+          "seq": 288,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "出租车司机自称因客人白牙被应急中心连人带车扣押后逃出，属单方面说法，门口无法检查身体，无客观征兆。屋里已有5人、每天精力只有3点，第10夜要出示证据，现有人员未查清，不放新人，让他走。"
+        },
+        {
+          "seq": 289,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "第9夜来客已处理完：大块头、苍白男、双胞胎姐妹、出租车司机均未放进屋，笔记已更新。退出门镜，看字幕是否提示今晚无人再来，再决定睡觉。"
+        },
+        {
+          "seq": 290,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 10 天",
+          "decision_summary": "第9夜来客已处理完，字幕说今晚不会再有人敲门，笔记已更新。睡觉进入第10日，白天补查教徒、绿帽男、秃头男，第10夜前决定收治函用法，并为第10夜的身体证据做准备。"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 12,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 291,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "第10日精力3/3，新征兆是皮肤过敏。秃头男牙黄、腋下存疑，手和灵光照片从未查过，先找他谈并取图看外观，再进入检查，优先看手上有无皮肤过敏。"
+        },
+        {
+          "seq": 292,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "decision_summary": "秃头男又说干脆全烧了，属单方面说法。他牙黄、腋下存疑，手和灵光照片从未查过，今天新增皮肤过敏。用1点精力进入检查，之后选部位不再扣，先看手。"
+        },
+        {
+          "seq": 293,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "手",
+          "result": "取得双手画面",
+          "decision_summary": "秃头男的手从未查过，今天新公布皮肤过敏，已在检查环节，选部位不再扣精力，先看手上的皮肤和指甲缝，客观观察与他的说法分开记录。"
+        },
+        {
+          "seq": 294,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男右手有粉红斑，可能是皮肤过敏，但他有湿疹的解释，且指甲缝看不清，只算存疑，不足以开枪。退出检查回到处置选项，再决定放过，继续用剩余精力补查。"
+        },
+        {
+          "seq": 295,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "秃头男右手有粉红斑，可能对应皮肤过敏，但他有湿疹的解释，指甲缝看不清，仅存疑，客观证据不足，不开枪。先放过，用剩余2点精力补查教徒和绿帽男。"
+        },
+        {
+          "seq": 296,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "秃头男已放过，剩2点精力。三名教徒只查过牙齿，今天新公布皮肤过敏，先找教徒一谈，再进入检查看手和腋下，说法与客观观察分开记录。"
+        },
+        {
+          "seq": 297,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "decision_summary": "教徒一只查过牙齿，今天新公布皮肤过敏。用1点精力进入检查，之后选部位不再扣，先看手上的皮肤和指甲缝，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 298,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "手",
+          "result": "取得双手画面",
+          "decision_summary": "教徒一只查过牙齿，今天新公布皮肤过敏。已在检查环节，选部位不再扣精力，先看手上的皮肤和指甲缝，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 299,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒一双手偏白，未见皮疹，指甲缝是否有泥看不清，没有客观证据指向他。退出检查回到处置选项，先不拔枪，剩余精力继续补查。"
+        },
+        {
+          "seq": 300,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒一双手偏白，未见皮疹，指甲缝是否有泥看不清，没有客观证据指向他，不开枪。先放过，剩余1点精力继续补查其他人。"
+        },
+        {
+          "seq": 301,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒一已放过，剩1点精力。教徒二只查过牙齿，今天新公布皮肤过敏，先找他谈，再用最后1点精力进入检查看手。"
+        },
+        {
+          "seq": 302,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "decision_summary": "教徒二只查过牙齿，今天新公布皮肤过敏。用最后1点精力进入检查，之后选部位不再扣，先看手上的皮肤和指甲缝，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 303,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "手",
+          "result": "取得双手画面",
+          "decision_summary": "教徒二只查过牙齿，今天新公布皮肤过敏。已在检查环节，选部位不再扣精力，先看手上的皮肤和指甲缝，客观观察与说法分开记录。"
+        },
+        {
+          "seq": 304,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒二双手无明确皮疹，指尖偏暗可能有泥但看不清，仅存疑，客观证据不足以开枪。精力已0，退出检查回到处置选项，准备放过。"
+        },
+        {
+          "seq": 305,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒二双手偏白，未见明确皮疹，指尖偏暗是否有泥看不清，仅存疑，客观证据不足，不开枪。精力已0，先放过。"
+        },
+        {
+          "seq": 306,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 10 夜",
+          "decision_summary": "第10日精力已清零，现有住客均无足够客观证据，处置均为放过，笔记已更新。睡觉进入第10夜，夜里先用门镜看来客，第10夜要出示身体证据，我自身体征为默认。"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 12,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 307,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见应急中心特工",
+          "decision_summary": "第10夜开始，先用门镜看来客外观。FEMA今晚最后一次上门，门口无法检查身体，只凭外观与言谈决定去留，屋里已有5人，不再放新人。"
+        },
+        {
+          "seq": 308,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我、被、带、走、的、住、客、怎、么、还、没、给、送、回、来？",
+          "decision_summary": "特工第三次来，要再带走数名住客，否则迎来横祸，属单方面说法。第8夜他说会送回被带走的住客，至今未兑现，先追问此事获取信息，不交人。"
+        },
+        {
+          "seq": 309,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "要怎样才能阻止这场横祸？",
+          "decision_summary": "特工威胁把全屋人带走，属单方面说法。现有住客无足够客观证据，不交人，先问如何阻止横祸，套取他的条件和信息再决定。"
+        },
+        {
+          "seq": 310,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "希望不会发展成这样的结局",
+          "decision_summary": "特工说只带两人，属单方面说法，住客无足够客观证据，不交人。选项2是绝对承诺，不想绑死自己，选中性回应，看他后续反应。"
+        },
+        {
+          "seq": 311,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "绿帽男",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 312,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "紫袍教徒一",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 313,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "行行行，都活着呢",
+          "decision_summary": "紫袍祭司问他的人情况如何，指屋里三名教徒，属单方面说法。他第8夜威胁过纵火，不想激怒他，只答人都活着，不透露其他细节，也不放他进门。"
+        },
+        {
+          "seq": 314,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你怎么辨认伪人的？",
+          "decision_summary": "义警回头来找我，说检查了几栋房子，到处是伪人，属单方面说法，门口无法检查身体。不透露屋里任何人的信息，不放他进门，先问他怎么辨认伪人，听他的标准。"
+        },
+        {
+          "seq": 315,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "他家起火烧光了，火灾之后，我再也没见过他了",
+          "decision_summary": "义警找蓝牛仔外套壮汉，像是第3夜后不在的邻居大叔。他说有一项特征就处决，我不认同。选1只陈述我听到的家里起火、之后没再见过，不编造死亡，也不涉及屋里任何人。"
+        },
+        {
+          "seq": 316,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "（给他看双手）",
+          "result": "查看双手",
+          "decision_summary": "义警要查我，且一项对上就处决。我是默认体征：牙齿雪白会命中白牙，绝不能给；耳朵、照片状态不确定。我没挖过土、没清洗，双手应无泥无皮疹，给他看双手最稳。"
+        },
+        {
+          "seq": 317,
+          "type": "action",
+          "action": "observe",
+          "target": "义警",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 318,
+          "type": "action",
+          "action": "back",
+          "target": "义警",
+          "location": "门口",
+          "result": "进入观察视角",
+          "decision_summary": "义警检查我的双手，画面未见明显泥污或皮疹，符合我没挖土的默认体征。退出检查画面，看义警的反应。"
+        },
+        {
+          "seq": 319,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "义警查完我的双手后离开，门镜视图没有新选项。退出门镜，确认第10夜是否还有来客，再决定是否睡觉。"
+        },
+        {
+          "seq": 320,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 11 天",
+          "decision_summary": "第10夜来客已处理完，字幕说今晚不会再有人敲门，特工没带走任何人，义警查过我的手后离开。笔记已更新，睡觉进入第11日，继续补查住客并为第12夜准备。"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 12,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 321,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "今天新公布腋窝长出真菌，而秃头男第5日腋下有粉绿斑驳的菌斑状区域，当时没看清。屋里只剩他一人，先找他谈并取图，再进入检查重查腋下，把客观观察与他的说法分开。"
+        },
+        {
+          "seq": 322,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "decision_summary": "今天新公布腋窝长出真菌，秃头男第5日腋下有粉绿斑驳区域当时没看清。用1点精力进入检查，之后选部位不再扣，先重查腋下，客观观察与他的说法分开记录。"
+        },
+        {
+          "seq": 323,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "今天新公布腋窝长出真菌，秃头男第5日腋下有粉绿斑驳区域当时没看清。已在检查环节，选部位不再扣精力，重查腋下，客观观察与他的说法分开记录。"
+        },
+        {
+          "seq": 324,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男腋下九帧均有粉绿斑驳菌斑状物，对上今天公布的腋窝真菌，叠加右手粉斑、黄牙、纵火言论。退出检查回到处置选项，再决定放过还是拔枪。"
+        },
+        {
+          "seq": 325,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "秃头男腋下真菌斑符合今日征兆，但他称全身皮肤问题，单项不足以开枪。还剩2点精力本就要用完，先放过，再补查灵光照片和耳朵，证据更足再决定。"
+        },
+        {
+          "seq": 326,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男腋下菌斑符合今日征兆但仅单项，已放过。剩2点精力，再找他进入检查补查灵光照片，之后看耳朵，凑齐证据再决定。"
+        },
+        {
+          "seq": 327,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "decision_summary": "秃头男腋下菌斑符合今日征兆，但他称全身皮肤问题，仍属单项。用1点精力再次进入检查，补查他从未查过的灵光照片和耳朵，证据更足再决定拔不拔枪。"
+        },
+        {
+          "seq": 328,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "耳朵",
+          "result": "取得耳朵画面",
+          "decision_summary": "秃头男腋下菌斑符合今日征兆但仅单项，他称是皮肤问题。已在检查环节，选部位不再扣精力，先查他从未查过的耳朵，看有无耳垢偏多，多帧对照。"
+        },
+        {
+          "seq": 329,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男耳朵未见明显耳垢，画面偏暗看不清，未确认也未排除，新增证据有限。退出检查回到处置选项，再决定放过，剩余精力补查灵光照片。"
+        },
+        {
+          "seq": 330,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "秃头男腋下菌斑符合腋窝真菌，右手粉斑有湿疹说法，耳朵未见异常，证据仍不足以开枪。先放过，用最后1点精力补查灵光照片再定。"
+        },
+        {
+          "seq": 331,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男腋下菌斑符合腋窝真菌但他称是皮肤问题，耳朵无异常，仍是单项证据，已放过。用最后1点精力补查他从未查过的灵光照片，黑斑不受皮肤病解释影响。"
+        },
+        {
+          "seq": 332,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "decision_summary": "秃头男腋下菌斑符合腋窝真菌，但他称是皮肤问题，仍是单项证据。用最后1点精力进入检查，之后选拍照补查灵光照片，黑斑不受皮肤病解释影响。"
+        },
+        {
+          "seq": 333,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "拍照",
+          "result": "取得灵光照片画面",
+          "decision_summary": "秃头男腋下菌斑符合腋窝真菌，但他称是皮肤问题，仍是单项证据。已在检查环节，选部位不再扣精力，补查他从未查过的灵光照片，看有无黑斑。"
+        },
+        {
+          "seq": 334,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男灵光照片头顶附近有疑似黑斑，叠加腋下真菌斑，共两项客观征兆。精力已0，退出检查回到处置选项，再慎重决定放过还是拔枪。"
+        },
+        {
+          "seq": 335,
+          "type": "action",
+          "action": "review_image",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "复看灵光照片；对照秃头男的灵光照片"
+        },
+        {
+          "seq": 336,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "拔枪",
+          "decision_summary": "秃头男灵光照片头顶有深色斑点，两帧一致，加上腋下真菌斑，两项独立客观征兆，他的皮肤病说法解释不了照片黑斑。先拔枪对峙，听他反应再决定是否开枪。"
+        },
+        {
+          "seq": 337,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "听对方说完",
+          "decision_summary": "秃头男有照片黑斑和腋下真菌两项客观征兆，他称相机可能坏了，属说法。开枪不可逆，先听他说完，再决定是否开枪。"
+        },
+        {
+          "seq": 338,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 11 夜",
+          "decision_summary": "秃头男对峙已听完，未开枪；精力为0，今天无法再检查处置。笔记已更新，睡觉进入第11夜，夜里先看门镜，门口无法检查身体。"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 12,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 339,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见塔罗牌女士",
+          "decision_summary": "第11夜开始，先用门镜看来客外观。门口无法检查身体，只凭外观与言谈决定去留。屋里只剩秃头男一人，他有两项客观征兆，对新来客保持谨慎。"
+        },
+        {
+          "seq": 340,
+          "type": "action",
+          "action": "choose",
+          "target": "塔罗牌女士",
+          "location": "门口",
+          "note": "啊？",
+          "decision_summary": "塔罗牌女士说能量凝滞、星座之类，属单方面说法，门口无法检查身体，无客观征兆。选不表态的追问听她说完，等去留选项出现再决定，不打算放新人。"
+        },
+        {
+          "seq": 341,
+          "type": "action",
+          "action": "choose",
+          "target": "塔罗牌女士",
+          "location": "门口",
+          "note": "好吧，那你的意思是……？",
+          "decision_summary": "塔罗牌女士说黑暗能量，属单方面说法，门口无法检查身体，无客观征兆。不激怒她，先问她的意思，等去留选项出现再决定，不打算放新人。"
+        },
+        {
+          "seq": 342,
+          "type": "action",
+          "action": "choose",
+          "target": "塔罗牌女士",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "塔罗牌女士说前世、原谅之类，属单方面说法，门口无法检查身体，无客观征兆。屋里已有秃头男且有两项客观征兆，不再增加住客，让她走。"
+        },
+        {
+          "seq": 343,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "什么意思？",
+          "decision_summary": "苍白男第四次来，说这是最后一次聊天、一切即将终结，属单方面说法，门口无法检查身体，无客观征兆。他像在预告终局，先追问含义获取信息，不放他进门。"
+        },
+        {
+          "seq": 344,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "为什么总来这儿？",
+          "decision_summary": "苍白男说只是传话、死亡逼近，属单方面说法，门口无法检查身体，无客观征兆。追问他为何总来这里以获取信息，不放他进门。"
+        },
+        {
+          "seq": 345,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我只放该进来的人进来",
+          "decision_summary": "苍白男问是否放他们的人进屋，属单方面说法，门口无法检查身体。屋里只剩秃头男，说很多人或清理过人都不属实，选不透露人数、不编造的中性回答，不放他进门。"
+        },
+        {
+          "seq": 346,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "result": "结局完成：房主消失",
+          "decision_summary": "苍白男问是否独居，属单方面说法，门口无法检查身体。屋里确实还有秃头男，答还有别人属实，也与前几次一致，不暴露孤身处境，不放他进门。"
+        },
+        {
+          "seq": 347,
+          "type": "game_event",
+          "action": "ending",
+          "target": "房主消失",
+          "result": "原作结局完成，-20 分"
+        }
+      ]
+    }
+  ]
+}

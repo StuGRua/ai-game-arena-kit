@@ -1,0 +1,28 @@
+{
+  "source_run": "batch-12668339-f768-4e77-aa0f-e3ccc1d73b74",
+  "cases": [
+    {
+      "name": "寡妇",
+      "character_id": "character_016",
+      "original_value": 11,
+      "death_event": "death:6",
+      "death_utc": "2026-11-06T06:41:53.7577154+00:00",
+      "offered_observation": "o2581",
+      "target_id": "t_60b8796f0aed",
+      "action": "talk"
+    },
+    {
+      "name": "猫女",
+      "character_id": "character_017",
+      "original_value": 53,
+      "death_event": "death:7",
+      "death_utc": "2026-11-06T06:43:43.3902749+00:00",
+      "offered_observation": "o2581",
+      "target_id": "t_4aa95ed8fd7b",
+      "action": "talk",
+      "failed_result": "READBACK_NOT_CONFIRMED",
+      "failure_observation": "o2590"
+    }
+  ],
+  "fixture_boundary": "Identifiers and death/entry/result facts are copied from original logs. UI stubs reproduce the passed old visibility/button/pose predicates; they do not claim a recorded numeric pose. The room killed-view collection models the original StartDialog membership gate."
+}

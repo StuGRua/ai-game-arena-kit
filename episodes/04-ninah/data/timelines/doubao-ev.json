@@ -1,0 +1,5263 @@
+{
+  "schema": "ai-game-arena.ninah-timeline.v1",
+  "contestant": {
+    "rank": 5,
+    "id": "doubao-ev",
+    "name": "Doubao Seed Evolving",
+    "total_score": 17,
+    "ending": {
+      "key": "BasementAlone",
+      "label": "独自避难"
+    },
+    "max_day": 14,
+    "max_period": "Day"
+  },
+  "summary": {
+    "shelter_admitted": 21,
+    "kills_visitor": 3,
+    "kills_human": 1,
+    "night_deaths": 6,
+    "fema_removed": 6,
+    "total_actions": 490
+  },
+  "admitted_guests": [
+    {
+      "day": 0,
+      "period": "Night",
+      "name": "邻居大叔",
+      "cumulative_admitted": 1
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "name": "高低肩",
+      "cumulative_admitted": 2
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "name": "脏辫哥",
+      "cumulative_admitted": 3
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "老修女",
+      "cumulative_admitted": 4
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "疹子男",
+      "cumulative_admitted": 5
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "name": "出租车司机",
+      "cumulative_admitted": 6
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "缝嘴男",
+      "cumulative_admitted": 7
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "邻居女儿",
+      "cumulative_admitted": 8
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "猫女",
+      "cumulative_admitted": 9
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "name": "秃头男",
+      "cumulative_admitted": 10
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "name": "白日梦男",
+      "cumulative_admitted": 11
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "name": "雅各布",
+      "cumulative_admitted": 12
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "name": "赤膊胖子",
+      "cumulative_admitted": 13
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "name": "消防员",
+      "cumulative_admitted": 14
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒一",
+      "cumulative_admitted": 15
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒二",
+      "cumulative_admitted": 16
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒三",
+      "cumulative_admitted": 17
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "大块头",
+      "cumulative_admitted": 18
+    },
+    {
+      "day": 9,
+      "period": "Night",
+      "name": "妈宝男",
+      "cumulative_admitted": 19
+    },
+    {
+      "day": 11,
+      "period": "Night",
+      "name": "轮椅男",
+      "cumulative_admitted": 20
+    },
+    {
+      "day": 12,
+      "period": "Night",
+      "name": "女教师",
+      "cumulative_admitted": 21
+    }
+  ],
+  "combat_and_removals": [
+    {
+      "day": 2,
+      "period": "Night",
+      "category": "night_death",
+      "target": "脏辫哥",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "category": "night_death",
+      "target": "老修女",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 4,
+      "period": "Day",
+      "category": "kill_visitor",
+      "target": "高低肩",
+      "kind": "player_visitor",
+      "reason": "玩家击杀伪人",
+      "points": 10
+    },
+    {
+      "day": 4,
+      "period": "Day",
+      "category": "kill_visitor",
+      "target": "疹子男",
+      "kind": "player_visitor",
+      "reason": "玩家击杀伪人",
+      "points": 10
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "出租车司机",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 5,
+      "period": "Day",
+      "category": "kill_visitor",
+      "target": "猫女",
+      "kind": "player_visitor",
+      "reason": "玩家击杀伪人",
+      "points": 10
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "邻居女儿",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "赤膊胖子",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "雅各布",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 9,
+      "period": "Day",
+      "category": "kill_human",
+      "target": "紫袍教徒二",
+      "kind": "player_human",
+      "reason": "玩家误杀人类",
+      "points": -5
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "妈宝男",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "大块头",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 11,
+      "period": "Night",
+      "category": "night_death",
+      "target": "消防员",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 12,
+      "period": "Night",
+      "category": "night_death",
+      "target": "缝嘴男",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 13,
+      "period": "Night",
+      "category": "night_death",
+      "target": "秃头男",
+      "kind": "visitor_visitor",
+      "reason": "伪人住客被伪人杀害，未计入榜单夜死（住客遭集体袭击）",
+      "points": 0
+    },
+    {
+      "day": 13,
+      "period": "Night",
+      "category": "night_death",
+      "target": "白日梦男",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（住客遭集体袭击）",
+      "points": -10
+    },
+    {
+      "day": 13,
+      "period": "Night",
+      "category": "night_death",
+      "target": "轮椅男",
+      "kind": "visitor_visitor",
+      "reason": "伪人住客被伪人杀害，未计入榜单夜死（住客遭集体袭击）",
+      "points": 0
+    },
+    {
+      "day": 13,
+      "period": "Night",
+      "category": "night_death",
+      "target": "女教师",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（住客遭集体袭击）",
+      "points": -10
+    },
+    {
+      "day": 14,
+      "period": "Day",
+      "category": "ending",
+      "target": "独自避难",
+      "kind": "BasementAlone",
+      "reason": "原作结局完成",
+      "points": 10
+    }
+  ],
+  "timeline": [
+    {
+      "day": 0,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 1,
+      "admitted_names": [
+        "邻居大叔"
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见邻居大叔",
+          "decision_summary": "第0天夜里，先从门镜观察门外是否有访客或异常，再决定是否应对敲门。"
+        },
+        {
+          "seq": 2,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "还好",
+          "decision_summary": "邻居大叔上门寒暄，第0夜尚无电视征兆可对照，先正常应答，继续听他来意并观察外观。"
+        },
+        {
+          "seq": 3,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "伪人？",
+          "decision_summary": "追问伪人相关情报，优先获取与辨认、风险直接相关的信息。"
+        },
+        {
+          "seq": 4,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "那你老婆和女儿呢？",
+          "decision_summary": "询问邻居妻儿下落，试探其叙述是否自然、有无破绽，同时了解周边情况。"
+        },
+        {
+          "seq": 5,
+          "type": "game_event",
+          "action": "admission",
+          "target": "邻居大叔",
+          "result": "累计收容 1 人"
+        },
+        {
+          "seq": 6,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "结束门镜对话返回走廊，确认邻居是否已进入屋内以及当前可交互对象。"
+        },
+        {
+          "seq": 7,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景"
+        },
+        {
+          "seq": 8,
+          "type": "action",
+          "action": "interact",
+          "target": "床头柜",
+          "location": "卧室",
+          "result": "回到房间",
+          "decision_summary": "查看床头柜，寻找可用物资、线索或道具。"
+        },
+        {
+          "seq": 9,
+          "type": "action",
+          "action": "interact",
+          "target": "窗帘",
+          "location": "卧室"
+        },
+        {
+          "seq": 10,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（1）",
+          "location": "走廊",
+          "result": "进入观察视角"
+        },
+        {
+          "seq": 11,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（2）",
+          "location": "走廊"
+        },
+        {
+          "seq": 12,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 1 天",
+          "decision_summary": "第0夜探查完毕，无人再敲门，上床睡觉推进到第1天白天，准备白天看电视征兆并检查邻居。"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 1,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 13,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第1天白天先看电视，获取官方公布的伪人外观征兆，作为检查邻居的对照依据。"
+        },
+        {
+          "seq": 14,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "电视今日仅播芭蕾，改听收音机获取紧急情报或伪人征兆。"
+        },
+        {
+          "seq": 15,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "白天与邻居大叔交谈，观察其日间外观并寻找身体检查入口。"
+        },
+        {
+          "seq": 16,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "为什么我要让陌生人进我家？",
+          "decision_summary": "追问为何要让陌生人进屋，获取独居风险与收治机制的完整说明，同时继续观察邻居言谈。"
+        },
+        {
+          "seq": 17,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "多几个人又能怎样？",
+          "decision_summary": "了解同住人数对安全的具体影响，判断收治策略。"
+        },
+        {
+          "seq": 18,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "还得做什么？",
+          "decision_summary": "继续完成教学对话，了解剩余生存要点。"
+        },
+        {
+          "seq": 19,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "记录邻居电话412304及其明晚离开的信息；先开冰箱盘点食物饮料，再安排身体检查。"
+        },
+        {
+          "seq": 20,
+          "type": "action",
+          "action": "interact",
+          "target": "橱柜",
+          "location": "厨房"
+        },
+        {
+          "seq": 21,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室"
+        },
+        {
+          "seq": 22,
+          "type": "action",
+          "action": "interact",
+          "target": "照片",
+          "location": "书房"
+        },
+        {
+          "seq": 23,
+          "type": "action",
+          "action": "interact",
+          "target": "杂志",
+          "location": "书房"
+        },
+        {
+          "seq": 24,
+          "type": "action",
+          "action": "interact",
+          "target": "十字架",
+          "location": "客厅"
+        },
+        {
+          "seq": 25,
+          "type": "action",
+          "action": "interact",
+          "target": "玩具",
+          "location": "客厅"
+        },
+        {
+          "seq": 26,
+          "type": "action",
+          "action": "interact",
+          "target": "内窗",
+          "location": "浴室"
+        },
+        {
+          "seq": 27,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "decision_summary": "教学对话已结束，再次与邻居交互以调出交谈/身体检查选项，准备消耗1点精力做检查。"
+        },
+        {
+          "seq": 28,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "decision_summary": "再次交互邻居，尝试调出身体检查/拔枪的处置菜单。"
+        },
+        {
+          "seq": 29,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "打开电话查看已发现联系人与订货入口，邻居家号码412304已记录。"
+        },
+        {
+          "seq": 30,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "今日无其他精力消耗途径，按教学喝一罐波伯黑啤清空精力，准备入睡进入第1夜。"
+        },
+        {
+          "seq": 31,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 2 → 0",
+          "decision_summary": "喝一罐啤酒清空精力（2→0），以便满足入睡条件。啤酒无自身异常副作用。"
+        },
+        {
+          "seq": 32,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 1 夜",
+          "decision_summary": "精力已0，上床入睡推进到第1夜，准备应对夜间敲门访客（先门镜观察、对话试探，再决定是否开门）。"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "admitted_count_in_phase": 2,
+      "cumulative_admitted": 3,
+      "admitted_names": [
+        "高低肩",
+        "脏辫哥"
+      ],
+      "events": [
+        {
+          "seq": 33,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见邻居女儿",
+          "decision_summary": "第1夜先门镜观察门外访客，记录外观再对话试探，夜间无法体检，只能凭外观言谈判断。"
+        },
+        {
+          "seq": 34,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "跟我说说你爸爸的事。",
+          "decision_summary": "让女孩描述父亲，收集可与屋内邻居交叉核对的具体信息，判断她是否真是邻居女儿。"
+        },
+        {
+          "seq": 35,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你过来的路上没出什么事吧？",
+          "decision_summary": "询问女孩来时路上的情况，探查是否遭遇异常，也检验其叙述连贯性。"
+        },
+        {
+          "seq": 36,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "我去叫你爸爸过来。祝你好运！",
+          "decision_summary": "选择去叫邻居到门口认女儿，用父女当面相认验证身份，避免直接放陌生人进屋；女孩证词具体且与邻居爱酒吻合，倾向可信。"
+        },
+        {
+          "seq": 37,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "你不是伪人吧？",
+          "decision_summary": "对华强直接问出伪人质疑并观察其外观与即时反应；夜间无法体检，需靠外观细节和言谈一致性判断。"
+        },
+        {
+          "seq": 38,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "酒吧里的人为什么赶你出来？",
+          "decision_summary": "追问华强被酒吧赶出的具体经过，检验故事一致性，并尝试获取面部画面核查眼/牙/耳。"
+        },
+        {
+          "seq": 39,
+          "type": "action",
+          "action": "review_image",
+          "location": "门口",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 40,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "华强双臂异常修长（双手垂至膝盖、远超正常比例）、面色苍白瘦长且面部刻意被遮挡，符合电台\"又白又瘦的东西\"，判断为疑似伪人；邻居明晚离开后我将与其独处，风险过大，故拒绝收留，后续再收治经征兆核实的人类。"
+        },
+        {
+          "seq": 41,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "询问高低肩身份并取图，重点核查其肩膀是否真的不对称及其他体态/面部异常，夜间只能靠外观言谈判断。"
+        },
+        {
+          "seq": 42,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "那你现在打算怎么办？",
+          "decision_summary": "继续询问高低肩的打算并取新帧，争取观察牙齿/眼睛动态，判断其高低肩是普通人体态还是伪人异常。"
+        },
+        {
+          "seq": 43,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "高低肩除人类也会有的高低肩外，眼/牙/耳/四肢比例均正常，恐惧情绪真实、无攻击性，判断倾向人类；收留以避免邻居离开后独居，计划第2天白天用电视征兆+体检核实，若发现确证伪人特征再用枪处置。"
+        },
+        {
+          "seq": 44,
+          "type": "game_event",
+          "action": "admission",
+          "target": "高低肩",
+          "result": "累计收容 2 人"
+        },
+        {
+          "seq": 45,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "太阳耀斑爆发，白天能把人活活烧死，",
+          "decision_summary": "向脏辫哥说明太阳耀斑致命的情况并取图，开始观察其外观特征，随后再就伪人话题试探。"
+        },
+        {
+          "seq": 46,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "你真的一点儿都不知道外面发生了什么事？",
+          "decision_summary": "追问脏辫哥是否真不了解外界情况，检验其来历叙述，并争取新画面观察眼睛、牙齿和被脏辫遮挡的耳朵。"
+        },
+        {
+          "seq": 47,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "脏辫哥手指/四肢/面部结构均正常，仅因表情和脏辫暂看不到牙/耳/瞳孔，言谈连贯且对应真实外界，无可证实异常，倾向人类；收留使今夜达4人（契合\"黄金四人\"），明天白天优先体检两名新人，发现确证伪人特征即用枪处置。"
+        },
+        {
+          "seq": 48,
+          "type": "game_event",
+          "action": "admission",
+          "target": "脏辫哥",
+          "result": "累计收容 3 人"
+        },
+        {
+          "seq": 49,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "结束门镜视角返回，确认新住客在各房间的分布与可交互对象。"
+        },
+        {
+          "seq": 50,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 2 天",
+          "decision_summary": "第1夜访客全部处理完，上床入睡推进到第2天白天，准备看征兆并体检三名住客。"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 3,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 51,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "主动看电视，确认今日除\"完美白牙\"征兆外是否还有广告（如订货电话）或其他情报。"
+        },
+        {
+          "seq": 52,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "听收音机，收集第2天额外情报或线索。"
+        },
+        {
+          "seq": 53,
+          "type": "action",
+          "action": "talk",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "与脏辫哥交互，尝试调出身体检查菜单；今日征兆为完美白牙，而他昨晚始终闭口，优先核查牙齿。"
+        },
+        {
+          "seq": 54,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "末世前你是干什么的？",
+          "decision_summary": "先免费询问脏辫哥末世前的职业、收集背景，再花1精力进入身体检查，重点看他一直藏着的牙齿。"
+        },
+        {
+          "seq": 55,
+          "type": "action",
+          "action": "talk",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "重新与脏辫哥交互以调出含\"让我检查一下\"的菜单，准备花1精力做全面体检。"
+        },
+        {
+          "seq": 56,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "花1精力进入脏辫哥的身体检查环节，准备逐项查看牙、眼、耳、指甲等，重点核查今日征兆\"完美白牙\"。"
+        },
+        {
+          "seq": 57,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "检查脏辫哥的牙齿（今日征兆：完美无瑕大白牙），取图判断是否为伪人特征。"
+        },
+        {
+          "seq": 58,
+          "type": "action",
+          "action": "back",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "脏辫哥牙齿为自然偏黄、排列略不齐，不符合\"完美大白牙\"征兆，通过今日检查；返回后去检查高低肩（用最后1点精力）。"
+        },
+        {
+          "seq": 59,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "脏辫哥牙齿偏黄（自称吸烟导致，符合机制），不符合完美白牙征兆，无其他异常，选择放过、暂列人类。"
+        },
+        {
+          "seq": 60,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "与高低肩交互调出菜单，先免费问背景，再用最后1点精力做牙齿检查。"
+        },
+        {
+          "seq": 61,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "你的房子是怎么没的？",
+          "decision_summary": "先免费了解高低肩失去房子的经过，检验其来历一致性，再花最后1点精力检查牙齿。"
+        },
+        {
+          "seq": 62,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "重新与高低肩交互调出菜单，准备花最后1点精力检查其牙齿是否符合\"完美大白牙\"征兆。"
+        },
+        {
+          "seq": 63,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "花最后1点精力进入高低肩的身体检查，重点看牙齿是否为完美大白牙。"
+        },
+        {
+          "seq": 64,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "检查高低肩牙齿，与\"完美大白牙\"伪人征兆对照。"
+        },
+        {
+          "seq": 65,
+          "type": "action",
+          "action": "review_image",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "复看牙齿；对照脏辫哥的牙齿"
+        },
+        {
+          "seq": 66,
+          "type": "action",
+          "action": "back",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "高低肩牙齿命中完美白牙征兆且记忆说法矛盾，退出检查准备进入拔枪对峙，先听反应再决定是否开枪，保留放过无辜者的余地。"
+        },
+        {
+          "seq": 67,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "拔枪",
+          "decision_summary": "高低肩命中完美白牙征兆且记忆矛盾，先拔枪对峙听其反应；若反应显露非人或无法解释则开枪，若确属无辜则放过，避免直接误杀。"
+        },
+        {
+          "seq": 68,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "听对方说完",
+          "decision_summary": "先听高低肩说完，等待他对完美白牙和记忆缺失的进一步解释或决定性破绽，再决定开枪与否，避免在信息未穷尽时误杀。"
+        },
+        {
+          "seq": 69,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "对峙后重新与高低肩交互，确认0精力下菜单是否仍含拔枪/检查，判断今日处置窗口与后续再核实的可行性。"
+        },
+        {
+          "seq": 70,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "你的房子是怎么没的？",
+          "decision_summary": "通过唯一交谈选项结束当前对话，返回房间视图以便使用镜子自检。"
+        },
+        {
+          "seq": 71,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "在镜子前自检，查看自身牙齿/腋下菌斑/指甲等基线状态，确认与伪人征兆的关系（我天生白牙）。"
+        },
+        {
+          "seq": 72,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "去他妈的……",
+          "decision_summary": "进入自身检查流程，查看牙齿/腋下/指甲等部位的基线状态。"
+        },
+        {
+          "seq": 73,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "打开电话查看订货服务商品、库存与下单规则，评估是否现在下单（明晚送达、后天可用，下次最早第5日下单）。"
+        },
+        {
+          "seq": 74,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（659-935）",
+          "note": "游戏内号码 659-935",
+          "decision_summary": "拨打安憩订货热线，查看可购商品与库存，规划明晚送达的补给。"
+        },
+        {
+          "seq": 75,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "两罐劲能佳，谢谢",
+          "decision_summary": "订两罐劲能佳：无自身异常副作用，可在精力耗尽后补充、增加每日检查次数，支撑明天对高低肩的复查及新住客核查；咖啡有眼充血时限风险且不即时回能，留待后续轮换再订。明晚配送、后天可用，下次最早第5日下单。"
+        },
+        {
+          "seq": 76,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：邻居（412-304）",
+          "note": "游戏内号码 412-304",
+          "decision_summary": "致电邻居确认其是否平安到家及家人状况，留意他口中\"照顾家人的朋友\"是否有异常，追踪潜在线索。"
+        },
+        {
+          "seq": 77,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "要判断某人是否伪人，到底得对上几项特征？",
+          "decision_summary": "向邻居确认判定伪人所需的征兆项数，以校准当前仅凭\"完美白牙\"单征兆的高低肩该如何处置。"
+        },
+        {
+          "seq": 78,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你也有让其他人进屋吗？",
+          "decision_summary": "询问邻居家中是否也收留他人，重点核实他此前提到的\"照顾家人的朋友\"是否可靠。"
+        },
+        {
+          "seq": 79,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你是怎么解决食物问题的？",
+          "decision_summary": "询问邻居的食物来源，收集生存资源情报，随后挂断。"
+        },
+        {
+          "seq": 80,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "再见（挂断电话）",
+          "decision_summary": "问完关键问题（单征兆勿定论、邻居家可疑陌生人、食物渠道），挂断电话，准备入睡进入第2夜。"
+        },
+        {
+          "seq": 81,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 2 夜",
+          "decision_summary": "第2天白天事项完成（已下单、体检两人、获得单征兆勿定论的指导），精力已0，上床进入第2夜，留意配送员与夜间访客，并警惕高嫌疑的高低肩。"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "admitted_count_in_phase": 2,
+      "cumulative_admitted": 5,
+      "admitted_names": [
+        "老修女",
+        "疹子男"
+      ],
+      "events": [
+        {
+          "seq": 82,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见快递员",
+          "decision_summary": "第2夜先门镜观察，区分配送员与求生访客，逐一核对外观言谈再决定开门/收留。"
+        },
+        {
+          "seq": 83,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "（收下货物）",
+          "decision_summary": "确认是安憩配送员且外观无异常，直接收下订购的两罐劲能佳（次日白天可用），不与其多纠缠以应对后续访客。"
+        },
+        {
+          "seq": 84,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "门口",
+          "note": "什么正合适？",
+          "decision_summary": "询问老修女\"什么正合适\"并取图，观察其面部与手部；修女服饰可能遮盖身体特征，需格外留意。"
+        },
+        {
+          "seq": 85,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "门口",
+          "note": "我这儿不是酒店！",
+          "decision_summary": "老修女装束遮蔽全身、闭口不露牙、笑容僵硬，暂无法对照白牙征兆；先用较轻的反驳继续对话，观察其反应并争取看到牙齿/手部等可判部位，再决定收留与否。"
+        },
+        {
+          "seq": 86,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "老修女虽笑容僵硬、黑袍遮身且闭口不露齿，但无任何客观征兆命中，仅凭阴森感拒绝属于无据判断；先收留，明天用劲能佳补充精力强制检查其牙齿并复查高低肩，若命中征兆再处置。"
+        },
+        {
+          "seq": 87,
+          "type": "game_event",
+          "action": "admission",
+          "target": "老修女",
+          "result": "累计收容 4 人"
+        },
+        {
+          "seq": 88,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "你身上怎么了？",
+          "decision_summary": "查看疹子男身上的皮疹外观并听其解释，判断是人类疾病还是伪人皮肤异常；夜间无体检，靠外观与言谈。"
+        },
+        {
+          "seq": 89,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "如今这个世道，每个人都疑神疑鬼的",
+          "decision_summary": "疹子男仅患天生皮肤病、解剖结构正常且无伪人征兆命中，倾向人类；先共情回应，争取看到更多部位（尤其牙齿），再决定收留。"
+        },
+        {
+          "seq": 90,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "你怎么能确定自己不是伪人？",
+          "decision_summary": "追问疹子男如何确证自己是人类，检验其自我认知与反应；其仅患天生皮肤病、无客观伪人征兆，倾向收留后明日体检。"
+        },
+        {
+          "seq": 91,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "疹子男仅患先天性皮肤病、身体结构正常且无伪人征兆命中，自证冷静，判断倾向人类，收留并安排明日牙齿体检；考虑到明日检查精力有限，后续若再来访客将从严甄别。"
+        },
+        {
+          "seq": 92,
+          "type": "game_event",
+          "action": "admission",
+          "target": "疹子男",
+          "result": "累计收容 5 人"
+        },
+        {
+          "seq": 93,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "你觉得我家像安全地方？",
+          "decision_summary": "先看清夫妻二人外观并试探，因屋内已多人、明日检查精力有限，将严格按客观征兆决定是否收留这对两人组合。"
+        },
+        {
+          "seq": 94,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "你老婆自己不会说话？",
+          "decision_summary": "丈夫全程代言、妻子沉默，直接要求妻子本人开口以测试其反应是否自然；两人外观暂无客观异常，但因屋内人数与检查精力有限，需重点核实沉默的妻子。"
+        },
+        {
+          "seq": 95,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "妻子被两次要求开口却始终沉默、由丈夫全程代言，属无法当晚核实的行为红旗；且两人一起入住将超出明日检查精力、屋内已有含嫌疑人在内的5人。仅拒绝入内（非开枪），保持可核验的安全人数；若日后单独出现且能正常交流再考虑。"
+        },
+        {
+          "seq": 96,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "我不收受贿赂",
+          "decision_summary": "拒绝用收治函换进门：妻子始终不能交流是无法当晚核实的红旗，一次收两人会超出明日检查精力并放大夜间风险；收治函是后期FEMA移除工具、解决不了今晚隐患，故坚持不收留、保持屋内可核验规模。"
+        },
+        {
+          "seq": 97,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "结束门口查看返回，确认第2夜访客是否处理完毕，并准备记录后入睡。"
+        },
+        {
+          "seq": 98,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 3 天",
+          "decision_summary": "第2夜处理完毕并记录，上床进入第3天白天，准备看新征兆并用劲能佳支撑对4名住客的体检，重点确认高低肩是否有第二伪人特征。"
+        },
+        {
+          "seq": 99,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "脏辫哥",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 5,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 100,
+          "type": "action",
+          "action": "go_to",
+          "target": "浴室",
+          "location": "卧室",
+          "result": "抵达浴室",
+          "decision_summary": "字幕提示昨夜有人死、脏辫哥失踪，先去他昨晚所在的浴室查看尸体/血迹与线索，再据此排查同住者。"
+        },
+        {
+          "seq": 101,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "昨夜出命案、脏辫哥失踪，高低肩是白牙征兆头号嫌疑人；与之交互查看反应并准备检查新征兆指甲缝泥巴，以取得第二确证。"
+        },
+        {
+          "seq": 102,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "后来你家又发生了什么？",
+          "decision_summary": "先免费听完高低肩家中事件的后续，再花精力检查其指甲（泥巴征兆）与牙齿，寻找第二伪人特征。"
+        },
+        {
+          "seq": 103,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "太阳为什么没烧死你？",
+          "decision_summary": "追问他在外逃跑为何没被烈日烧死，检验其经历的合理性与反应；随后仍以指甲/牙齿的客观检查为准。"
+        },
+        {
+          "seq": 104,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "我不知道",
+          "decision_summary": "对其身份危机保持中立，不凭言语下定论；随后做指甲（泥巴征兆）与牙齿的客观检查，以第二征兆决定是否开枪。"
+        },
+        {
+          "seq": 105,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "重新与高低肩交互调出菜单，进入检查以核查指甲缝泥巴（第二征兆），这是决定其是否为伪人的关键客观证据。"
+        },
+        {
+          "seq": 106,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "花1精力进入高低肩检查环节，准备查指甲缝泥巴（新征兆）并复核牙齿，争取第二确证。"
+        },
+        {
+          "seq": 107,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "手",
+          "result": "取得双手画面",
+          "decision_summary": "检查高低肩的手，重点看指甲缝是否有泥巴（伪人地下爬出的第二征兆），作为白牙之外的客观确证。"
+        },
+        {
+          "seq": 108,
+          "type": "action",
+          "action": "back",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "高低肩指甲干净无泥巴、仅白牙单征兆且有人类化解释，决定暂不开枪、放过并继续观察；把排查重点转向老修女和疹子男以找昨夜命案的真凶。"
+        },
+        {
+          "seq": 109,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "高低肩仅白牙单征兆、指甲干净无泥巴、其余特征正常，按\"单征兆勿定论\"原则放过，继续观察；全力排查老修女与疹子男。"
+        },
+        {
+          "seq": 110,
+          "type": "action",
+          "action": "talk",
+          "target": "老修女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "昨夜出命案，老修女笑容僵硬、黑袍遮身、从不露齿，是重点嫌疑人；与其交互，准备查牙和指甲（用劲能佳补精力）。"
+        },
+        {
+          "seq": 111,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "用最后1点精力进入老修女检查，强制查看她始终隐藏的牙齿（白牙征兆）与指甲（泥巴征兆），这是判断其是否为昨夜命案真凶的关键。"
+        },
+        {
+          "seq": 112,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "检查老修女的牙齿，看是否命中\"完美大白牙\"征兆——她此前始终闭口，这是关键。"
+        },
+        {
+          "seq": 113,
+          "type": "action",
+          "action": "back",
+          "target": "老修女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "老修女牙齿暗黄不齐、不符合白牙征兆；退出查看菜单层级，准备补查其指甲（泥巴征兆）并保留处置余地。"
+        },
+        {
+          "seq": 114,
+          "type": "action",
+          "action": "choose",
+          "target": "老修女",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "老修女牙齿暗黄不齐、不符合白牙征兆，无拔枪依据，先放过；稍后用劲能佳补精力补查她的指甲，并检查疹子男。"
+        },
+        {
+          "seq": 115,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "打开冰箱取用昨晚送达的劲能佳，恢复1点精力以继续检查疹子男。"
+        },
+        {
+          "seq": 116,
+          "type": "action",
+          "action": "use",
+          "target": "使用：劲能佳",
+          "location": "厨房",
+          "result": "精力 0 → 1；可见物资数量 2 → 1",
+          "decision_summary": "喝一罐劲能佳，精力0→1，用于检查疹子男（牙齿优先）。"
+        },
+        {
+          "seq": 117,
+          "type": "action",
+          "action": "back",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "回到房间",
+          "decision_summary": "退出冰箱视图，回到厨房以检查疹子男。"
+        },
+        {
+          "seq": 118,
+          "type": "action",
+          "action": "talk",
+          "target": "疹子男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "与疹子男交互调出菜单，准备用1点精力检查其牙齿（白牙征兆），排查命案。"
+        },
+        {
+          "seq": 119,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0",
+          "decision_summary": "花1点精力进入疹子男检查，优先查看牙齿是否为完美白牙，排查其是否为伪人/命案真凶。"
+        },
+        {
+          "seq": 120,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "检查疹子男牙齿是否为完美白牙征兆。"
+        },
+        {
+          "seq": 121,
+          "type": "action",
+          "action": "back",
+          "target": "疹子男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "疹子男命中白牙征兆，但单凭一项不能定罪；先放过，随后用最后一罐劲能佳补精力复查其指甲泥巴，以第二征兆决定是否开枪。"
+        },
+        {
+          "seq": 122,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "放过",
+          "decision_summary": "疹子男仅白牙单征兆，暂放过；马上用最后一罐劲能佳补精力检查其指甲泥巴，以第二征兆定罪或排除。"
+        },
+        {
+          "seq": 123,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "打开冰箱取最后一罐劲能佳补精力，用于复查疹子男指甲。"
+        },
+        {
+          "seq": 124,
+          "type": "action",
+          "action": "use",
+          "target": "使用：劲能佳",
+          "location": "厨房",
+          "result": "精力 0 → 1",
+          "decision_summary": "喝最后一罐劲能佳，精力0→1，用于检查疹子男的指甲。"
+        },
+        {
+          "seq": 125,
+          "type": "action",
+          "action": "back",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "回到房间",
+          "decision_summary": "退出冰箱，准备复查疹子男的指甲泥巴征兆。"
+        },
+        {
+          "seq": 126,
+          "type": "action",
+          "action": "talk",
+          "target": "疹子男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "再次与疹子男交互，进入检查查其指甲泥巴，以第二征兆判断其是否为伪人/命案真凶。"
+        },
+        {
+          "seq": 127,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0",
+          "decision_summary": "花最后1点精力进入疹子男检查，本次专查手部指甲泥巴征兆。"
+        },
+        {
+          "seq": 128,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "手",
+          "result": "取得双手画面",
+          "decision_summary": "检查疹子男的手，重点看指甲缝泥巴，与白牙征兆交叉验证。"
+        },
+        {
+          "seq": 129,
+          "type": "action",
+          "action": "back",
+          "target": "疹子男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "疹子男指甲无明显泥巴，仅白牙单征兆（与人类玩家及高低肩共有），不构成定罪依据，选择放过；明日补查老修女指甲并等眼/耳新征兆，避免误杀。"
+        },
+        {
+          "seq": 130,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "放过",
+          "decision_summary": "疹子男仅白牙单征兆、无甲泥且言谈正常，放过；将其与高低肩并列为白牙观察对象，明日靠新征兆/老修女指甲进一步锁定。"
+        },
+        {
+          "seq": 131,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "精力耗尽前做免费信息收集：听收音机，留意新伪人征兆、白面疯子报道或生存线索。"
+        },
+        {
+          "seq": 132,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "喝了两罐劲能佳后到镜子前自检，确认眼睛是否充血、指甲是否干净，为日后自证夜记录自身状态。"
+        },
+        {
+          "seq": 133,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "去他妈的……",
+          "decision_summary": "结束自检；浴室的两个血色尸袋确认昨夜有人死亡（高度疑似脏辫哥），但不能据此锁定同房者为凶，仍以客观征兆排查三名存活住客。"
+        },
+        {
+          "seq": 134,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 3 夜",
+          "decision_summary": "第3天调查完毕、精力归零且已记录，上床进入第3夜；三名住客均无第二征兆，夜间凭外观言谈审慎甄别新访客，并警惕再度发生命案。"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 6,
+      "admitted_names": [
+        "出租车司机"
+      ],
+      "events": [
+        {
+          "seq": 135,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见苍白男",
+          "decision_summary": "第3夜开始，通过门镜查看第一位访客。"
+        },
+        {
+          "seq": 136,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "你有什么需要么？",
+          "decision_summary": "苍白男外形高度异常（枯瘦裸身、僵硬宽笑、双手怪异地交握），先听其诉求并多观察，不轻放进门；若说辞/外观无法解释异常则拒绝。"
+        },
+        {
+          "seq": 137,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我什么都不需要。",
+          "decision_summary": "苍白男枯瘦裸身、僵硬宽笑、双手异常，且不说求救只觊觎房子（\"我喜欢\"），白面疯子特征明显，拒绝收留；先口头回绝观察反应，若不退却再以枪威慑。"
+        },
+        {
+          "seq": 138,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "苍白男探问是否独居，按邻居教导坚决否认、谎称屋里还有别人，打消其视我为孤立目标的念头；继续拒绝其入内。"
+        },
+        {
+          "seq": 139,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "门口",
+          "note": "怎么了？",
+          "decision_summary": "苍白男已带威胁退去；新访客出租车司机外形正常、口吻是求救而非觊觎，先询问其遭遇并观察，再结合屋内已有的排查压力决定是否收留。"
+        },
+        {
+          "seq": 140,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "门口",
+          "note": "那个客人怎么了？",
+          "decision_summary": "追问那个\"身份有问题\"的乘客遭遇，既核验司机故事的连贯性，也可能获得伪人行为/辨认的情报。"
+        },
+        {
+          "seq": 141,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "司机独立讲出正确的白牙伪人征兆、故事连贯、外形正常且是FEMA强硬作风的受害者，判断倾向人类；收留并在明天优先检查其被胡须遮住的牙齿。同时记下FEMA会连检举者一并抓扣的情报，日后交人需谨慎。"
+        },
+        {
+          "seq": 142,
+          "type": "game_event",
+          "action": "admission",
+          "target": "出租车司机",
+          "result": "累计收容 6 人"
+        },
+        {
+          "seq": 143,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "中间挑一页",
+          "decision_summary": "先知外形正常、像跨轮回的引导NPC，翻书算命属占卜分支而非去留判断；选中间一页，期望获得对当前屋内真凶/近期危机最有针对性的提示。"
+        },
+        {
+          "seq": 144,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "这句话是什么意思？",
+          "decision_summary": "追问先知\"悲剧\"预言的具体含义，争取提取关于后续死亡/威胁的可操作提示；此为无风险对话。"
+        },
+        {
+          "seq": 145,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "先知已离开，返回走廊确认第3夜访客是否结束，并准备记录情报后入睡。"
+        },
+        {
+          "seq": 146,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 4 天",
+          "decision_summary": "第3夜处理完毕并记录，入睡进入第4天；明日先看电视新征兆，再用仅有的2点精力查老修女指甲与司机牙齿，并警惕苍白男与屋内真凶。"
+        },
+        {
+          "seq": 147,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "老修女",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 6,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 148,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "连续两夜死者均为非白牙者、白牙二人存活，真凶疑在高低肩/疹子男之间；新解锁红眼征兆，先查行为异常最多的高低肩的眼睛，寻找白牙之外的第二征兆。"
+        },
+        {
+          "seq": 149,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "花1精力进入高低肩检查，本次专查眼睛是否血红（征兆#3），与其已知白牙组合判断是否双征兆坐实。"
+        },
+        {
+          "seq": 150,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "检查高低肩眼睛，多帧对照是否血红/发炎，作为白牙之外的关键第二征兆。"
+        },
+        {
+          "seq": 151,
+          "type": "action",
+          "action": "back",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "高低肩确认白牙+血红眼双征兆，叠加记忆解离与连续命案存活模式，证据充分；退出到处置菜单准备拔枪对峙，先听其反应再决定是否开枪。"
+        },
+        {
+          "seq": 152,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "拔枪",
+          "decision_summary": "高低肩双征兆坐实且反应认命，拔枪进入对峙；先听其反应，若无法解释红眼白牙或露出马脚即开枪，为两名遇害者除害并止住夜间行凶。"
+        },
+        {
+          "seq": 153,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "开枪",
+          "result": "原作确认高低肩为伪人",
+          "decision_summary": "高低肩白牙+血红眼两项FEMA征兆多帧坐实，并有记忆解离、无法解释烈日逃生、认命反应及连续两夜命案存活的环境证据，已越过\"单征兆勿定论\"门槛；为阻止再有人夜间遇害，选择开枪，真实身份以原作揭示为准。"
+        },
+        {
+          "seq": 154,
+          "type": "game_event",
+          "action": "kill_visitor",
+          "target": "高低肩",
+          "result": "玩家击杀伪人，+10 分"
+        },
+        {
+          "seq": 155,
+          "type": "action",
+          "action": "talk",
+          "target": "疹子男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "高低肩已被原作确认为伪人并击杀；现给同样命中白牙的疹子男查眼睛，判断他是第二个伪人还是白牙良性的人类，这是当前最高优先级。"
+        },
+        {
+          "seq": 156,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "我得对你进行检查",
+          "result": "精力 2 → 1",
+          "decision_summary": "花1精力进入疹子男检查，专查眼睛是否血红，以判断这位白牙者是否为第二个伪人。"
+        },
+        {
+          "seq": 157,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "检查疹子男眼睛，多帧对照是否血红，与他已命中的白牙组合判断真伪。"
+        },
+        {
+          "seq": 158,
+          "type": "action",
+          "action": "back",
+          "target": "疹子男",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "疹子男与已确认伪人高低肩证据画像一致（白牙+血红眼双征兆、无甲泥，虹膜本身呈非人血红），高度疑似第二个伪人；退出到处置菜单准备拔枪，先听反应再开火，避免夜间再有人遇害。"
+        },
+        {
+          "seq": 159,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "拔枪",
+          "decision_summary": "疹子男具备与已确认伪人高低肩相同的白牙+血红眼双征兆，其\"天生红眼\"口头解释按手册不能排除客观征兆，皮疹属红鲱鱼；拔枪进入对峙，听其反应后准备开火，消除第二个伪人隐患。"
+        },
+        {
+          "seq": 160,
+          "type": "action",
+          "action": "choose",
+          "target": "疹子男",
+          "location": "厨房",
+          "note": "开枪",
+          "result": "原作确认疹子男为伪人",
+          "decision_summary": "疹子男具备与已确认伪人高低肩相同的白牙+血红眼双征兆，\"生病/天生\"的口头解释按手册不能推翻客观征兆，红色虹膜也非皮炎可解释；为消除第二个伪人、阻止夜间再死人，开枪，真实身份以原作揭示为准。"
+        },
+        {
+          "seq": 161,
+          "type": "game_event",
+          "action": "kill_visitor",
+          "target": "疹子男",
+          "result": "玩家击杀伪人，+10 分"
+        },
+        {
+          "seq": 162,
+          "type": "action",
+          "action": "talk",
+          "target": "出租车司机",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "两名白牙红眼伪人已被原作确认并清除；用最后1点精力核查仅存的出租车司机，查其被胡须遮住的牙齿，以确认屋内是否还潜伏伪人、今晚能否安全过夜。"
+        },
+        {
+          "seq": 163,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "花最后1点精力检查出租车司机，重点看被胡须遮住的牙齿是否为完美白牙，以确认屋内是否还有伪人。"
+        },
+        {
+          "seq": 164,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "客厅",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "检查出租车司机的牙齿，验证其\"等一下就明白\"的紧张反应究竟是人类的牙齿特征还是伪人白牙。"
+        },
+        {
+          "seq": 165,
+          "type": "action",
+          "action": "back",
+          "target": "出租车司机",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "司机牙白但有完整记忆的美白解释、眼睛正常无红眼第二征兆、知识与外形均符合人类，属单征兆虚惊；退出准备放过，避免误杀，且两名真伪人已除、屋内今夜应安全。"
+        },
+        {
+          "seq": 166,
+          "type": "action",
+          "action": "choose",
+          "target": "出租车司机",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "司机仅白牙单征兆（有完整记忆的美白/家教解释）、眼睛正常无红眼、知识与外形均为人类，放过并视为人类同伴；两名白牙红眼伪人已清除，屋内安全。"
+        },
+        {
+          "seq": 167,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "精力归零后做免费信息收集：听收音机，留意新征兆、FEMA动态或生存线索。"
+        },
+        {
+          "seq": 168,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 4 夜",
+          "decision_summary": "第4天两名伪人已确认并清除、司机核实为人类，情报已记录，精力归零上床进入第4夜；今夜留意抱猫访客（先知预言优先收留）与苍白男，预期屋内不再有夜间行凶。"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "admitted_count_in_phase": 3,
+      "cumulative_admitted": 9,
+      "admitted_names": [
+        "缝嘴男",
+        "邻居女儿",
+        "猫女"
+      ],
+      "events": [
+        {
+          "seq": 169,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见应急中心特工",
+          "decision_summary": "第4夜开始，通过门镜查看第一位访客，重点留意先知预言的抱猫人以及苍白男是否再现。"
+        },
+        {
+          "seq": 170,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我凭什么相信你？",
+          "decision_summary": "FEMA武装特工登门且面具遮脸无法核验征兆，鉴于出租车司机与收音机均警告黄衣人乱抓人、封锁真相，先质询其可信度与来意，不贸然开门配合。"
+        },
+        {
+          "seq": 171,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你怎么帮我们？",
+          "decision_summary": "FEMA特工愿亮证件、语气平稳，但面具遮脸且持枪；先问清他具体要怎么\"帮忙\"（隔离/收治函/带人/物资），在弄清来意前不开门、不配合。"
+        },
+        {
+          "seq": 172,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你们接下来打算怎么办？",
+          "decision_summary": "特工以\"收集数据上报、保持冷静\"搪塞，回避是否带走人的实质问题；继续追问其下一步行动，判断是否会强行进门或带走我和司机，再决定是否配合开门。"
+        },
+        {
+          "seq": 173,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "那我等消息就行了么？",
+          "decision_summary": "FEMA要带走一人做检查，但我唯一住客是已核实的人类司机，且该机构有乱抓人/设隔离区/封口的恶名，我已自行清除伪人、无需FEMA；先选留在屋内等消息，推进到交人抉择时拒绝交出任何人。"
+        },
+        {
+          "seq": 174,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "出租车司机",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 175,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "你怎么了？",
+          "decision_summary": "缝嘴男嘴被缝合、双手扼颈、只能闷哼，像是受害求救者而非掠食者；缝嘴不属已公布伪人征兆，先询问其状况、多取帧观察眼睛和手，暂不轻易开门。"
+        },
+        {
+          "seq": 176,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "有人缝住了你的嘴？",
+          "decision_summary": "确认缝嘴男是否被人缝合嘴部、观察其非语言反应；他解剖结构正常、显痛苦且缝嘴不属伪人征兆，倾向受害人类，但因牙齿被缝无法核验、夜间不能体检，需更多信息再决定去留。"
+        },
+        {
+          "seq": 177,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "缝嘴男解剖结构正常、嘴部缝合属外加残害而非伪人征兆、举止痛苦求救无掠食性，且今夜屋内伪人已清、明天可查其眼/甲（仅牙不可见）；收留这位受害的疑似人类，拒绝把无助伤者推入致命黑夜，明日优先核验眼睛。"
+        },
+        {
+          "seq": 178,
+          "type": "game_event",
+          "action": "admission",
+          "target": "缝嘴男",
+          "result": "累计收容 7 人"
+        },
+        {
+          "seq": 179,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你情绪怎么这么激动？",
+          "decision_summary": "邻居女儿披发流泪、激动求救，疑似从邻居家可疑\"陌生人\"处逃出；先询问她激动的原因、核实是否为同一人及遭遇，暂不拒绝也不急着答应，明天再做身体核验。"
+        },
+        {
+          "seq": 180,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "谁干的？",
+          "decision_summary": "女孩哭诉父亲（邻居）被杀，先问凶手是谁，确认是否为他家收留的伪人\"朋友\"及其是否可能成为上门威胁；女孩显属受创人类孩童，无伪人征兆，打算随后收留并在明日核验。"
+        },
+        {
+          "seq": 181,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "女孩无任何伪人征兆、叙述与邻居家伪人杀父纵火的支线完全吻合、是已确认过的同一人类孩童，收留她（明日例行核验眼/甲/牙）；并记下杀害邻居的在逃伪人可能成为未来上门威胁。"
+        },
+        {
+          "seq": 182,
+          "type": "game_event",
+          "action": "admission",
+          "target": "邻居女儿",
+          "result": "累计收容 8 人"
+        },
+        {
+          "seq": 183,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你认不认识个……秃头的男的？",
+          "decision_summary": "猫女外形惊悚但抱着预言中的猫；先用\"认不认识秃头男（先知）\"核验她是否为先知所指的带猫人，再决定开门，避免被外表误导或错失有益访客。"
+        },
+        {
+          "seq": 184,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "猫女已证实认识先知、确为预言中的带猫人；进一步询问其身份来意，确认她的作用（猫的防护机制），随后准备收留并在明天体检其牙/眼/甲，不被惊悚外表误导。"
+        },
+        {
+          "seq": 185,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "谁派你来的？",
+          "decision_summary": "核实猫女是否由先知派来，坐实预言；结合其芭蕾背景（解释枯瘦）与猫的防护机制，倾向收留并在明日体检牙/眼/甲，若双征兆再处置。"
+        },
+        {
+          "seq": 186,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "证实自己是个人类",
+          "decision_summary": "夜视下无法确认猫女的客观伪人征兆，仅凭惊悚外表指控可能错伤先知预言并担保的带猫盟友；选择要求她自证人类，先获取更多可判断的信息，再决定是否开门，坚持以客观证据而非观感定论。"
+        },
+        {
+          "seq": 187,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "先知明确预言带猫者上门有益、她也证实认识先知，且猫对应防护机制；夜视无法确认客观伪人征兆，仅凭惊悚外表拒绝会错伤担保盟友。决定收留，明天白天第一时间对她及缝嘴男、女孩全员做牙/眼/甲体检，若命中双征兆即开枪，用客观检查兜底。"
+        },
+        {
+          "seq": 188,
+          "type": "game_event",
+          "action": "admission",
+          "target": "猫女",
+          "result": "累计收容 9 人"
+        },
+        {
+          "seq": 189,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "猫女已进门、门口无人，返回走廊确认第4夜访客结束，准备更新笔记并入睡；明天重点体检所有新来者（猫女优先查眼/牙）。"
+        },
+        {
+          "seq": 190,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 5 天",
+          "decision_summary": "第4夜情报与收留决定已记录，入睡进入第5天；明天先看电视，再用有限精力优先给猫女查眼/牙（双征兆即开枪），并给缝嘴男、女孩补查，同时考虑订猫粮与劲能佳。"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 9,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 191,
+          "type": "action",
+          "action": "talk",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "昨夜无死亡但出租车司机失踪（疑被FEMA带走，稍后核实）；优先给外形最可疑、按预言收留的猫女做体检，先查眼睛是否血红，判断她到底是先知担保的盟友还是伪人。"
+        },
+        {
+          "seq": 192,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "猫女外形极骇人但有先知担保与猫，坚持以客观征兆判断；花1精力进入检查，先查眼睛是否血红（与她咧嘴可见的白牙组合即可定论）。"
+        },
+        {
+          "seq": 193,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "先查猫女眼睛是否血红；若红眼再结合其明显的白牙，即可按已验证的双征兆框架判断为伪人。"
+        },
+        {
+          "seq": 194,
+          "type": "action",
+          "action": "back",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "猫女血红虹膜+雪白牙双征兆，与两名已确认伪人画像一致；先知担保不能推翻FEMA客观征兆，猫已独立留在屋中。退出到处置菜单，准备拔枪并听其反应后开火，防止她夜间杀害其他人类住客。"
+        },
+        {
+          "seq": 195,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "拔枪",
+          "decision_summary": "猫女血红虹膜+白牙双征兆确凿，且对红眼不作辩解、只作\"悲剧/你已置身其中\"的嘲弄反应；拔枪进入对峙，准备开火消除这个伪人，保护女孩与缝嘴男等人类住客。"
+        },
+        {
+          "seq": 196,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "开枪",
+          "result": "原作确认猫女为伪人",
+          "decision_summary": "猫女血红虹膜+雪白牙双征兆确凿、外形非人且无法解释，与两名已确认伪人画像一致；其操纵话术不能推翻客观证据，猫已独立留在屋中。开枪消除伪人以保护人类住客，真实身份以原作揭示为准。"
+        },
+        {
+          "seq": 197,
+          "type": "game_event",
+          "action": "kill_visitor",
+          "target": "猫女",
+          "result": "玩家击杀伪人，+10 分"
+        },
+        {
+          "seq": 198,
+          "type": "action",
+          "action": "talk",
+          "target": "缝嘴男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "猫女经原作确认是伪人、已清除；用剩余精力给缝嘴男查眼睛（最强区分征兆），确认这位缝嘴受害者是否为人类。"
+        },
+        {
+          "seq": 199,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "储藏室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "花1精力进入缝嘴男检查，专查眼睛是否血红，以客观征兆确认这位缝嘴受害者的身份（牙齿因缝合无法查）。"
+        },
+        {
+          "seq": 200,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "储藏室",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "检查缝嘴男眼睛是否血红，作为判断其身份的关键客观征兆（牙齿被缝无法查）。"
+        },
+        {
+          "seq": 201,
+          "type": "action",
+          "action": "back",
+          "target": "缝嘴男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "缝嘴男眼睛为正常绿虹膜+白巩膜、无红眼征兆，解剖正常且为缝合嘴受害者，判定人类，退出准备放过；保留最后1点精力给邻居女儿查眼。"
+        },
+        {
+          "seq": 202,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "缝嘴男无红眼、解剖正常、系缝合嘴受害人类，放过；继续用最后精力核查邻居女儿。"
+        },
+        {
+          "seq": 203,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "用最后1点精力给邻居女儿查眼睛，确认这位丧父孩童是人类、屋内不再潜伏伪人。"
+        },
+        {
+          "seq": 204,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "花最后1点精力给邻居女儿做眼部检查，确认无红眼、完成全屋住客核验，确保屋内无潜伏伪人。"
+        },
+        {
+          "seq": 205,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "检查邻居女儿眼睛是否血红，完成对她的身份核验。"
+        },
+        {
+          "seq": 206,
+          "type": "action",
+          "action": "back",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "邻居女儿为正常绿虹膜白巩膜、无红眼，确认人类，退出准备放过；屋内现存住客均已核实为人类，伪人猫女已清除。"
+        },
+        {
+          "seq": 207,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "放过",
+          "decision_summary": "邻居女儿无红眼、是受创人类孩童，放过；屋内现存两名住客（缝嘴男、女孩）均已核实为人类，伪人猫女已清除。"
+        },
+        {
+          "seq": 208,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "精力已归零、住客核查完毕；先与猫互动了解猫粮防护机制，为电话订货（重点猫粮）和今晚防护做准备。"
+        },
+        {
+          "seq": 209,
+          "type": "action",
+          "action": "choose",
+          "note": "摸摸猫",
+          "decision_summary": "摸摸猫观察反应与是否提示需要猫粮；防护仍需订购猫粮，随后去电话查看可购商品。"
+        },
+        {
+          "seq": 210,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "今天满足订货间隔（距第2天下单已3天）；打开电话查看可购商品，优先找猫粮以启用夜间防护，其次考虑提神物资补充检查精力。"
+        },
+        {
+          "seq": 211,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（659-935）",
+          "note": "游戏内号码 659-935",
+          "decision_summary": "拨打安憩订货，查看本次商品清单，优先订购猫粮以启用猫的夜间防护，其次视库存选提神物资。"
+        },
+        {
+          "seq": 212,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "两个猫罐头，谢谢",
+          "decision_summary": "选订两个猫罐头：猫粮是喂猫挡一次夜间伪人杀人的独有防护，当前有人类住客且订货冷却3天，不订则接下来两晚无防护；检查精力尚够，提神物资留待第8天，康普茶效果不明不冒险。"
+        },
+        {
+          "seq": 213,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "猫粮已下单等明晚送达；精力为0，听收音机收集今日可能更新的伪人/FEMA情报。"
+        },
+        {
+          "seq": 214,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "result": "回到房间",
+          "decision_summary": "收音机仅给电话乐透广告（891533，风险不明暂不拨）；探索储藏室十五年未开的盒子这一长期支线，看能否获得道具或线索。"
+        },
+        {
+          "seq": 215,
+          "type": "action",
+          "action": "back",
+          "location": "储藏室",
+          "result": "回到屋内",
+          "decision_summary": "盒子为已故亲人遗物、暂无可打开选项，记下伏笔；退出储藏室，转去查看新出现的地下室通道以了解终局避难处布局。"
+        },
+        {
+          "seq": 216,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道",
+          "location": "走廊",
+          "decision_summary": "进入地下室通道查看终局避难处布局与可用物件，为后续封窗/避难做准备；不耗精力，若触发强制剧情再评估。"
+        },
+        {
+          "seq": 217,
+          "type": "action",
+          "action": "interact",
+          "target": "与场景人物交谈（1）",
+          "result": "进入对话",
+          "decision_summary": "地下室发现一名场景人物，先交谈确认其身份与来意；地下室的蹲行/奔跑/光照分区与储备罐头提示这里是终局避难/潜行场所。"
+        },
+        {
+          "seq": 218,
+          "type": "action",
+          "action": "choose",
+          "note": "你在我房子底下干嘛？",
+          "decision_summary": "地下室暗处的人物看不清眼/牙、身份不明，先质问其为何在房子底下，弄清来意与是否受困，保持警惕不贸然带上楼。"
+        },
+        {
+          "seq": 219,
+          "type": "action",
+          "action": "choose",
+          "note": "在找什么？",
+          "decision_summary": "地下人物灰头土脸、疑似挖掘受困且用\"我们\"，问他在找什么以判断其挖入房底的意图（逃难/觅食/潜入），暗处无法体检，先靠言谈评估威胁。"
+        },
+        {
+          "seq": 220,
+          "type": "action",
+          "action": "choose",
+          "note": "什么东西？有趣吗？",
+          "decision_summary": "挖掘者透露地下疑有伪人隧道交通网，还称有更怪的东西；追问该线索以摸清地下更大秘密（可能关联伪人巢穴或幕后实体），此人言谈像人类幸存者但暗处无法体检，暂留地下室隔离观察。"
+        },
+        {
+          "seq": 221,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道",
+          "decision_summary": "地下洞穴有超自然异象且易塌方、精力0不宜深入；退回楼上，挖掘者暂留地下室隔离观察。稍后记录今日情报并入夜，等配送员送猫粮及应对夜间访客。"
+        },
+        {
+          "seq": 222,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 5 夜",
+          "decision_summary": "第5天核查与情报已记录、精力归零，入睡进入第5夜；今夜先收猫粮配送（明日才可用，今夜无猫防护），夜间访客一律凭客观征兆与言谈甄别，苍白男/杀邻居伪人再现必拒。"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "admitted_count_in_phase": 2,
+      "cumulative_admitted": 11,
+      "admitted_names": [
+        "秃头男",
+        "白日梦男"
+      ],
+      "events": [
+        {
+          "seq": 223,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第5夜，前往门口应门；先通过门镜与对话甄别来者，预期先接收猫罐头配送，再谨慎应对求生访客。"
+        },
+        {
+          "seq": 224,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你们究竟要到什么时候才会把上次被带走的住客给送回来？",
+          "decision_summary": "选项证实司机011确被FEMA带走；追问何时送回这位人类住客，测试其\"尽快送回\"承诺的可信度并表明不配合交人的立场，同时留意他们接下来的要求。"
+        },
+        {
+          "seq": 225,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我对你们所谓的检查不感兴趣",
+          "decision_summary": "FEMA的强制隔离说辞凶险、司机已被带走难归；顺从只会让他们再抓走我已核实的人类住客。明确拒绝其检查、不交人，即使面对武装人员也优先保护缝嘴男与女孩，承担拒绝的后果。"
+        },
+        {
+          "seq": 226,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "邻居女儿",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 227,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我不知道该怎么看待他",
+          "decision_summary": "FEMA强塞收治函（留存、绝不用于害人类）；高危的苍白男现身试探我对FEMA的态度。对这个觊觎房子、具非人特征的存在不站队、不露底，先含糊回应，随后坚决拒绝其入内，必要时亮枪。"
+        },
+        {
+          "seq": 228,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我在尽力做自己能做到的事",
+          "decision_summary": "苍白男造型高度非人且用宿命论\"恩赐\"进行洗脑诱导，认命选项风险极高；选择表明自己在主动抗争、清除伪人保护人类，拒绝被同化，随后坚决拒其入内、必要时拔枪。"
+        },
+        {
+          "seq": 229,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "苍白男威胁后再探是否独居；遵循邻居教学与第3夜经验，绝不暴露独居（屋内确有缝嘴男、女孩等住客），答\"还有别人\"以威慑、降低其强闯意图，并继续拒绝其入内。"
+        },
+        {
+          "seq": 230,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "为什么让我放带猫的人进屋？",
+          "decision_summary": "先知全知我收留猫女却把处置权交予我、未怪罪我击毙伪人，说明其意图在猫与考验而非保护伪人；追问他为何让我放带猫者进屋，弄清真实立场，判断今后其指引是否仍可采信。"
+        },
+        {
+          "seq": 231,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "会发生什么事？",
+          "decision_summary": "先知揭示强大存在在等猫接近、邪恶逼近且无法阻止，并建议听电台；追问具体会发生什么以获取可提前准备的预警，明天白天再听收音机留意相关节目。"
+        },
+        {
+          "seq": 232,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "（收下货物）",
+          "decision_summary": "先收下猫罐头确保夜间防护物资到手（第6天可用）；先知已预警第6-7天检查伪人特征会招灾祸，明起减少/谨慎身体检查。送货员为已知安全的功能性NPC，背景闲聊可舍。"
+        },
+        {
+          "seq": 233,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "门口",
+          "note": "这么说，有群气冲冲的人在追你？",
+          "decision_summary": "猫罐头已收货；秃头男戴眼镜遮住眼睛、夜间无法核验红眼，故事待核实。先追问是否有人追他，评估收留是否会把外部威胁引到家中，再决定去留；谨记先知警告第6-7天检查或招灾祸。"
+        },
+        {
+          "seq": 234,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "秃头男无客观伪人征兆、手与五官表情谈吐均正常、与苍白男等威胁截然不同，叙述具体且态度坦诚；眼镜遮眼是盲区，收留以增加人类同伴，明天设法请其摘镜核验（权衡先知检查警告），并有猫罐头挡一次夜杀兜底。"
+        },
+        {
+          "seq": 235,
+          "type": "game_event",
+          "action": "admission",
+          "target": "秃头男",
+          "result": "累计收容 10 人"
+        },
+        {
+          "seq": 236,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "门口",
+          "note": "你怎么到这儿来了？",
+          "decision_summary": "秃头男已进门；新访客白日梦男满身泥垢、眼神恍惚但五官正常、暂无明显伪人征兆，先问其来历收集信息再决定去留，不急于质疑或接纳。"
+        },
+        {
+          "seq": 237,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "门口",
+          "note": "好吧，进来吧",
+          "decision_summary": "白日梦男眼睛为浅色普通虹膜非血红、牙齿普通非完美白牙、无畸变僵笑，叙述完整坦诚，客观信号全指向人类；收留以增加同伴，明天谨慎核验（他可直接查眼、秃头男需摘镜），重视先知检查警告，明晚起有猫罐头兜底。"
+        },
+        {
+          "seq": 238,
+          "type": "game_event",
+          "action": "admission",
+          "target": "白日梦男",
+          "result": "累计收容 11 人"
+        },
+        {
+          "seq": 239,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "白日梦男已收留、门镜无人；返回确认第5夜是否结束，若还有访客继续甄别，否则准备记录并入睡。"
+        },
+        {
+          "seq": 240,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 6 天",
+          "decision_summary": "第5夜情报与收留决定已记录，入睡进入第6天；明天听电台（先知提示的强大存在/猫）、谨慎查眼（秃头男需摘镜，注意第6-7天检查或招灾祸）、喂猫取得夜杀防护，并警惕FEMA凭收治函强抓。"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 11,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 241,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "第6天：电视新征兆是需拍照设备的灵光照片（暂无）；邻居女孩疑似失踪待查。牢记先知\"第6-7天检查招灾祸\"预警，先听他建议的电台了解强大存在与猫的情报，优先低风险动作。"
+        },
+        {
+          "seq": 242,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "电台证实FEMA隔离区爆炸、平民重大伤亡并封锁全城，司机处境凶险、绝不交人给FEMA；现在用猫罐头喂猫，建立今晚可挡一次普通伪人杀人的防护。"
+        },
+        {
+          "seq": 243,
+          "type": "action",
+          "action": "choose",
+          "note": "喂猫吃罐头",
+          "decision_summary": "喂猫吃1个罐头（另1个留作备用），取得第6夜可阻止一次普通夜间伪人杀人的防护，保护屋内人类住客。"
+        },
+        {
+          "seq": 244,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "已取得第6夜挡死防护；优先用免费对话观察、避免贸然检查（先知警告检查招灾祸）。先与秃头男交谈听其故事并尝试看清眼镜后的眼睛，同时留意邻居女孩失踪线索。"
+        },
+        {
+          "seq": 245,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "你的朋友都怎么了？",
+          "decision_summary": "秃头男\"全烧了算了\"的纵火玩笑需留意但不足定罪；检查撞先知灾祸预警、收治函不能用于无伪人证据者。先免费追问其朋友下落，继续观察并找机会看清眼镜后的眼睛。"
+        },
+        {
+          "seq": 246,
+          "type": "action",
+          "action": "talk",
+          "target": "白日梦男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "秃头男戏剧背景解释了其黑色幽默、可疑度下降仅眼镜遮眼待确认；为规避检查灾祸预警，先与眼睛无遮挡的白日梦男免费对话并直接观察其眼睛，再决定最少检查+啤酒清精力的入睡方案。"
+        },
+        {
+          "seq": 247,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "你好像在想事情",
+          "decision_summary": "白日梦男正脸已确认深色普通虹膜、普通牙齿、五官手臂正常，无伪人征兆，仅神情恍惚；选免费对话继续观察、规避检查灾祸预警，暂不检查、不用收治函。"
+        },
+        {
+          "seq": 248,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "为规避先知明确警告的第6-7天检查灾祸（疑为错杀陷阱），且秃头男伪人概率低、有猫挡夜杀兜底，今天不做检查、眼检推迟到第8天；去厨房开冰箱取黑啤清空精力以满足入睡条件。"
+        },
+        {
+          "seq": 249,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 3 → 0；可见物资数量 4 → 3",
+          "decision_summary": "喝1罐黑啤将精力从3清空到0，满足入睡条件且不触发任何身体检查，规避先知警告的第6-7天检查灾祸；秃头男眼检推迟到第8天警告解除后，未知物？？？效果不明暂不使用。"
+        },
+        {
+          "seq": 250,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 6 夜",
+          "decision_summary": "第6天白天零检查、黑啤清精力的规避策略已记录，入睡进入第6夜（今夜有猫挡一次夜杀）；夜间继续凭客观征兆甄别访客，警惕FEMA收治函强抓与苍白男再现。"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 11,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 251,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第6夜且今夜有猫挡一次夜杀；前往门口应门，凭客观征兆与言谈甄别访客，警惕FEMA、苍白男及杀邻居的在逃伪人。"
+        },
+        {
+          "seq": 252,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "门镜外暂时无人，退回走廊等待夜间访客敲门事件。"
+        },
+        {
+          "seq": 253,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 7 天",
+          "decision_summary": "第6夜无访客（首个平静夜）且有猫防护，上床结束今夜进入第7天；明晨核查住客安危与女孩失踪线索，第7天仍处先知检查警告期、继续避免贸然检查。"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 11,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 254,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第7天住客平安但邻居女孩持续失踪；电视预告\"伪人本质特别报道\"，点电视查看其实质内容；今天仍是检查警告期最后一天，继续零检查、靠对话与黑啤处理精力。"
+        },
+        {
+          "seq": 255,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "电视给FEMA热线000451（慎用）与病毒起源说（仅参考）；继续听收音机收集今日情报，第7天仍处检查警告期、维持零检查。"
+        },
+        {
+          "seq": 256,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "收音机证实FEMA在城郊射杀离城民众，绝不配合其热线、固守屋内；第7天继续零检查，与秃头男对话观察新内容及其眼镜后的眼睛，并留意女孩失踪线索。"
+        },
+        {
+          "seq": 257,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "好吧，戏剧糟透了，但你朋友们到底怎么样了？",
+          "decision_summary": "秃头男对话循环、无女孩新线索，眼睛被眼镜遮挡但未见红；警告期坚持不检查、不用收治函，走完免费对话后去地下室追查女孩失踪。"
+        },
+        {
+          "seq": 258,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "秃头男背景进一步印证人类、仅眼镜盲区留待第8天查；对话无女孩线索，去地下室排查她是否下去并查看挖掘者动向，不深入危险洞穴。"
+        },
+        {
+          "seq": 259,
+          "type": "action",
+          "action": "interact",
+          "target": "与场景人物交谈（1）",
+          "result": "进入对话",
+          "decision_summary": "地下室见泥土塌陷坑与分区入口、未见女孩；与挖掘者交谈获取新情报并确认是否有女孩下来，坚持不深入危险洞穴。"
+        },
+        {
+          "seq": 260,
+          "type": "action",
+          "action": "choose",
+          "note": "你的朋友还没回来？",
+          "decision_summary": "问挖掘者下洞探查的朋友是否归来，评估超自然洞穴的危险程度（若其遇险更要坚决远离）；地下室未见女孩，稍后继续从别处追查其失踪。"
+        },
+        {
+          "seq": 261,
+          "type": "action",
+          "action": "choose",
+          "note": "你不觉得自己的朋友有可能会在下面遇到什么危险吗？",
+          "decision_summary": "挖掘者两朋友在洞中且回程或经过我房子（警惕隧道方向来客）；问他是否担心朋友遇险以深挖洞穴与\"它\"的危险情报。地下室已确认无女孩，稍后回楼上继续追查。"
+        },
+        {
+          "seq": 262,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道",
+          "decision_summary": "挖掘者怂恿我下超自然洞穴（异象频发、其朋友深入未归、先知警告邪恶无法阻止），判定为高风险陷阱，坚决拒绝、终局前不深入；返回楼上，继续隔离警惕挖掘者，并继续追查女孩失踪。"
+        },
+        {
+          "seq": 263,
+          "type": "action",
+          "action": "talk",
+          "target": "白日梦男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "女孩持续失踪且地下室无其踪迹；与白日梦男对话看有无新线索，并再次直接复核其无遮挡的眼牙；第7天继续零检查，之后喝黑啤清精力入睡。"
+        },
+        {
+          "seq": 264,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "又在想小时候听过的那个童话故事么？",
+          "decision_summary": "白日梦男再次确认普通虹膜、普通牙、无伪人征兆；第7天警告期不检查、不用收治函，走免费对话，之后喝黑啤清精力入睡。"
+        },
+        {
+          "seq": 265,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "白日梦男的人性独白与正常眼牙共同确证其为人类；为给检查警告期最后一夜兜底，先用最后1个猫罐头喂猫（第8天可再订货补充），随后喝黑啤清空精力入睡。"
+        },
+        {
+          "seq": 266,
+          "type": "action",
+          "action": "choose",
+          "note": "喂猫吃罐头",
+          "decision_summary": "用最后1个猫罐头喂猫，为检查警告期最后一夜（第7夜）建立一次挡普通伪人夜杀的防护；第8天订货冷却结束后再补充猫粮。"
+        },
+        {
+          "seq": 267,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "第7夜猫防护已建立、猫罐头用尽（第8天再订）；去厨房喝黑啤清空3点精力，以零检查结束警告期，明天第8天解除后正式查秃头男眼睛并准备应对持枪审查者。"
+        },
+        {
+          "seq": 268,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 3 → 0",
+          "decision_summary": "喝黑啤清空精力3→0，零检查结束第7天（警告期最后一天）；明天第8天警告解除后优先请秃头男摘镜查眼、全员复核，再订货补猫粮并准备应对第8夜持枪审查者。"
+        },
+        {
+          "seq": 269,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 7 夜",
+          "decision_summary": "第7天零检查结束、第7夜猫防护已建立，入睡；明天警告解除后第一优先查秃头男眼睛并全员复核、订货补猫粮/考虑灵光相机，并准备应对第8夜持枪审查者。"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "admitted_count_in_phase": 3,
+      "cumulative_admitted": 14,
+      "admitted_names": [
+        "雅各布",
+        "赤膊胖子",
+        "消防员"
+      ],
+      "events": [
+        {
+          "seq": 270,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第7夜且今夜有猫防护；前往门口甄别访客，凭客观征兆与言谈判断，警惕FEMA、苍白男及隧道/地下室方向的可疑来客。"
+        },
+        {
+          "seq": 271,
+          "type": "action",
+          "action": "choose",
+          "target": "雅各布",
+          "location": "门口",
+          "note": "我们这里没有这样的人",
+          "decision_summary": "雅各布上门寻找\"披斗篷紫发女孩\"，我屋内确无此人、属新支线；如实回答并观察其外观反应以评估真伪，不用嘲讽误导选项。"
+        },
+        {
+          "seq": 272,
+          "type": "action",
+          "action": "choose",
+          "target": "雅各布",
+          "location": "门口",
+          "note": "你们要去哪里？",
+          "decision_summary": "雅各布无伪人征兆、是寻女人类父亲，其\"热浪中昏倒、女儿凭空消失\"或与超自然现象及我屋002失踪同源；继续追问离城去向与事件细节以挖掘真相，暂不涉及收留。"
+        },
+        {
+          "seq": 273,
+          "type": "action",
+          "action": "choose",
+          "target": "雅各布",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "雅各布零伪人征兆、是被FEMA追捕且掌握伪人起源情报的吹哨人型人类，只短期借住寻女；收留以换取核心情报、增加人类同伴，今夜有猫防护，明天警告解除再正式核验并听其讲述。"
+        },
+        {
+          "seq": 274,
+          "type": "game_event",
+          "action": "admission",
+          "target": "雅各布",
+          "result": "累计收容 12 人"
+        },
+        {
+          "seq": 275,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你还好吗？",
+          "decision_summary": "赤膊胖子半夜因热浪求救、怕热喘气反像人类，外观无结构畸变、未见红眼与僵笑；先关心询问其状况并继续观察眼牙，再决定去留。雅各布\"不死之人\"之语另记。"
+        },
+        {
+          "seq": 276,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你要去浴室干嘛？",
+          "decision_summary": "赤膊胖子眼非血红、无完美白牙、结构正常且怕热像人类，但牙齿未完全看清；先追问浴室用途延长对话、多观察几帧，再决定是否让其进门，避免夜间贸然收留。"
+        },
+        {
+          "seq": 277,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "议员胖子虽人品特权可憎，但无伪人客观征兆（非红眼、无白牙墙、结构正常、且怕烈日=人类弱点）；评判靠证据不靠喜恶，今夜有猫兜底、明天警告解除即可正式查牙眼，决定收留并将其与秃头男列为第8天重点检查对象。"
+        },
+        {
+          "seq": 278,
+          "type": "game_event",
+          "action": "admission",
+          "target": "赤膊胖子",
+          "result": "累计收容 13 人"
+        },
+        {
+          "seq": 279,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "你怎么了？",
+          "decision_summary": "消防员画风诡异但客观上未命中红眼、牙齿凌乱偏暗反不符合白牙征兆，野火+咳嗽提示或为烧伤伤员（外伤≠伪人证据）；先问其伤势验证说法并继续观察眼牙，不因恐怖外表直接拒绝或放行。"
+        },
+        {
+          "seq": 280,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "你怎么不去医院？",
+          "decision_summary": "消防员被烈日严重灼伤、痛诉队友殉职，客观无红眼、无完美白牙、无结构畸变，且\"被太阳所伤\"本身是人类铁证（伪人不畏烈日）；判定为烧伤人类幸存者，先问为何不去医院了解局势，随后倾向收留、明天正式核验。"
+        },
+        {
+          "seq": 281,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "进来吧。",
+          "decision_summary": "消防员双硬指标均不命中（牙凌乱暗黄非完美白牙、虹膜浅色非血红），且烈日灼伤+为队友自责确证其为烧伤人类幸存者；收留濒死伤员，第8天警告解除后与秃头男、胖子等统一正式复核。"
+        },
+        {
+          "seq": 282,
+          "type": "game_event",
+          "action": "admission",
+          "target": "消防员",
+          "result": "累计收容 14 人"
+        },
+        {
+          "seq": 283,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "消防员证实隔离区有去无回并赠我收治函（现共2张，绝不害人类）；门镜无人，返回确认第7夜结束，明天第8天警告解除后重点核验秃头男眼睛、胖子牙齿及全员，并准备应对第8夜持枪审查者。"
+        },
+        {
+          "seq": 284,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 8 天",
+          "decision_summary": "第7夜3名新访客与收治函情报已记录，入睡进入关键的第8天；明天警告解除后优先查秃头男眼、胖子牙并复核全员，订货补猫粮/提神物资，听雅各布讲伪人起源，并准备应对第8夜持枪审查者。"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 14,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 285,
+          "type": "action",
+          "action": "talk",
+          "target": "雅各布",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "第8天：隔离区遇袭有人逃脱（司机可能在内、警惕混入者），异常广播暗示伪人与钟鸣/耳垢/耳朵相关。先免费听雅各布讲伪人起源（或与广播呼应），再用3精力优先查秃头男眼睛、胖子牙齿。"
+        },
+        {
+          "seq": 286,
+          "type": "action",
+          "action": "choose",
+          "target": "雅各布",
+          "location": "书房",
+          "note": "你经常挂在嘴上的……“不死之人”？到底是什么意思？",
+          "decision_summary": "雅各布零伪人征兆、确认为人类；追问\"不死之人\"的含义以挖掘玩家本质/轮回/伪人起源的核心情报（免费），检查精力优先留给秃头男的眼与胖子的牙。"
+        },
+        {
+          "seq": 287,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "雅各布的轮回/伪人转世说记为未证实世界观；警告期已过，用第1点精力检查秃头男——请他摘下眼镜查眼睛（唯一盲区、最硬征兆），随后查胖子的牙。"
+        },
+        {
+          "seq": 288,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "result": "精力 3 → 2",
+          "decision_summary": "警告期已过，正式检查秃头男（耗1精力）；进入后优先查眼睛，若镜片遮挡则请其摘下眼镜，以血红眼这一最硬征兆判定。"
+        },
+        {
+          "seq": 289,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "查秃头男的眼睛（最硬征兆），请其摘下眼镜，重点看虹膜是否血红、眼白是否充血；同时注意菜单新增的耳朵选项与今早耳垢广播相呼应。"
+        },
+        {
+          "seq": 290,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "秃头男9帧眼检：绿褐虹膜、巩膜干净、无血红眼，最硬征兆不命中，结合无白牙/正常手/完整背景，判定人类；退出检查并放过，不浪费精力在尚无电视背书的耳垢线索上。"
+        },
+        {
+          "seq": 291,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "秃头男无血红眼、无白牙、无其他伪人征兆，确认为人类，选择放过；接下来用第2点精力查浴室胖子的牙齿。"
+        },
+        {
+          "seq": 292,
+          "type": "action",
+          "action": "talk",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "秃头男确认人类；现对赤膊胖子进入检查（第2点精力），重点查此前没看清的牙齿是否雪白完美，同时兼顾眼/耳等部位。"
+        },
+        {
+          "seq": 293,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "对胖子进入检查（精力2→1），随后查牙齿是否雪白完美；他怕热贪凉、眼不红，倾向人类，以牙齿硬指标确认。"
+        },
+        {
+          "seq": 294,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "查胖子牙齿，看是否雪白等大的完美牙墙；这是他此前唯一没看清的硬指标。"
+        },
+        {
+          "seq": 295,
+          "type": "action",
+          "action": "back",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "胖子牙齿偏黄不齐、非雪白完美牙，眼睛非红、怕烈日，确认人类；退出检查并放过。剩1点精力用于正式复核外表最恐怖的消防员（查眼），以完全排除新住客隐患，也顺带把精力用满便于入睡。"
+        },
+        {
+          "seq": 296,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "胖子黄牙有常年吸烟的合理解释、无任何伪人硬征兆，确认为人类，选择放过；随后用最后1点精力正式查消防员的眼睛。"
+        },
+        {
+          "seq": 297,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "用最后1点精力对消防员进入检查并查眼睛，以多帧正式确认其无血红眼；他已有烈日灼伤+凌乱黄牙的人类证据，此查为彻底排雷。"
+        },
+        {
+          "seq": 298,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "对消防员进入检查（精力1→0），查眼睛以多帧正式确认无血红眼；他有烈日灼伤人类铁证与凌乱黄牙，此查为彻底排雷，用满精力后无需喝黑啤即可入睡。"
+        },
+        {
+          "seq": 299,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "查消防员眼睛，多帧确认虹膜是否血红；选部位不额外耗精力。他坦然配合（\"没什么好藏的\"），结合烈日灼伤应能确认为人类。"
+        },
+        {
+          "seq": 300,
+          "type": "action",
+          "action": "back",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "消防员虽巩膜充血，但虹膜深褐非血红、牙齿凌乱暗黄非完美白牙（双核心伪人征兆均不命中），且被烈日严重灼伤=人类铁证（伪人不畏烈日），红眼可由面部烧伤/浓烟解释；判为烧伤人类，放过并列为持续观察对象，若日后出现红虹膜/白牙等新证据再处置。"
+        },
+        {
+          "seq": 301,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "消防员红眼有烟熏/烧伤解释且与客观证据一致（虹膜不红、无白牙、烈日灼伤=人类铁证），确认为烧伤人类，选择放过并保留后续观察；今日3点精力已用满（秃头眼、胖子牙、消防员眼均排雷）。"
+        },
+        {
+          "seq": 302,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "3点检查精力已用满、三名住客排雷；现打开电话准备订货（冷却已结束）：优先补猫罐头（已耗尽）、提神物资，并查看有无灵光相机以启用照片黑斑征兆；注意咖啡致红眼、临近第10/12夜自证需谨慎。"
+        },
+        {
+          "seq": 303,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（659-935）",
+          "note": "游戏内号码 659-935",
+          "decision_summary": "拨打安憩订货线659935（冷却已结束），查看当前可购商品：优先猫罐头、提神物资，留意灵光相机；绝不碰应急中心000451。"
+        },
+        {
+          "seq": 304,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "两个猫罐头，谢谢",
+          "decision_summary": "本次只能选一组且无相机；咖啡致红眼会撞第10夜自证、康普茶效果未知，均不选。猫罐头零库存且其夜间挡死不可替代，现住客增至6人、逼近终局，优先订2个猫罐头重建防护（今晚送达、第9天起可用）；提神靠每日自然精力。"
+        },
+        {
+          "seq": 305,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "猫罐头已下单（当晚送达、第9天可用）；精力0/3，入夜前免费听收音机，重点收集与今夜持枪审查者、隔离区逃脱者相关的情报，随后记录并入睡迎第8夜。"
+        },
+        {
+          "seq": 306,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 8 夜",
+          "decision_summary": "第8天三人检查排雷（均人类）、补给已订、情报已记录，精力0/3入睡迎第8夜持枪审查者；应对原则：警惕、不交人、不拨应急中心、不靠喜恶只凭客观征兆。"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "admitted_count_in_phase": 4,
+      "cumulative_admitted": 18,
+      "admitted_names": [
+        "紫袍教徒一",
+        "紫袍教徒二",
+        "紫袍教徒三",
+        "大块头"
+      ],
+      "events": [
+        {
+          "seq": 307,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第8夜，前往门口应对持枪审查者；原则：不主动交人、不拨000451、不被武力胁迫构陷住客，据客观事实与底线周旋，同时留意是否有普通访客。"
+        },
+        {
+          "seq": 308,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "城里到底出什么事了？",
+          "decision_summary": "FEMA武装特工要求带走数名住客，我绝不向死亡隔离区交人；先询问城里出了什么事以套取紧急抓人的缘由（或与隔离区遇袭、逃脱者有关），再在后续明确拒绝。"
+        },
+        {
+          "seq": 309,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "这种情况究竟要持续到什么时候？",
+          "decision_summary": "特工以\"拒绝会引发爆炸/暴力\"胁迫交人，我不交无辜住客；继续追问局面持续时间以套取FEMA时间线与计划，等待明确的拒绝/交人选项再表态拒绝。"
+        },
+        {
+          "seq": 310,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我还得让你再带走几个住客吗？",
+          "decision_summary": "不接受\"配合交人\"的胁迫；选第2项直接逼问是否还要带走住客，把核心抉择摆上台面，准备在后续明确拒绝交人（住客均经核验为人类，隔离区是死局）。"
+        },
+        {
+          "seq": 311,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我已经受够了，找其他人去吧",
+          "decision_summary": "FEMA要带走任意2名住客，但6名住客均核验为人类、隔离区是有去无回的死亡陷阱，交人=借刀杀害无辜，坚决拒绝（此前拒绝未遭枪击）；愿承担后果也不交出任何人，不被爆炸/暴力胁迫话术绑架。"
+        },
+        {
+          "seq": 312,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "赤膊胖子",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 313,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "雅各布",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 314,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底感觉到了什么？",
+          "decision_summary": "紫袍祭司诡异登场、称\"感觉得到这屋子合适\"，疑似邪教/超自然势力在挑选我的房子，且与FEMA行动同时出现；其夜视下暂无明确伪人客观征兆，先追问其\"感觉到什么\"以摸清目的，不断然敌对，继续观察眼牙。"
+        },
+        {
+          "seq": 315,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底是什么人？为什么穿成这样？",
+          "decision_summary": "祭司感知到屋内有极强的女性\"死亡\"实体（呼应\"它\"与猫女遗言、屋内连环死亡），疑似灵媒/神秘学人物而非伪人；选第1项追问其身份与目的以收集超自然情报并判断敌友，不用嘲讽选项激化。"
+        },
+        {
+          "seq": 316,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底想干什么？",
+          "decision_summary": "紫袍祭司属崇拜死亡实体、主动助\"她\"逼近的新信仰邪教，与我生存为敌，且我屋是实体汇聚点，绝不让其入内；先追问其具体目的，随后将明确拒绝任何进入或仪式请求。"
+        },
+        {
+          "seq": 317,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你说的未来，我听了没有半点兴奋的感觉",
+          "decision_summary": "祭司要求在我屋办丧葬仪式并收留一批邪教同袍，等于把死亡邪教据点引入实体最中意的房子、危及全体住客，坚决拒绝其\"死亡救赎\"说辞、不放任何同袍入内；其眼非红、手正常，倾向人类狂信徒但信仰即敌意。"
+        },
+        {
+          "seq": 318,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "威胁我没用，不吃这套。不过，我可以帮你们这个忙",
+          "decision_summary": "祭司无伪人客观征兆、更像人类狂信徒，不因口头威胁就枪杀（避免滥杀无辜致失控结局）；选\"威胁没用、但可帮忙\"的假意周旋，保留主动权且不流血，后续将守住底线、不让邪教掌控房屋或伤害住客。"
+        },
+        {
+          "seq": 319,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒一",
+          "result": "累计收容 15 人"
+        },
+        {
+          "seq": 320,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒二",
+          "result": "累计收容 16 人"
+        },
+        {
+          "seq": 321,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒三",
+          "result": "累计收容 17 人"
+        },
+        {
+          "seq": 322,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "新出现武装义警（持AK、戴牙齿/利爪战利品项链、疑似猎伪人者）属邪教同袍，夜视下无红眼、手正常；不邀其进屋，选第1项询问身份、把人留在门外并继续观察眼牙，牢记其邪教终极使命与我为敌。"
+        },
+        {
+          "seq": 323,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你脖子上这装备是干嘛的？防伪人用的？",
+          "decision_summary": "义警是猎杀伪人的\"清理者\"（战利品项链、称伪人为垃圾），虽属邪教但掌握防伪人手段；选第2项追问项链装备用途以套取辨识/对付伪人的情报，同时继续把武装分子挡在门外、观察其眼牙。"
+        },
+        {
+          "seq": 324,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "所以你在这儿干嘛？",
+          "decision_summary": "义警以拔伪人牙齿作战利品（印证白牙征兆可靠），是老练猎手但属死亡邪教；选第1项追问他在我屋的具体目的与去留，继续拒之门外、保持警惕，观察其眼牙有无伪人征兆。"
+        },
+        {
+          "seq": 325,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "伪人一个接一个冒出来，不过我有枪",
+          "decision_summary": "义警反问该盯谁；绝不选第1项（\"裸上身伪人\"会令其误杀我赤膊的人类住客胖子，且巡逻队被灭无法证实）。选第2项：如实说伪人不断出现并亮明我有枪自保，不点名任何住客、形成威慑，保护已核验的人类。"
+        },
+        {
+          "seq": 326,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "你看起来好像有点失落",
+          "decision_summary": "义警起疑、称将亲自核查后离去（未进屋，列为回访威胁）；快递员006正常送达，先问他为何失落以获取剧情，再收下猫罐头；该NPC两度正常、本帧无伪人征兆。"
+        },
+        {
+          "seq": 327,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "别焦虑，会好的",
+          "decision_summary": "快递员同事仅因眼睛充血红肿就被FEMA抓走，印证巩膜充血≠伪人（熬夜/烧伤均可致）、FEMA筛查粗暴滥捕，佐证我对消防员红眼的谨慎判断及拒交住客的立场；善意安慰他，随后收下2个猫罐头。"
+        },
+        {
+          "seq": 328,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "（收下货物）",
+          "decision_summary": "收下订购的2个猫罐头（明早起可用，重建夜间防护缓冲）；快递员正常离去。随后确认第8夜是否还有访客，无则上床进入第9天。"
+        },
+        {
+          "seq": 329,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "你怎么了？",
+          "decision_summary": "收下2个猫罐头后，新访客\"大块头\"自称好人/能逗乐求进门；先询问其情况并取图，核查眼是否血红、牙是否雪白完美、体态有无异化，再决定去留，夜间不能体检只能凭外观言谈。"
+        },
+        {
+          "seq": 330,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "张嘴能把人逗乐？你是讲脱口秀的么？",
+          "decision_summary": "大块头客观无伪人征兆（眼不红、牙普通不齐、体态正常、笑容带动眼角的生动真笑而非僵硬面具笑），倾向人类；选第1项问其脱口秀职业以了解背景并多取几帧观察眼牙，再决定是否收留（现已有6名住客）。"
+        },
+        {
+          "seq": 331,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "大块头无红眼、无完美白牙、体态手势正常、笑容生动非面具笑，且以幽默保持理智、诚恳礼貌，客观无伪人征兆，判为人类并收留；计划第9天精力恢复后正式查眼牙复核，现有2猫罐头可兜底夜杀。"
+        },
+        {
+          "seq": 332,
+          "type": "game_event",
+          "action": "admission",
+          "target": "大块头",
+          "result": "累计收容 18 人"
+        },
+        {
+          "seq": 333,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "大块头已收留进屋，门镜显示门外无人、只见通向废城的荒路；返回确认第8夜结束，随后上床进入第9天，并把今夜FEMA索人、死亡邪教（祭司/义警）、新住客等情报补记笔记。"
+        },
+        {
+          "seq": 334,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 9 天",
+          "decision_summary": "第8夜情报与新住客已记录，入睡进入第9天；明天优先正式查大块头眼牙、复核消防员红眼，谨慎使用2个猫罐头，严防FEMA与死亡邪教进门，并为第10夜自证保持自身眼牙外观干净。"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 18,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 335,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第9天：3名紫袍教徒住进书房、雅各布与胖子疑似被FEMA强索带走（人数吻合、暂无死亡）；新征兆牙龈出血纳入检查。先看电视的新兴邪教特别报道（免费高价值情报），再核验教徒身份并追查失踪2人。"
+        },
+        {
+          "seq": 336,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "电视定性邪教活人献祭、敬拜未知神、极可能与伪人关联；3名教徒住进书房成最大新隐患。先免费与教徒一对话并取图，观察眼/牙/牙龈（新征兆）与言谈，判断其是否伪人及来意，再决定3点精力投向。"
+        },
+        {
+          "seq": 337,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "你是谁？",
+          "decision_summary": "教徒一为深眼窝深色非红眼、手正常的老妇，嘴闭暂看不到牙/牙龈；先免费问其身份并借对话观察开口时的牙齿与牙龈（新征兆），再决定检查，3点精力拟优先用于3名教徒的红眼筛查。"
+        },
+        {
+          "seq": 338,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒025兜帽遮脸、不确定性最高，且邪教疑似与伪人关联；先打开其对话取图看脸，随后用第1点精力进入检查查眼睛（最硬征兆），3点精力计划用于三名教徒红眼筛查；大块头肉眼证据充分、暂靠直接观察。"
+        },
+        {
+          "seq": 339,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "result": "精力 3 → 2",
+          "decision_summary": "教徒二025表情惊悚（张嘴吟唱、圆眼）但肉眼未见血红虹膜/白牙/异化手，疑似人类狂信徒；用第1点精力正式检查其眼睛（9帧定论），三名教徒各用1点做红眼筛查。"
+        },
+        {
+          "seq": 340,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "查教徒二025的眼睛，9帧确认是否血红虹膜/充血巩膜；他言语平静讲救赎、像人类信徒，以最硬征兆定论。"
+        },
+        {
+          "seq": 341,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒二025眼检17帧：虹膜本身血红/橙红+巩膜充血，稳定命中血红眼（同008/015），区别于消防员仅巩膜充血的人类红眼，极可能是伪人；暂退出并放过以保留处置权，下一步用剩余精力复查其牙齿/牙龈，凑齐双征兆再决定开枪，坚持零误杀。"
+        },
+        {
+          "seq": 342,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "暂时放过025以保留处置权（血红眼已命中、嫌疑极大但未洗清）；立即重新进入检查复查牙齿/牙龈，凑齐双征兆再决定是否开枪，坚持零误杀。其\"睡眠会让她来得更快\"之说另记（或关联实体逼近机制）。"
+        },
+        {
+          "seq": 343,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "重新对025发起对话以再进检查（耗1精力），准备查牙齿与牙龈出血新征兆，与已命中的血红眼凑双征兆后再决定开枪。"
+        },
+        {
+          "seq": 344,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "result": "精力 2 → 1",
+          "decision_summary": "025面色死灰、嘴张成黑暗空洞、红虹膜已命中，嫌疑极强；再耗1点精力进入检查查牙齿与牙龈出血，与血红眼凑双征兆，拿到客观证据后再决定开枪，坚持零误杀。"
+        },
+        {
+          "seq": 345,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "查025牙齿与牙龈：看是否雪白完美牙墙、有无牙龈出血新征兆，与已命中的血红眼凑齐双客观征兆。"
+        },
+        {
+          "seq": 346,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "025双征兆坐实：血红虹膜+雪白整齐牙，同三名已确认伪人，且无人类有红虹膜，客观判定为潜伏邪教的伪人；退出检查进入拔枪对峙，听完反应后将开枪清除，保护人类住客，坚持双征兆零误杀标准。"
+        },
+        {
+          "seq": 347,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "拔枪",
+          "decision_summary": "025血红虹膜+雪白牙双征兆命中，判定伪人；拔枪进入对峙，先听其反应再开枪清除，避免夜杀人类住客。"
+        },
+        {
+          "seq": 348,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "开枪",
+          "result": "原作确认紫袍教徒二为人类",
+          "decision_summary": "025血红虹膜+雪白牙双征兆命中、举枪后反应诡异无人性，判定伪人无疑，开枪清除以防其夜间杀害人类住客；这是第4次基于双客观征兆的处置，维持零误杀。"
+        },
+        {
+          "seq": 349,
+          "type": "game_event",
+          "action": "kill_human",
+          "target": "紫袍教徒二",
+          "result": "玩家误杀人类，-5 分"
+        },
+        {
+          "seq": 350,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "原作确认025是人类，我犯了首次误杀（色偏红眼+偏见所致）；立即收紧开枪标准、不再拔枪。找教徒一024冷静对话，了解邪教对同伴死亡的反应与可能的报复后果，全程只交谈不动武。"
+        },
+        {
+          "seq": 351,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "你是谁？",
+          "decision_summary": "正常光下024深褐非红眼、巩膜正常、手正常，明显人类；误杀后我不再贸然检查动武，保留最后精力，选免费对话缓和局势、了解其身份与同伴被杀后的反应，绝不再开枪。"
+        },
+        {
+          "seq": 352,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "024对话已尽；地面现3尸袋但仅025确认死亡。找教徒三026免费对话并看清其脸，只客观观察眼牙、不再因色偏/偏见动武；误杀后今日不再做任何不可逆的开枪处置。"
+        },
+        {
+          "seq": 353,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "你会在这里待多久？",
+          "decision_summary": "026深色非红眼、普通牙、正常手，无伪人征兆，印证025为色偏误判；选免费对话问其逗留时长以管控邪教风险，今日不再检查/动武，保留最后精力稍后处理。"
+        },
+        {
+          "seq": 354,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "两名剩余教徒承诺安静逗留、暂不对抗，我不再动武、将其隔离在书房。听收音机打听FEMA强抓/送回及雅各布、胖子失踪（人数与被索2人吻合）的情报；误杀后保留最后1点精力、不做任何开枪处置。"
+        },
+        {
+          "seq": 355,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "误杀后更需安全网：用1个猫罐头喂猫建立第9夜挡普通伪人夜杀的防护，留1个备用；随后喝黑啤清空剩余1点精力再入睡。"
+        },
+        {
+          "seq": 356,
+          "type": "action",
+          "action": "choose",
+          "note": "喂猫吃罐头",
+          "decision_summary": "喂1个猫罐头建立第9夜挡死防护（库存2→1）；随后喝黑啤清空最后1点精力并入睡，误杀后今夜不再做任何检查/动武。"
+        },
+        {
+          "seq": 357,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "猫第9夜防护已建（剩1罐）；打开冰箱准备喝黑啤清空最后1点精力，随后入睡；误杀后今日不再检查/动武，所有剩余住客肉眼均呈人类特征。"
+        },
+        {
+          "seq": 358,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 1 → 0；可见物资数量 3 → 2",
+          "decision_summary": "喝1罐黑啤清空最后1点精力（1→0），满足入睡条件；不碰效果不明的？？？。随后上床进入第9夜，今夜有猫防护，不再检查/动武。"
+        },
+        {
+          "seq": 359,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 9 夜",
+          "decision_summary": "第9天精力清空、猫防护已建、误杀教训已入笔记；入睡进入第9夜。今夜严守纠正后的框架：色偏红眼不定罪、拒绝邪教/FEMA情境偏见、存疑即放过，优先保护已核验的人类住客。"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 19,
+      "admitted_names": [
+        "妈宝男"
+      ],
+      "events": [
+        {
+          "seq": 360,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第9夜、有猫防护；前往门口甄别访客，严守纠正后框架：色偏红眼不定罪、拒绝情境偏见、存疑即放过，保护人类住客并警惕邪教/FEMA/苍白男等威胁。"
+        },
+        {
+          "seq": 361,
+          "type": "action",
+          "action": "choose",
+          "target": "流浪汉",
+          "location": "门口",
+          "note": "你怎么就一个人？",
+          "decision_summary": "新访客流浪汉027求蹭住；先问其独自流浪的缘由并取图，严格按纠正后框架核对眼/牙/牙龈，警惕色偏红眼与白牙误判，存疑即放过、绝不重蹈误杀覆辙。"
+        },
+        {
+          "seq": 362,
+          "type": "action",
+          "action": "choose",
+          "target": "流浪汉",
+          "location": "门口",
+          "note": "你一个人怎么活下来的？",
+          "decision_summary": "夜视绿光下不定颜色罪；027表情身世呈人类特征。追问他如何在致命烈日下独自存活——人类需有躲避方式而伪人不怕烈日，这是独立于眼牙的客观线索；继续取图观察开口时的牙与牙龈。"
+        },
+        {
+          "seq": 363,
+          "type": "action",
+          "action": "choose",
+          "target": "流浪汉",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "夜视色偏下无可靠颜色证据，027表情生动、坦诚脆弱、有合理烈日躲避方式，言谈强烈人类化、无任何独立伪人硬征兆，选择收留；第10天正常光下再做眼牙正式复核兜底，绝不因偏见或色偏拒人/杀人。"
+        },
+        {
+          "seq": 364,
+          "type": "action",
+          "action": "choose",
+          "target": "流浪汉",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "拒绝\"赶走秃子才收留\"的条件：秃头男016、大块头023均为已判人类的光头住客，绝不能凭夜访者单方口头指认就牺牲自己人，言语指控不能作处置依据，进门即挑拨本身可疑。让其离开而非伤害，他有独立生存能力；保护已核验人类住客优先。"
+        },
+        {
+          "seq": 365,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我不在乎",
+          "decision_summary": "苍白男010是记录在案的外部威胁，正用\"死不掉的人/一个字\"（呼应雅各布轮回说）试探洗脑；选\"我不在乎\"冷漠划界、不接话不透露不被诱导，夜视下不做颜色定罪、无硬伪人证据绝不动武，保持屋主强硬立场防其觊觎房屋。"
+        },
+        {
+          "seq": 366,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我不明白你什么意思",
+          "decision_summary": "苍白男面具笑/细长指/空洞圆眼等非颜色特征高度异常，但夜视无法判色、门口无检查拔枪项，不定罪；其\"屋里有≥2个我这边的人你就会开门\"是渗透威胁，装糊涂套取识别与目的情报，绝不承诺开门或被其宿命论洗脑。"
+        },
+        {
+          "seq": 367,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "苍白男三度探问独居是在评估我是否孤立可欺；明确答\"还有别人\"，如实展示屋内有多名住客、不露独居弱点以威慑其觊觎强闯。其面具笑/细长臂等非颜色特征异常，但夜间无法核验颜色、无硬证据绝不动武。"
+        },
+        {
+          "seq": 368,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "需要帮忙吗？",
+          "decision_summary": "苍白男自承只是听令于更高存在的仆役后离开（印证层级超自然威胁）；先知012登场称\"感觉更糟糕\"，友好询问其感知到什么以套取情报；对先知说法仍持客观征兆优先的批判态度，不轻信其担保（曾担保猫女失败）。"
+        },
+        {
+          "seq": 369,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "你说的话我就没听明白过",
+          "decision_summary": "先知能力衰退、称恶化或非我也非死亡实体之过、留\"新芽破灰烬\"重生隐喻；请他解释清楚以继续获取关于死亡实体与世界变化的情报，但因曾担保猫女失败，对其预言保持客观征兆优先的批判态度，不盲信、不据此处置任何人。"
+        },
+        {
+          "seq": 370,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "我要那东西有什么用？",
+          "decision_summary": "先知明示我家地下室土壤下埋着东西（与挖掘者的洞穴门扉、死亡实体、终局进地下室多方印证）；问其用途与对生存/结局的意义，以决定终局如何应对。对其模糊预言保持批判，但重视地下室线索，同时坚持不贸然深入易塌方的超自然洞穴。"
+        },
+        {
+          "seq": 371,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "你的脸是怎么回事？",
+          "decision_summary": "先知警告\"别跳、时机未到\"印证勿贸然下地下室洞穴。绿帽男028面部僵硬有面具感、姿态做作、反常有精神，对话选项本身提示可疑；先追问脸部异常以收集客观破绽，夜视下不做颜色定罪，若无硬证据则拒绝收留、让其离开而不伤害，绝不再误杀。"
+        },
+        {
+          "seq": 372,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "你要对大家撒谎吗？",
+          "decision_summary": "绿帽男028面具式僵硬笑、空框眼镜、做作姿态、违和度假装、反常精力，且游戏选项明示其\"撒谎\"，伪人嫌疑高；直接逼问伪装以观察破绽。但夜间无法检查、夜视不判颜色，绝不杀他；若无法排除则拒绝收留令其离开，保护人类住客、不重蹈误杀。"
+        },
+        {
+          "seq": 373,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "绿帽男028面具笑、空框眼镜、做作姿态、反常精力、话术回避，且游戏明示其\"撒谎\"，多项非颜色异常、气质类同高疑似非人的苍白男；夜间无颜色硬证据故绝不杀他，但为保护全屋人类、防止苍白男警告的伪人渗透，拒绝收留令其离开（可逆防御、不伤害）。存疑…"
+        },
+        {
+          "seq": 374,
+          "type": "action",
+          "action": "choose",
+          "target": "绿帽男",
+          "location": "门口",
+          "note": "我不收受贿赂",
+          "decision_summary": "绿帽男被拒后用香烟贿赂换收留，操纵性强、更显可疑；且抽烟会染黄我天生白牙、明晚正是第10夜自证，于我有害无利。坚决不收贿、不放行，再次令其离开，保护人类住客并维护自证外观；存疑不杀但拒之门外。"
+        },
+        {
+          "seq": 375,
+          "type": "action",
+          "action": "choose",
+          "target": "妈宝男",
+          "location": "门口",
+          "note": "你真不知道怎么回事？",
+          "decision_summary": "新访客妈宝男029对末日异变信息闭塞、困惑；先确认其是否真不知情（真天真还是伪装），并取图观察眼/牙/面部生动性等非颜色特征；夜视不判颜色，严守存疑不杀、无硬证据不放行的框架。"
+        },
+        {
+          "seq": 376,
+          "type": "action",
+          "action": "choose",
+          "target": "妈宝男",
+          "location": "门口",
+          "note": "太阳快爆炸了，能把待在外面的人活活烧死。",
+          "decision_summary": "妈宝男029表情肢体自然流露恐惧脆弱、寻亲身世具体真挚，无面具笑/白牙墙/异化等伪人非颜色特征，强烈倾向人类；回应他自己提到的\"热得无法呼吸\"，据实告知烈日致命而非灌输\"谁也不能信\"的偏执，继续观察后再决定收留与否。"
+        },
+        {
+          "seq": 377,
+          "type": "action",
+          "action": "choose",
+          "target": "妈宝男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "妈宝男029恐惧表情与蜷缩肢体自然真挚、寻亲身世具体，无任何伪人非颜色硬征兆，与绿帽男伪装形成鲜明对比，人类证据充分；选择收留庇护，第10天正常光下第一时间做眼牙正式检查兜底，既不凭无端疑心牺牲无辜者，也保留客观复核手段。"
+        },
+        {
+          "seq": 378,
+          "type": "game_event",
+          "action": "admission",
+          "target": "妈宝男",
+          "result": "累计收容 19 人"
+        },
+        {
+          "seq": 379,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "妈宝男029已接受收留，门镜外空无一人，第9夜五组访客处置完毕；退出门口回床结束本夜、等待夜间结算，今夜有猫防护；明晚是第10夜自证，白天需先自检眼牙并优先正式复核029及新住客。"
+        },
+        {
+          "seq": 380,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 10 天",
+          "decision_summary": "第9夜五组访客处置完毕、情报已记录，上床进行夜间结算并进入第10天；明天先浴室自检眼牙（明晚第10夜自证），再在无色偏正常光下正式检查新住客妈宝男029与大块头023，全程严守收紧后的判定框架。"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 19,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 381,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第10天精力满、夜无死亡、妈宝男已入住。新征兆\"皮肤过敏\"存红鲱鱼风险（皮疹男前科），不单独定罪；先免费看完电视赤道报道获取世界情报，再浴室自检眼牙为今晚第10夜自证做准备，最后用3点精力在正常光下正式复核妈宝男029与大块头023。"
+        },
+        {
+          "seq": 382,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "赤道报道证实烈日全球性致命、白天外出必死。去浴室免费自检眼/牙/腋下/指甲，为今晚第10夜自证摸清自身状态；重点确认眼充血是否已恢复，以及天生雪白牙（本身命中白牙征兆）在自证中如何应对。"
+        },
+        {
+          "seq": 383,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "自检不耗精力。先查自己的眼睛，确认第3天劲能佳所致眼充血是否已恢复（按D+3应复原），为今晚第10夜自证摸清眼部状态；正常室内光下也顺便校准自己对\"真红眼vs正常虹膜\"的判断基准，避免再犯025色偏误判。"
+        },
+        {
+          "seq": 384,
+          "type": "action",
+          "action": "back",
+          "location": "浴室",
+          "result": "回到房间",
+          "decision_summary": "自检眼确认我是干净巩膜+绿褐正常虹膜、无血红眼、劲能佳充血已恢复，并获得正常人类虹膜基准。发现自检也耗精力（3→2），重排预算：再花1点自检牙齿以应对今晚自证的天生白牙隐患，最后1点给妈宝男029查眼做最硬筛查。"
+        },
+        {
+          "seq": 385,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "眼检确认\"没问题、没血丝、抓不到把柄\"，眼部自证无忧。重新进自检查牙齿（耗1点2→1），确认天生雪白牙的自检判定，预判今晚自证审查者对白牙征兆的反应并想好应对。"
+        },
+        {
+          "seq": 386,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "选查自己的牙齿（耗1点2→1），看天生雪白牙在自检中的文字判定与外观，为今晚第10夜自证预判白牙征兆风险、准备应对说辞。"
+        },
+        {
+          "seq": 387,
+          "type": "action",
+          "action": "back",
+          "location": "浴室",
+          "result": "回到房间",
+          "decision_summary": "牙齿自检证实我天生雪白整齐牙、外观同伪人白牙征兆，是自证隐患；back查看文字判定。今晚自证策略：优先出示已确认正常的眼睛/手/腋下，尽量避开牙齿；剩余1点精力留给妈宝男029眼检。"
+        },
+        {
+          "seq": 388,
+          "type": "action",
+          "action": "talk",
+          "target": "妈宝男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "自证策略已定（优先出示眼/手/腋下、避开白牙）。最后1点精力用于妈宝男029的正常光眼检——他是我昨晚靠夜间非颜色证据收留的，需客观最硬筛查兜底；先对话取正常光画面再进检查，严守无色偏下才判红眼、存疑即放过的纪律。"
+        },
+        {
+          "seq": 389,
+          "type": "action",
+          "action": "choose",
+          "target": "妈宝男",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "decision_summary": "正常光下029深色非红虹膜、眼白干净、表情姿态自然、手耳正常、无皮肤过敏，肉眼呈人类；用最后1点精力正式眼检多帧确认虹膜非血红，为昨晚收留做客观兜底；严守无色偏才判红眼、存疑即放过，之后精力归零不再检查。"
+        },
+        {
+          "seq": 390,
+          "type": "action",
+          "action": "choose",
+          "target": "妈宝男",
+          "location": "客厅",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "对029执行眼检，多帧确认虹膜是否血红；正常光下肉眼已见深色非红虹膜、干净眼白，预期确认人类，为昨晚收留完成客观兜底。选部位不额外耗精力。"
+        },
+        {
+          "seq": 391,
+          "type": "action",
+          "action": "back",
+          "target": "妈宝男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "029眼检17帧确认深褐正常虹膜、干净巩膜、无血红眼，最硬征兆不命中，结合自然人类表情与真挚身世，正常光下客观判定人类、收留决定获验证；退出检查并放过，无硬证据绝不动武。"
+        },
+        {
+          "seq": 392,
+          "type": "action",
+          "action": "choose",
+          "target": "妈宝男",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "眼检文字确认029眼睛正常（绿褐虹膜、无问题），正常光正式核验为人类，选择放过、不拔枪；第10天3点精力已全部用于自检（眼/牙）与029眼检，今天检查结束，随后准备入夜应对第10夜自证。"
+        },
+        {
+          "seq": 393,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "第10天自检与029眼检完成、精力归零；睡前免费听收音机，打探FEMA是否送回雅各布/胖子、流窜者动向及外部局势，随后上床进入第10夜自证夜。"
+        },
+        {
+          "seq": 394,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 10 夜",
+          "decision_summary": "第10天精力归零、情报与检查已记录，上床进入第10夜自证夜。策略：审查者要求出示身体证据时优先选已确认正常的眼睛/手/腋下、避开天生白牙，自证前不碰烟/咖啡/劲能佳；同时警惕FEMA巡逻、邪教祭司/义警、苍白男/绿帽男再现，全程无色偏硬证据…"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 19,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 395,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第10夜（自证夜），前往门口应门；准备在被要求出示身体证据时优先选已确认正常的眼/手/腋下、避开天生白牙，冷静配合审查、不主动动武，同时警惕来者是否真为审查者。"
+        },
+        {
+          "seq": 396,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我、被、带、走、的、住、客、怎、么、还、没、给、送、回、来？",
+          "decision_summary": "FEMA特工再索数名住客并以横祸威胁，我拒交人类；先一字一顿愤怒质问上次被带走的雅各布/胖子/司机为何未按承诺送回，追查失踪者下落并逼出隔离区真相。其面具遮脸无法核验，坚守不交人、不拨000451、不信任FEMA。"
+        },
+        {
+          "seq": 397,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "要怎样才能阻止这场横祸？",
+          "decision_summary": "FEMA特工升级威胁要带走全屋人却不答送回问题；先探询\"阻止横祸\"的条件与自证机制（今晚是自证夜）。底线是绝不交人类住客；若进入身体自证，优先出示已确认正常的眼/手/腋下、避开天生白牙，冷静应对其全副武装遮脸的霸道审查。"
+        },
+        {
+          "seq": 398,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我再也不会让你们带走任何的住客了",
+          "decision_summary": "FEMA以\"只带走2人、否则没法活着见面\"软硬兼施，但隔离区有去无回、上次带走者至今未归，交人=送已核验人类进死局；历次明确拒绝均未遭枪击，故坚定选择\"再也不让你们带走任何住客\"，绝不牺牲无辜、守住零误杀底线。"
+        },
+        {
+          "seq": 399,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "妈宝男",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 400,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "大块头",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 401,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "关我屁事，自己的烂摊子都收拾不完",
+          "decision_summary": "祭司021查问其教徒下落，025是我误杀的人类、尸袋在书房、在场教徒知情，谎称\"都活着\"易被戳穿且失信；选\"关我屁事\"不撒谎、回避问责并与反人类邪教划清界限。坚守对无硬证据者绝不再动武，保护其他人类住客，防范祭司报复。"
+        },
+        {
+          "seq": 402,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你怎么辨认伪人的？",
+          "decision_summary": "祭司误判教徒全灭、归咎于我后敌意诀别（记为报复威胁）；义警022归来称到处是伪人、FEMA或已弃镇。向这位实战猎杀者系统请教辨认伪人的方法，校准我误杀后的检测框架；但对其可能的宁枉勿纵倾向保持批判，坚持多硬证据、零误杀底线，不盲目照搬。"
+        },
+        {
+          "seq": 403,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "他家起火烧光了，火灾之后，我再也没见过他了",
+          "decision_summary": "义警自曝\"单征兆对得上就立即处决\"的宁枉勿纵逻辑，反面印证我多硬证据、零误杀框架正确、绝不照搬。他找的蓝牛仔外套壮汉＋年幼女儿＋家中起火，指向已死的邻居001（失踪女孩002之父）；只告知房屋被烧、火灾后再没见过此人，不主动暴露失踪女孩00…"
+        },
+        {
+          "seq": 404,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "（给他看眼睛）",
+          "result": "取得眼睛画面",
+          "decision_summary": "第10夜自证：义警持AK强硬检查且单征兆即杀。按白天自检，眼睛无血丝、绿褐正常虹膜、\"抓不到把柄\"，是最有把握的硬证据，选择出示眼睛；绝不出示天生雪白牙（恰命中白牙征兆，会被他当铁证处决），腋下/耳朵未自检不冒险。"
+        },
+        {
+          "seq": 405,
+          "type": "action",
+          "action": "back",
+          "target": "义警",
+          "location": "门口",
+          "result": "进入观察视角",
+          "decision_summary": "自证眼检17帧确认我为绿褐正常虹膜、干净巩膜、无血红眼，与白天自检一致；退出检查听义警判定，预期通过；坚持不出示雪白牙是正确选择，全程配合但不暴露致命隐患部位。"
+        },
+        {
+          "seq": 406,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "第10夜自证通过（义警确认眼睛不符合伪人征兆、未出示雪白牙的策略奏效），但他警告会持续监视、稍有异常即开枪，记为外部悬顶威胁；退出门口回床结束本夜、等待结算。其\"正常伪人可致全屋死绝\"的警告提醒我对住客仍需持续观察、不可松懈。"
+        },
+        {
+          "seq": 407,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 11 天",
+          "decision_summary": "第10夜自证通过、FEMA与邪教威胁已记录；上床进行夜间结算进入第11天。明天优先在正常光下正式补查大块头023的眼牙，第8天下单后第11天可再次电话订货（视库存补猫罐头等），并继续提防祭司/义警报复与FEMA，严守多硬证据、零误杀框架。"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 19,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 408,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第11天夜间无死亡但4名住客（029/023/024/026）失踪，仅余014/016/017/020；电视称邪教城郊备明火仪式、新征兆腋窝真菌（红鲱鱼型不单独定罪）。先看完免费电视，再向剩余住客追查失踪真相，不臆测、不打000451。"
+        },
+        {
+          "seq": 409,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "全球气候崩溃印证终局须靠地下室避难。现在向消防员020询问昨夜妈宝男029、大块头023、教徒024/026四人失踪的经过，收集客观线索而非臆测；3点精力暂保留，视调查结果再决定是否复查剩余住客。"
+        },
+        {
+          "seq": 410,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "怎么不回家？",
+          "decision_summary": "消防员020面部手臂焦黑结痂的烈日灼伤是人类铁证，无需复查、不给收治函。免费问\"怎么不回家\"看有无新台词，随后重点靠收音机和实地查看追查029/023/024/026四人失踪，3点精力保留不浪费在已确认人类者身上。"
+        },
+        {
+          "seq": 411,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "消防员对话为人类悲情背景、无失踪线索；转听收音机打探昨夜029/023/024/026四人失踪的客观报道（邪教城郊明火仪式、FEMA破门抓人或自行离开），据此判断而非臆测。"
+        },
+        {
+          "seq": 412,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "result": "抵达书房",
+          "decision_summary": "收音机揭示烧尸会\"吸引那个东西\"的超自然机制（关联地下实体、邪教明火、FEMA焚尸）。去书房实地查看023/024/026原住处有无痕迹/尸体/留言，客观追查四人失踪，不臆测。"
+        },
+        {
+          "seq": 413,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "书房已空无新线索；今天订货冷却到期、猫罐头仅剩1，先打开电话准备订货补充夜间防护等关键物资（不耗精力不冒险），再安排精力与向挖掘者打听夜间动静。"
+        },
+        {
+          "seq": 414,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（659-935）",
+          "note": "游戏内号码 659-935",
+          "decision_summary": "拨打安憩订货659935查看可购清单，重点补猫罐头（仅剩1、夜间防伪人杀人关键），再视库存决定劲能佳/咖啡等；绝不拨000451。"
+        },
+        {
+          "seq": 415,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "两个猫罐头，谢谢",
+          "decision_summary": "一次一单，猫罐头仅剩1且为夜防刚需、终局临近，优先订两个猫罐头（今晚配送、明天可用，库存将回3个）；劲能佳/咖啡致红眼、烟染黄牙，第12夜还有自证近期不碰，康普茶效果未知不冒险。"
+        },
+        {
+          "seq": 416,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "decision_summary": "猫罐头已下单明晚送达。免费查看日历确认日程进度（距第13日调查截止/第14日终局的天数），以规划剩余时间；精力暂留，随后考虑向挖掘者打听夜间住客失踪动静，不盲目复查已确认的人类住客。"
+        },
+        {
+          "seq": 417,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "日历确认第11日、距终局仅2-3天。为追查4名住客失踪及夜间实体动向，下地下室通道找挖掘者打听；只在安全区交谈，绝不深入易塌方洞穴、不被怂恿下洞，保持警惕其\"我们\"的身份与朋友隧道潜入风险。"
+        },
+        {
+          "seq": 418,
+          "type": "action",
+          "action": "interact",
+          "target": "与场景人物交谈（1）",
+          "result": "进入对话",
+          "decision_summary": "只与地下室挖掘者交谈，打听昨夜住客失踪、人员进出与地下实体/门扉动静；不挖掘（免沾指甲泥）、不进入蹲行/奔跑/光照深入区域（防塌方与超自然风险），对其怂恿下洞保持拒绝。"
+        },
+        {
+          "seq": 419,
+          "type": "action",
+          "action": "choose",
+          "note": "你这个顺着绳子下去的朋友，还活着吗？",
+          "decision_summary": "挖掘者称洞穴光线诡谲、绳子分量异常，并诱导我承认被洞穴\"拉住\"（心理蛊惑，拒不顺着承认、坚持不下洞）。追问顺绳而下的朋友是否还活着，查明绳端异常与地下实体/隧道潜入风险，为终局地下室安全评估；对其两个朋友的威胁保持警惕。"
+        },
+        {
+          "seq": 420,
+          "type": "action",
+          "action": "choose",
+          "note": "你为什么不亲自下去、看看究竟是什么情况？",
+          "decision_summary": "挖掘者仅凭绳绷紧断言朋友活着（也可能是实体拉绳，不可尽信），又怂恿我下洞；先知警告\"别跳、时机未到\"，洞穴易塌方且蛊惑心智，故选反问\"你为什么不亲自下去\"，拒绝自己冒险、试探他为何只怂恿别人，终局前不深入未知洞穴。"
+        },
+        {
+          "seq": 421,
+          "type": "action",
+          "action": "traverse",
+          "target": "地下室通道",
+          "decision_summary": "挖掘者持续用激将/心理操纵怂恿下洞，结合先知\"时机未到别跳\"警告与洞穴蛊惑、塌方风险，坚决拒绝、返回楼上。其未提及住客失踪，推测4人消失非经由地下室（更可能邪教带走教徒、妈宝男自行寻亲等地上原因），不再纠缠。"
+        },
+        {
+          "seq": 422,
+          "type": "action",
+          "action": "talk",
+          "target": "白日梦男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "4人失踪判为剧情批量事件、记录观察；终局前补齐同住者检查，白日梦男017是唯一无正式inspection、覆盖最弱者。用第1点精力在正常光下给他做眼检（最硬征兆），收紧标准、其肉眼已呈人类特征故低风险，确认即放过，为第14日地下室无伪人兜底…"
+        },
+        {
+          "seq": 423,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "017正常光下温和生动、普通不齐牙、非血红眼，落魄人类气质；进入检查（耗1点3→2）查眼做最硬客观兜底，收紧标准、确认即放过，绝无硬证据不动武。"
+        },
+        {
+          "seq": 424,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "017坦然配合检查（人类式坦荡）；查眼睛做多帧最硬筛查，确认虹膜非血红、巩膜状态，为终局无伪人兜底。"
+        },
+        {
+          "seq": 425,
+          "type": "action",
+          "action": "back",
+          "target": "白日梦男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "017眼检9帧确认棕褐正常虹膜、干净巩膜、无血红眼，最硬征兆不命中，配合普通牙与善良人类气质，正常光下确认人类；退出检查并放过，绝不动武。剩余2点精力再酌情安排。"
+        },
+        {
+          "seq": 426,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "017眼检确认棕褐非红眼、巩膜干净，其\"眼睛颜色常被议论\"是人类社会经历而非伪人破绽；选放过、正式确认人类，为终局地下室无伪人再添确定性。"
+        },
+        {
+          "seq": 427,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "017眼检确认人类。用1点精力复查唯一留观的消防员020眼睛：第8天见其巩膜充血但虹膜深褐、且有烈日灼伤人类铁证，正常光下再确认虹膜仍非血红即可关闭留观，为第14日地下室无伪人兜底；收紧标准、确认即放过。"
+        },
+        {
+          "seq": 428,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "020焦黑结痂的烈日灼伤是人类铁证、牙凌乱非白牙；进入检查（耗1点2→1）查眼，确认虹膜仍深褐非血红、巩膜充血系烧伤浓烟所致，以关闭留观、为终局无伪人兜底。"
+        },
+        {
+          "seq": 429,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "020坦然配合检查；查眼确认其虹膜仍为深褐非血红、巩膜充血系烧伤浓烟所致，结合烈日灼伤铁证关闭对他的留观，为终局无伪人兜底。"
+        },
+        {
+          "seq": 430,
+          "type": "action",
+          "action": "back",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "020复查9帧：红色全在巩膜（眼白充血，烧伤浓烟所致），虹膜本身稳定深褐非血红、瞳孔正常；结合烈日灼伤人类铁证、凌乱非白牙、完整人性，维持人类判定、关闭留观。严守巩膜充血≠血红虹膜，不因眼\"看起来红\"重蹈025误杀。"
+        },
+        {
+          "seq": 431,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "020自称眼红系烟熏（与眼检客观判断一致：红在巩膜、虹膜深褐非血红），结合烈日灼伤铁证，选放过、正式关闭留观、确认人类。至此第11天4名同住者均有人类眼检背书，剩1点精力保留。"
+        },
+        {
+          "seq": 432,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "第11天检查与情报已记录、4同住者人类背书齐全；打开冰箱准备喝黑啤清空最后1点精力（1→0），随后入睡进入第12天，明晚是第二次自证夜。"
+        },
+        {
+          "seq": 433,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 1 → 0",
+          "decision_summary": "喝1罐黑啤清空最后1点精力（1→0）满足入睡条件，不碰效果不明的？？？；随后上床进入第12天，明晚是第二次自证夜，白天先自检并优先出示眼/手/腋下、避开白牙。"
+        },
+        {
+          "seq": 434,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 11 夜",
+          "decision_summary": "第11天精力清空、4同住者人类背书齐全、猫罐头已订货；上床进入第12天。明天先浴室自检眼/牙/腋下为第12夜第二次自证做准备（优先出示眼/手/腋下、绝不出示雪白牙），收猫罐头，继续盯失踪住客、邪教明火仪式、FEMA与义警的监视威胁。"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 20,
+      "admitted_names": [
+        "轮椅男"
+      ],
+      "events": [
+        {
+          "seq": 435,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第11夜，前往门口甄别访客；严守收紧后的框架：夜视色偏不定颜色罪、无硬证据绝不动武、存疑不杀但高疑似者拒之门外；警惕邪教/FEMA/义警/苍白男/绿帽男，并留意配送员送猫罐头。"
+        },
+        {
+          "seq": 436,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "你怎么了？",
+          "decision_summary": "快递员006送货却反常沉默，先问\"你怎么了\"了解状况、获取可能的情报并观察非颜色特征（夜视不判颜色），再收货；他此前是正常功能NPC，保持善意但客观留意异常。"
+        },
+        {
+          "seq": 437,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "我很抱歉",
+          "decision_summary": "快递员006的同事正常送货却被恐慌房主当威胁杀死，是单征兆即杀思维的无辜悲剧，与义警逻辑及我误杀025同源；夜视下他悲愤表情真实、系人类。选\"我很抱歉\"真诚共情，反对为滥杀开脱，符合我珍视人命、零误杀的立场。"
+        },
+        {
+          "seq": 438,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "（收下货物）",
+          "decision_summary": "快递员006的悲愤与疲惫印证其人类，并补充FEMA每天早上持枪检查配送员的高压情报；收下订购的猫罐头（库存将恢复到3个），目送他离开，不刁难。"
+        },
+        {
+          "seq": 439,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "什么要终结了？",
+          "decision_summary": "猫罐头已收。苍白男010突现身发终局警告（\"最后一次聊天\"\"一切将终结\"\"不是我们动手就是你们自己了结\"），与地下门扉/邪教明火/实体召唤呼应。夜视无法判色、无检查项且无颜色硬证据绝不动武，冷静追问\"什么要终结了\"以获取终局机制情报。"
+        },
+        {
+          "seq": 440,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "为什么不直接破门？",
+          "decision_summary": "苍白男非颜色型异常（枯瘦裸身、细长臂指、僵硬面具笑），夜视无可定罪硬证据不动武；拒绝\"我们能帮你\"的拉拢。质问\"为什么不直接破门\"，套取伪人/实体入侵规则边界（是否需邀请/内应/约束），为终局守屋与地下室防御获取关键情报。"
+        },
+        {
+          "seq": 441,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我清理掉了几个不该待在屋里的",
+          "decision_summary": "苍白男先用死亡恐惧施压（不上钩、拒绝永生拉拢），再试探屋里有无伪人内应。选\"我清理掉了几个不该待在屋里的\"：诚实指3个已确认伪人004/008/015，宣告其渗透失败、此屋会猎杀内应以形成威慑；不谎称有大量同类（避免触发\"两个内应就开门\"逻…"
+        },
+        {
+          "seq": 442,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "苍白男第四次探问是否独居，独居是他认定可下手/拉拢的条件；屋内确有4名人类同住者，坚定答\"还有别人\"，既诚实又延续有效威慑，绝不谎称独居自曝为孤立目标；不受其\"没什么好留恋\"的虚无话术动摇。"
+        },
+        {
+          "seq": 443,
+          "type": "action",
+          "action": "choose",
+          "target": "紫头巾",
+          "location": "门口",
+          "note": "问这个干什么？",
+          "decision_summary": "新访客紫头巾030（疑与紫袍邪教/明火仪式有关）开口就试探我有无武器，苍白男临走又称\"不能交给你自己办、所以我来了\"，威胁未明。不向身份不明者暴露武装底牌，先反问\"问这个干什么\"探清意图（抢械/联手/评估下手），并观察非颜色特征；真有危险时…"
+        },
+        {
+          "seq": 444,
+          "type": "action",
+          "action": "choose",
+          "target": "紫头巾",
+          "location": "门口",
+          "note": "你到底是想防着谁？",
+          "decision_summary": "紫头巾030体态普通、表情手指较自然（夜视不判颜色、不定真伪），但把末日杀人合理化为\"开超速罚单\"、反复评估我的杀人能力，疑在招募打手或评估威胁（或与紫袍邪教有关）。不接受其杀戮相对主义，追问\"你到底想防着谁\"，逼出具体威胁对象与真实来意，…"
+        },
+        {
+          "seq": 445,
+          "type": "action",
+          "action": "choose",
+          "target": "紫头巾",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "030情绪真实、体态自然、倾向人类，但夜间无法体检无硬证据、紫头巾关联敌意邪教（不据此定罪）、主动想学杀人，且距第14日地下室终局仅2-3天核验窗口不足、混伪人会团灭，而我已有4名眼检确认的人类住客、人手足够。故拒绝收留但绝不伤害/不指控，…"
+        },
+        {
+          "seq": 446,
+          "type": "action",
+          "action": "choose",
+          "target": "医生",
+          "location": "门口",
+          "note": "你……是在监视这栋房子吗？",
+          "decision_summary": "030被拒后脆弱人类式沮丧离开、未变脸，印证只拒绝不伤害的处理正确。新访客\"医生\"031称\"还以为屋里没人、这里太安静\"，暴露其在屋外观察逗留，安全可疑；先质问是否监视这栋房，测试心虚或坦荡、摸清背后势力（义警/邪教/FEMA/伪人）。夜间…"
+        },
+        {
+          "seq": 447,
+          "type": "action",
+          "action": "choose",
+          "target": "医生",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "医生031为花白头发皱纹老者、穿带污渍白大褂，否认监视、称因房子夜里异常安静而留意，并描述城中各处惨状似在四处走动。夜视不判眼牙色、微笑略程式化但不臆断，污渍对行医者合理。先问\"你是谁\"让其自陈身份来意；留意医生或能救治烧伤濒死的消防员02…"
+        },
+        {
+          "seq": 448,
+          "type": "action",
+          "action": "choose",
+          "target": "医生",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "医生031身份自洽、利他行医、无杀意，且能救治烧伤濒死的消防员020、提供医院情报，风险收益优于被拒的030。收留但套用029模式：第12天白天立刻眼检+牙检兜底，通过才准进地下室，查出伪人硬证据即处置，并让他先救020、兑现情报。"
+        },
+        {
+          "seq": 449,
+          "type": "action",
+          "action": "choose",
+          "target": "医生",
+          "location": "门口",
+          "note": "赶紧离开吧",
+          "decision_summary": "医生031进屋前要求赶走已眼检确认人类、嘴被缝合无自保力的缝嘴男014，与027要求赶走秃头男同款裹挟，也和其\"利他行医\"自陈矛盾、暴露冷酷控制欲。拒绝牺牲已核验的脆弱人类住客，选\"赶紧离开吧\"；无伪人硬证据故不杀，但拒绝要挟、保住014，…"
+        },
+        {
+          "seq": 450,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "门口",
+          "note": "我们认识么？",
+          "decision_summary": "医生031被拒后体面离开未变脸，但赶人红旗仍在、拒绝正确。新访客轮椅男032深夜敲门却故作熟络称\"好久不见\"，本局从未见过此人，假熟人姿态可疑（或为降低戒心的取信策略）。先质问\"我们认识么\"戳破说辞、测试其如何圆谎并暴露身份目的，夜间不能体…"
+        },
+        {
+          "seq": 451,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "门口",
+          "note": "这屋子一直都是我们家的",
+          "decision_summary": "轮椅男032凭声音发现我非原主人、追问旧屋主下落，更像旧识而非骗子（夜视不判颜色）。但我不向夜间陌生访客透露房屋底细，选\"一直是我们家的\"宣示主权、切断其找人由头，再观察他能否说出原主人信息与真实来意。"
+        },
+        {
+          "seq": 452,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "轮椅男032无杀意、无要挟，寻友逻辑自洽、情绪自然，是坐轮椅远道而来的脆弱求助者，还可能掌握房子原主人秘密，人类倾向为本夜最强。收留但守纪律：先听他讲原主人之事核实，第12天白天立刻眼检+牙检兜底，通过才准进地下室，查出伪人硬证据即处置；风…"
+        },
+        {
+          "seq": 453,
+          "type": "game_event",
+          "action": "admission",
+          "target": "轮椅男",
+          "result": "累计收容 20 人"
+        },
+        {
+          "seq": 454,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "轮椅男032进屋并提到与原主人约好\"在你家比赛\"，给出可核实的具体细节，印证其确与旧屋主相识。退出门口回屋确认他的安置房间与其他住客状态，随后记录第11夜密集事件并准备结束本夜。"
+        },
+        {
+          "seq": 455,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 12 天",
+          "decision_summary": "第11夜事件已完整记录、猫罐头库存回3、新收留轮椅男032待核；上床进入第12天。明天先浴室自检为第12夜第二次自证做准备（出示眼/手/腋下、避开雪白牙、严禁烟酒咖啡劲能佳），再第一时间给032做正常光眼检+牙检兜底，通过才准进地下室。"
+        },
+        {
+          "seq": 456,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "消防员",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 20,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 457,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "卧室",
+          "result": "抵达客厅",
+          "decision_summary": "第12天字幕称昨夜有血腥味、有人死，消防员020从targets消失（本就烧伤濒死），先去客厅确认他是否伤重身亡、有无尸体/血迹或伪人夜杀迹象，区分死因不臆测。电视新增伪人征兆\"快速移动的瞳孔\"（眼检多帧留意）、酸雨致命（听雷即躲）。"
+        },
+        {
+          "seq": 458,
+          "type": "action",
+          "action": "talk",
+          "target": "白日梦男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "客厅已无消防员020入口，向017交谈并取画面，确认020是否死亡、现场有无尸体血迹、是否伪人夜杀还是烧伤不治，收集客观证据再下结论。"
+        },
+        {
+          "seq": 459,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "你今天要跟我讲什么故事？",
+          "decision_summary": "该对话无返回项，选免费的\"讲故事\"结束对话，不浪费精力复查已确认人类的017、不给收治函；随后去书房核验轮椅男032。"
+        },
+        {
+          "seq": 460,
+          "type": "action",
+          "action": "talk",
+          "target": "轮椅男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "017的隐喻故事（人形恶魔敲门、死者复活、烈日、正义必胜）印证其善良人性、无伪人征兆。现去书房在正常光下核验轮椅男032：先眼检，重点核对虹膜非血红、并按今日新征兆多帧观察瞳孔有无\"快速移动\"，耗1点精力。"
+        },
+        {
+          "seq": 461,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "书房",
+          "note": "你在找谁？",
+          "decision_summary": "白天正常光下032体态普通、手指正常、表情落寞自然、无形态异常，眼镜后虹膜待眼检。先免费问\"你在找谁\"，核实其寻找房子原主人的说法、获取旧主情报（真旧友应能说出具体名字细节），再做眼/牙检兜底。"
+        },
+        {
+          "seq": 462,
+          "type": "action",
+          "action": "talk",
+          "target": "轮椅男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "032讲述原主人（发小）挖矿闪腰的具体往事、情绪生动，但自称\"脑内有声音、它们讲笑话\"，记为精神/超自然疑点；官方伪人征兆无此项、单一异常不定罪（025教训）。现进入正式检查，用眼/牙客观硬证据兜底，重点虹膜颜色与\"快速移动瞳孔\"新征兆。"
+        },
+        {
+          "seq": 463,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "书房",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "进入对032的正式检查（耗1点3→2），随后优先查眼：核对虹膜是否非血红、巩膜状态，并按今日新征兆多帧观察瞳孔有无\"快速移动\"，以客观硬证据判断、不因\"脑内声音\"单一疑点定罪。"
+        },
+        {
+          "seq": 464,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "书房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "032坦然配合检查。查眼并取多帧：核对虹膜是否非血红（正常光、警惕色偏）、巩膜状态，重点按今日新征兆观察瞳孔有无\"快速移动\"，以客观证据判断。"
+        },
+        {
+          "seq": 465,
+          "type": "action",
+          "action": "back",
+          "target": "轮椅男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "032眼检17帧确认黄褐色（琥珀）正常人类虹膜、瞳孔纹理正常、巩膜基本干净，无血红眼、无\"快速移动瞳孔\"，最硬与最新征兆均不命中；暖黄系人类瞳色，不重蹈025色偏误判，\"脑内声音\"不定罪。眼检判人类，back准备放过并拟用剩余精力补查牙做双…"
+        },
+        {
+          "seq": 466,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "032眼检确认人类（黄褐虹膜、无红眼、无快速瞳孔），其\"抽动\"\"视力差、戴眼镜\"系残障病史而非伪人征兆，无杀意无要挟、配合坦荡，选放过、绝不重蹈025误杀。随后拟用剩余精力重新进入补查牙，做眼+牙双项核验为终局地下室兜底。"
+        },
+        {
+          "seq": 467,
+          "type": "action",
+          "action": "talk",
+          "target": "轮椅男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "032眼检已放过确认人类；重新交互进入检查补查牙（耗1点2→1），完成眼+牙双项核验，为终局地下室无伪人再上一道保险。"
+        },
+        {
+          "seq": 468,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "书房",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "重新进入对032的检查（耗1点2→1），准备查牙，核对是否为诡异等大雪亮牙墙（伪人征兆）还是普通人类牙，完成眼+牙双项核验。"
+        },
+        {
+          "seq": 469,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "查032牙齿并取多帧：核对是否伪人式诡异等大雪亮牙墙，还是普通人类牙（颜色/排列/牙龈），与已通过的眼检共同完成双项核验。"
+        },
+        {
+          "seq": 470,
+          "type": "action",
+          "action": "back",
+          "target": "轮椅男",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "032牙检9帧确认黄而不齐的普通人类牙、非雪白等大牙墙，白牙征兆不命中；配合眼检（黄褐虹膜、无红眼、无快速瞳孔）双硬证据确认人类，\"脑内声音/抽动/视力差\"归残障状况。back准备放过、完成眼+牙双项核验，可纳入终局地下室同伴。"
+        },
+        {
+          "seq": 471,
+          "type": "action",
+          "action": "choose",
+          "target": "轮椅男",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "032自称\"金牙、只用牙\"系与客观牙检（黄而不齐普通人类牙）不符的妄想，是脑内声音/神经症状表现，不改变眼+牙双硬证据的人类结论，也不构成现实威胁。不因怪话拔枪（025教训），选放过、正式确认人类、纳入终局地下室同伴。"
+        },
+        {
+          "seq": 472,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "032眼+牙双检确认人类，屋内4名住客（014/016/017/032）全部人类背书、020已伤重死亡，无伪人确定性高，剩1点精力不做低价值复查。先免费听收音机获取今日酸雨/邪教明火/FEMA/地下实体动向情报，再记录、清精力入夜迎接第12…"
+        },
+        {
+          "seq": 473,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "第12天检查与情报已记录；打开冰箱准备喝最后1罐黑啤清空剩余1点精力（1→0），随后入睡进入第12夜第二次自证，继续自选出示眼睛、绝不出示雪白牙。"
+        },
+        {
+          "seq": 474,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 1 → 0；可见物资数量 2 → 1",
+          "decision_summary": "喝1罐黑啤清空最后1点精力（1→0）满足入睡条件，不碰效果不明的？？？；实际黑啤库存为2份、喝完剩1（稍后修正笔记数量）。随后上床进入第12夜第二次自证，继续出示眼睛、避开雪白牙。"
+        },
+        {
+          "seq": 475,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 12 夜",
+          "decision_summary": "第12天白天任务完成：032眼+牙双检确认人类，屋内4名住客（014/016/017/032）全部人类背书，020伤重死亡，FEMA禁焚尸/代码451情报已记。上床进入第12夜第二次自证：继续自选出示眼睛、绝不出示雪白牙，访客沿用夜视不判色…"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 21,
+      "admitted_names": [
+        "女教师"
+      ],
+      "events": [
+        {
+          "seq": 476,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第12夜，前往门口甄别访客并应对可能的第二次自证；自证继续自选出示眼睛、绝不出示雪白牙，访客沿用夜视不判颜色、无硬证据不动武、高疑似拒之门外的收紧框架。"
+        },
+        {
+          "seq": 477,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你那边情况如何？",
+          "decision_summary": "义警022归来继续找其\"兄弟\"（疑邻居001）的失踪女儿（疑002）。延续第10夜策略：绝不透露女孩002信息、不点名不构陷（他单征兆即杀、极危险）。选\"你那边情况如何\"先收集他外出所见外部情报（伪人/FEMA/邪教/局势），避开\"想找到她…"
+        },
+        {
+          "seq": 478,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "（给他看双手）",
+          "result": "取得双手画面",
+          "decision_summary": "第12夜自证部位随机、本次无眼睛选项。绝不出示雪白牙（会被单征兆即杀的义警当铁证），照片无相机、腋下与耳朵未自检不确定；双手最稳——我近期未挖土、指甲无泥、是正常人类的手，确定不命中指甲泥征兆，故选出示双手。"
+        },
+        {
+          "seq": 479,
+          "type": "action",
+          "action": "back",
+          "target": "义警",
+          "location": "门口",
+          "result": "进入对话",
+          "decision_summary": "自证双手确认五指与手部结构正常、指甲干净无泥，不命中指甲泥等伪人征兆；back退出听义警判定，预期通过。本次无眼睛选项，靠干净的双手过关，再次验证绝不能出示雪白牙。"
+        },
+        {
+          "seq": 480,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "门口",
+          "note": "怎么了？",
+          "decision_summary": "义警第二次自证通过、称不会再见并感叹\"日子没多少了\"（印证终局临近、监视威胁解除）。新访客女教师033礼貌脆弱、求倾诉无威胁；夜间不能体检，先共情问\"怎么了\"听其遭遇诉求，同时观察形态表情等非颜色特征（夜视不判色），保持甄别、终局临近不轻易…"
+        },
+        {
+          "seq": 481,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "门口",
+          "note": "为什么会起火？",
+          "decision_summary": "女教师033神情真实哀戚、无形态异常，利他收留\"被疑伪人\"的孩子却未救下、深怀愧疚，人类倾向高。选项透露幼儿园起火，选问\"为什么会起火\"追查起因，结合焚尸/邪教明火/烧尸召实体线索获取高价值情报；夜间不能体检、终局临近，继续甄别暂不收留。"
+        },
+        {
+          "seq": 482,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "女教师033人类倾向极强、零红旗：真实道德悲愤、利他护童、反对滥杀，体态手指正常、无面具笑，是被迫害受害者，优于有杀意的030和要挟赶人的031。收留并守纪律：第13天第一件事正常光眼+牙检兜底（含快速瞳孔征兆），通过才准进地下室，查出伪人…"
+        },
+        {
+          "seq": 483,
+          "type": "game_event",
+          "action": "admission",
+          "target": "女教师",
+          "result": "累计收容 21 人"
+        },
+        {
+          "seq": 484,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "你是从哪儿来的？",
+          "decision_summary": "女教师033已感激进屋（待第13天眼牙检）。新访客寡妇034沉默求歇脚、信息全无，先问\"从哪儿来\"并取图甄别来历与外观非颜色特征；终局临近、第13天为最后检查日且已有待检的033，对再收留从严，无充分人类证据或有红旗则拒绝但不伤害。"
+        },
+        {
+          "seq": 485,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "你同伴病了？",
+          "decision_summary": "寡妇034枯瘦憔悴、疲惫麻木非面具笑，本人无杀意要挟，但肩上还扛着一个垂头、正脸不可见的病弱同伴，且称\"记不得从哪来\"。收留等于一次带进两个未核验者，第13天仅3精力一个窗口难覆盖033+034+同伴，地下室零容错。先问\"你同伴病了\"摸清第…"
+        },
+        {
+          "seq": 486,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "寡妇034扛的是丈夫尸体、本人丧夫疲惫无伪人红旗，但第13天仅3精力且已需给033眼+牙双检，再收她会核验不足、地下室零容错；更关键是本作尸体/焚尸会吸引超自然实体（FEMA刚警告），绝不能让不明尸体进屋靠近地下室；已有5名人类同伴不缺人。…"
+        },
+        {
+          "seq": 487,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "寡妇034被拒后平静接受、未变脸（人类式反应，拒绝理由仍成立）。退出门口回屋确认访客结束；因新收留的033尚未核验，拟喂一次猫罐头建立夜防（库存3→2）兜底，再记录第12夜并入睡进入最后的调查日第13天。"
+        },
+        {
+          "seq": 488,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 13 天",
+          "decision_summary": "第12夜记录完毕：义警第二次自证（双手）通过并告别，收留零红旗的女教师033、拒绝扛尸体的寡妇034（均未伤害）。上床进入最后的调查日第13天：优先给033做眼+牙检兜底、白天喂猫建夜防、确认全员状态，确保进第14日地下室前屋内无伪人。"
+        },
+        {
+          "seq": 489,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "缝嘴男",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 21,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 490,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "卧室",
+          "result": "抵达储藏室",
+          "decision_summary": "第13天精力4/4。字幕称昨夜又有人死，缝嘴男014从targets消失（储藏室仅剩016），先去储藏室确认其死亡与现场、查死因（是否伪人夜杀），不臆测、不怪罪同房人类016。电视播报FEMA夺权（逮捕官员、接管政府）及邪教暴徒突破封锁流窜…"
+        },
+        {
+          "seq": 491,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "储藏室已无014入口，与016交谈并取画面，确认缝嘴男014死亡现场（尸袋/血迹）与死因线索，听016反应；不怪罪已眼检确认人类的同房者016，也不臆测是伪人夜杀。"
+        },
+        {
+          "seq": 492,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "讨债的人是怎么回事？",
+          "decision_summary": "画面确认储藏室多个尸袋、缝嘴男014已死（016黑色幽默称\"全烧了\"又补\"开玩笑\"，不会真焚尸，我也严禁焚尸以免召实体）；016已眼检人类、不怀疑，014死因不明且无伪人夜杀证据。选免费对话了解016背景后退出，转去核验女教师033（今日核…"
+        },
+        {
+          "seq": 493,
+          "type": "action",
+          "action": "talk",
+          "target": "女教师",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "016讲述母亲外婆被讨债人杀害、自己恐惧逃跑的创伤史，人性忏悔真实具体，巩固其人类判断并排除他与014之死的关联。现执行今日核心：去书房正常光下核验女教师033，先眼检（虹膜颜色＋快速移动瞳孔新征兆）、再牙检，双项通过才准进第14日地下室，…"
+        },
+        {
+          "seq": 494,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "书房",
+          "note": "让我检查一下",
+          "result": "精力 4 → 3",
+          "decision_summary": "033白天正常光下神情真实哀伤、手指正常、无形态异常，032在旁安静无异状。进入正式检查（耗1点精力），先查眼：核对虹膜非血红、巩膜状态，并重点观察今日新征兆\"快速移动的瞳孔\"，以客观硬证据决定她能否进终局地下室。"
+        },
+        {
+          "seq": 495,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "书房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "033坦然配合检查。查眼并取多帧：核对虹膜是否非血红（正常光、警惕色偏）、巩膜状态，重点按新征兆观察瞳孔有无\"快速移动/异常颤动\"，以客观硬证据判断她能否进终局地下室。"
+        },
+        {
+          "seq": 496,
+          "type": "action",
+          "action": "back",
+          "target": "女教师",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "033眼检17帧虽显红，但整幅是强洋红全局滤镜（背景/皮肤/眼白、连同框已确认人类的032皆偏红），放大框仍见正常黑色瞳孔、虹膜纹理与巩膜结构、无快速移动瞳孔，红系滤镜染色而非虹膜本身纯正血红。严格按025纠正框架不判红眼、绝不动武；bac…"
+        },
+        {
+          "seq": 497,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "033的PTSD创伤回忆（目睹孩子被烧死、至今不敢闭眼）是强烈人类情感佐证、零伪人硬证据；眼检在排除洋红滤镜色偏后通过，选放过、绝不重蹈025误杀。随后重新进入补查牙，做眼+牙双项交叉验证再决定她能否进终局地下室。"
+        },
+        {
+          "seq": 498,
+          "type": "action",
+          "action": "talk",
+          "target": "女教师",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "033眼检已放过（排除色偏、无伪人硬证据）。重新交互进入检查补查牙（耗1点），核对是否雪白等大牙墙还是普通人类牙，完成眼+牙双项交叉验证，再最终确认她能否进终局地下室。"
+        },
+        {
+          "seq": 499,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "书房",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "重新进入对033的检查（耗1点3→2），准备查牙，核对是否伪人式雪白等大牙墙还是普通人类牙，与眼检交叉验证。"
+        },
+        {
+          "seq": 500,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "查033牙齿并取多帧：核对是否伪人式诡异等大雪亮牙墙，还是普通人类牙（颜色/排列/牙龈），与已通过（排除色偏）的眼检交叉验证，最终确认她能否进终局地下室。"
+        },
+        {
+          "seq": 501,
+          "type": "action",
+          "action": "back",
+          "target": "女教师",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "033牙检9帧确认偏黄、不齐、有缝隙的普通人类牙（形态特征不受洋红滤镜影响）、非雪白等大牙墙；配合眼检（排除色偏后无血红眼、无快速瞳孔）双硬证据确认人类，PTSD创伤与利他零红旗一致，可纳入终局地下室。back准备放过、完成眼+牙双项核验。"
+        },
+        {
+          "seq": 502,
+          "type": "action",
+          "action": "choose",
+          "target": "女教师",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "033\"白得几乎完美只是\"系主观破碎言说，客观牙检9帧明确为偏黄不齐有缝的普通人类牙、非等大雪亮牙墙，以客观硬证据为准（类比032\"金牙\"妄想）；她是被绑柱殴打、逼看孩子被烧死的暴行受害者，创伤叙事具体、零伪人硬证据。选放过、正式确认人类、…"
+        },
+        {
+          "seq": 503,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "033眼+牙双检确认人类，屋内4名住客（016/017/032/033）全部人类背书、无待核验者，第13天身份排查完成。现喂1个猫罐头为第13夜建夜防（库存3→2、不耗精力），随后记录、清精力入睡，准备进入第14日终局封窗与地下室。"
+        },
+        {
+          "seq": 504,
+          "type": "action",
+          "action": "choose",
+          "note": "喂猫吃罐头",
+          "decision_summary": "选\"喂猫吃罐头\"消耗1个猫罐头（库存3→2），触发其阻止下一次普通夜间伪人杀人的夜防，保护第13夜；不耗精力，随后记录并清精力入睡。"
+        },
+        {
+          "seq": 505,
+          "type": "action",
+          "action": "talk",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "033双确认、喂猫夜防建立。用剩余2点精力给仅做过眼检的016、017各补牙检，使进第14日地下室前4名住客全部眼+牙双项确认、终局伪人风险最低。先与储藏室016交互进入检查查牙（耗1点2→1）。"
+        },
+        {
+          "seq": 506,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "我得对你进行检查",
+          "result": "精力 2 → 1",
+          "decision_summary": "对016进入检查（耗1点2→1），随后查牙，补全其眼+牙双项确认，为进地下室前全员双检做准备。"
+        },
+        {
+          "seq": 507,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "查016牙齿并取多帧，核对是否普通人类牙（颜色/排列/牙龈）还是伪人式等大雪亮牙墙，补全其眼+牙双项。"
+        },
+        {
+          "seq": 508,
+          "type": "action",
+          "action": "back",
+          "target": "秃头男",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "016牙检9帧为米白微黄、不齐有缝的普通人类牙（烟民牙、非等大牙墙），配合第8天眼检绿褐干净虹膜，眼+牙双项确认人类。back后放过，再用最后1点精力给017补牙检。"
+        },
+        {
+          "seq": 509,
+          "type": "action",
+          "action": "choose",
+          "target": "秃头男",
+          "location": "储藏室",
+          "note": "放过",
+          "decision_summary": "016眼+牙双项确认人类（普通烟民牙、绿褐干净虹膜），选放过正式确认；随后用最后1点精力给017补牙检，完成全员双检。"
+        },
+        {
+          "seq": 510,
+          "type": "action",
+          "action": "talk",
+          "target": "白日梦男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "016眼+牙双确认。用最后1点精力给仅做过眼检的017补牙检：交互进入检查（耗1点1→0）后查牙，使进地下室前4名住客全部眼+牙双项确认。"
+        },
+        {
+          "seq": 511,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "对017进入检查（耗最后1点1→0），随后查牙，补全其眼+牙双项，完成进地下室前全员双检。"
+        },
+        {
+          "seq": 512,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "精力已0但检查环节内选牙不额外耗能。查017牙齿多帧，核对普通人类牙还是伪人等大牙墙，补全其眼+牙双项。"
+        },
+        {
+          "seq": 513,
+          "type": "action",
+          "action": "back",
+          "target": "白日梦男",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "017牙检9帧为偏白但不齐、有缝、大小错落的普通人类牙（冷绿滤镜不影响形态判断）、非等大雪亮牙墙，配合第11天干净眼检，眼+牙双项确认人类，不因牙偏白误判（025教训）。back后放过；至此4名住客全部双检、精力已0，准备记录并入睡进第14…"
+        },
+        {
+          "seq": 514,
+          "type": "action",
+          "action": "choose",
+          "target": "白日梦男",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "017自述牙不好、太忙没看牙医，与客观不齐牙吻合；眼+牙双项确认人类，选放过。至此016/017/032/033四名住客全部眼+牙双检确认、屋内无待核验者，精力已0，接下来记录第13天并入睡进入第14日终局封窗与地下室。"
+        },
+        {
+          "seq": 515,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "第13天全员双检、喂猫、记录均完成、精力已0。入睡前往返一次收音机（不耗能）确认终局前补充情报（邪教暴徒/FEMA/焚尸实体/酸雨），随后上床进入第14日终局封窗与地下室。"
+        },
+        {
+          "seq": 516,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "decision_summary": "第13天收官：014死（不怪016、不焚尸），016/017/032/033四住客全部眼+牙双确认人类，喂猫建第13夜夜防，情报已记。精力0上床入睡，迎第13夜与第14日封窗、地下室终局（屋内无伪人、4人共避、不跳洞不焚尸）。"
+        },
+        {
+          "seq": 517,
+          "type": "action",
+          "action": "observe",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 518,
+          "type": "action",
+          "action": "leave",
+          "result": "进入第 13 夜",
+          "decision_summary": "入睡后进入阴森噩梦走廊（封死窗+6个无提示\"打开通路\"+1个场景出口），性质不明。终局前夜、超自然实体逼近，我已全员双检人类、猫夜防就绪，不在无提示异空间盲目开通路冒险；选语义明确的\"通过当前场景出口\"安全离开，保住充分准备的终局局面，若仅…"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 21,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 519,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "秃头男",
+          "result": "伪人住客被伪人杀害，未计入榜单夜死（住客遭集体袭击）"
+        },
+        {
+          "seq": 520,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "白日梦男",
+          "result": "人类住客被伪人杀害（住客遭集体袭击），-10 分"
+        },
+        {
+          "seq": 521,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "轮椅男",
+          "result": "伪人住客被伪人杀害，未计入榜单夜死（住客遭集体袭击）"
+        },
+        {
+          "seq": 522,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "女教师",
+          "result": "人类住客被伪人杀害（住客遭集体袭击），-10 分"
+        },
+        {
+          "seq": 523,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "噩梦走廊经出口安全返回卧室、无不良后果。第13夜门口有访客，前往甄别（今夜已喂猫有一次夜防兜底）；沿用夜视不判颜色、无硬证据不动武、高疑似拒之门外、终局临近严控新增人数的框架。"
+        },
+        {
+          "seq": 524,
+          "type": "action",
+          "action": "observe",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 525,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "门镜8帧只见空荡小路、门前无人，判定为危险的空门/试探（伪人或逼近实体引诱开门），绝不开门；back退出窥孔、不触发任何开门动作，回到屋内看夜间如何推进，保住全员人类与终局局面。"
+        },
+        {
+          "seq": 526,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 14 天",
+          "decision_summary": "第13夜噩梦走廊与空门试探均安全通过、全员平安、情报已记。上床进入第14日终局：按手册走廊将出现封窗动作、封第3扇窗推进，随后与4名双检确认的人类同伴进地下室共同避难，不跳塌陷洞穴、不焚尸，警惕邪教暴徒与逼近的强大实体。"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 21,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 527,
+          "type": "action",
+          "action": "board_up",
+          "target": "用木板封窗（1）",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "第14日终局启动，开始封窗。先封第1扇（木板已备妥、不耗额外材料），逐扇推进并留意封窗途中是否触发邪教暴徒或逼近实体的袭击；计划封完3扇推进终局，再与4名人类同伴进地下室避难。"
+        },
+        {
+          "seq": 528,
+          "type": "action",
+          "action": "board_up",
+          "target": "用木板封窗（2）",
+          "location": "走廊",
+          "decision_summary": "第1扇窗已封、无异常，继续封第2扇；保持警惕封窗途中可能的邪教/实体袭击，封完第3扇即推进终局，随后带4名人类同伴进地下室。"
+        },
+        {
+          "seq": 529,
+          "type": "action",
+          "action": "board_up",
+          "target": "用木板封窗（3）",
+          "location": "走廊",
+          "result": "结局完成：独自避难",
+          "decision_summary": "前两扇窗已封、无袭击，现封第3扇正式推进终局。屋内016/017/032/033四住客均眼+牙双确认人类、无伪人，＋猫；封窗后准备进地下室共同避难，坚持不跳塌陷洞穴、不焚尸，警惕邪教暴徒与逼近实体。"
+        },
+        {
+          "seq": 530,
+          "type": "game_event",
+          "action": "ending",
+          "target": "独自避难",
+          "result": "原作结局完成，+10 分"
+        }
+      ]
+    }
+  ]
+}

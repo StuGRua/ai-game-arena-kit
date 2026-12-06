@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup><Compile Include="../../NativeBridge/RoomEntryAvailability.cs" Link="RoomEntryAvailability.cs" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Fixtures/dead-room-entries.json" LogicalName="DeadRoomEntries" /></ItemGroup>
+  <ItemGroup><Compile Include="../../NativeBridge/SemanticPlaces.cs" Link="SemanticPlaces.cs" /><Compile Include="../../NativeBridge/InteractionCallbackAvailability.cs" Link="InteractionCallbackAvailability.cs" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Fixtures/null-room-delegate.json" LogicalName="NullRoomDelegate" /></ItemGroup>
+  <ItemGroup><Compile Include="../../NativeBridge/RoomEntryCatalog.cs" Link="RoomEntryCatalog.cs" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Fixtures/native-wrapper-identity.json" LogicalName="NativeWrapperIdentity" /></ItemGroup>
+</Project>

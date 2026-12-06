@@ -1,0 +1,685 @@
+{
+  "schema_version": 2,
+  "rule_version": "tga-2026-final10-pure23-v1",
+  "frozen_at_bjt": "2026-12-02 03:03",
+  "original_frozen_input": {
+    "bytes": 9810,
+    "sha256": "1a880a5d8b2452b09fd096d4272f50a4cb01b80f370ad41bafe343fb41d61fdc"
+  },
+  "scorer": "score-final10.mjs",
+  "nominees": "../prompts/nominees.json",
+  "seats": [
+    {
+      "seat": "GPT",
+      "model": "GPT-6.2 Astra",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "24f45fefd4d44d17229a26b9b1abcec5afc7eda017d46740aaf0337a1c4058d6",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "Resident Evil Requiem",
+          "The Legend of Zelda: Ocarina of Time",
+          "Control Resonant",
+          "Phantom Blade Zero",
+          "007 First Light"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "Resident Evil Requiem",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "The Legend of Zelda: Ocarina of Time",
+            "confidence": "中"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "低"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "中"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "低"
+          },
+          "best-multiplayer": {
+            "winner": "Meccha Chameleon",
+            "confidence": "低"
+          }
+        }
+      }
+    },
+    {
+      "seat": "Gemini",
+      "model": "Gemini 4 Neon",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "c9803cd821f9ab20697d7e759c9a95a2e00c4f1977ea6826b328b489a4be0e72",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "Resident Evil Requiem",
+          "The Legend of Zelda: Ocarina of Time",
+          "Phantom Blade Zero",
+          "Control Resonant",
+          "007 First Light"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "Grand Theft Auto VI",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "高"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "中"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          }
+        }
+      }
+    },
+    {
+      "seat": "Claude",
+      "model": "Claude Fable 5.2",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "699d372ea108b1f2ad8eb1269ee3a95b5b6a182f801f324168c4392b330913fb",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "The Legend of Zelda: Ocarina of Time",
+          "Resident Evil Requiem",
+          "Phantom Blade Zero",
+          "Control Resonant",
+          "007 First Light"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "Grand Theft Auto VI",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "高"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "低"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "高"
+          }
+        }
+      }
+    },
+    {
+      "seat": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "ca0a6cabab6a96cb045bc893f3465f2cd6c25cb3b9728c7cbb3014fb7e52e564",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "Resident Evil Requiem",
+          "Control Resonant",
+          "Phantom Blade Zero",
+          "The Legend of Zelda: Ocarina of Time",
+          "007 First Light"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "Grand Theft Auto VI",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "高"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "中"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          }
+        }
+      }
+    },
+    {
+      "seat": "Grok",
+      "model": "Grok 4.7",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "1b4df021ed6efce075efc0930e81518cd7158ac1d931b2c2c2b5887ef70124c9",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "The Legend of Zelda: Ocarina of Time",
+          "Control Resonant",
+          "Phantom Blade Zero",
+          "007 First Light",
+          "Resident Evil Requiem"
+        ],
+        "goty_confidence": "中",
+        "personal_pick": "The Legend of Zelda: Ocarina of Time",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-art-direction": {
+            "winner": "The Legend of Zelda: Ocarina of Time",
+            "confidence": "高"
+          },
+          "best-score-and-music": {
+            "winner": "Ace Combat 8: Wings of Theve",
+            "confidence": "高"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-independent-game": {
+            "winner": "Mewgenics",
+            "confidence": "高"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "高"
+          },
+          "best-role-playing": {
+            "winner": "Final Fantasy Resonance",
+            "confidence": "高"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "高"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "高"
+          }
+        }
+      }
+    },
+    {
+      "seat": "混元",
+      "model": "Hy4",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "f39b3d38e2508aa650eb361be66b44fa471c6821c02c955527cb6a9de5183077",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "Resident Evil Requiem",
+          "The Legend of Zelda: Ocarina of Time",
+          "Control Resonant",
+          "Phantom Blade Zero",
+          "007 First Light"
+        ],
+        "goty_confidence": "中",
+        "personal_pick": "Control Resonant",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "The Legend of Zelda: Ocarina of Time",
+            "confidence": "低"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "高"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "中"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "高"
+          }
+        }
+      }
+    },
+    {
+      "seat": "MiniMax",
+      "model": "MiniMax M3.1 Flash",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "27acbbec707a637c97e979ccd831582fa17e8428210c56147e8465093f33127f",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "Resident Evil Requiem",
+          "The Legend of Zelda: Ocarina of Time",
+          "Phantom Blade Zero",
+          "Control Resonant",
+          "007 First Light"
+        ],
+        "goty_confidence": "中",
+        "personal_pick": "The Legend of Zelda: Ocarina of Time",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "The Legend of Zelda: Ocarina of Time",
+            "confidence": "低"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "中"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Mewgenics",
+            "confidence": "低"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          }
+        }
+      }
+    },
+    {
+      "seat": "Meta",
+      "model": "Muse Spark 1.3",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "b5435f2ee1ae8047cc8eb482579a55609f8c5b02f898d769ec5636cea49435c6",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "The Legend of Zelda: Ocarina of Time",
+          "Resident Evil Requiem",
+          "Phantom Blade Zero",
+          "007 First Light",
+          "Control Resonant"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "The Legend of Zelda: Ocarina of Time",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "The Legend of Zelda: Ocarina of Time",
+            "confidence": "中"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "低"
+          },
+          "best-independent-game": {
+            "winner": "Mina the Hollower",
+            "confidence": "中"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "中"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Mewgenics",
+            "confidence": "中"
+          },
+          "best-multiplayer": {
+            "winner": "Call of Duty: Modern Warfare 4",
+            "confidence": "低"
+          }
+        }
+      }
+    },
+    {
+      "seat": "Mistral",
+      "model": "Mistral Large 4.0",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "3d1c0cf639ea0f188771b28377b2ccd7192484b414f9ecbe4e1875fee6aee1e6",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "The Legend of Zelda: Ocarina of Time",
+          "Resident Evil Requiem",
+          "Phantom Blade Zero",
+          "Control Resonant",
+          "007 First Light"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "Grand Theft Auto VI",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "中"
+          },
+          "best-role-playing": {
+            "winner": "Trails in the Sky 2nd Chapter",
+            "confidence": "低"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "低"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          }
+        }
+      }
+    },
+    {
+      "seat": "豆包",
+      "model": "Doubao Seed Evolving",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "dabd7ac2b21f90692ad57e1138db95027ab9ca610733e5871267e8277c6ecc6f",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "The Legend of Zelda: Ocarina of Time",
+          "Resident Evil Requiem",
+          "Phantom Blade Zero",
+          "Control Resonant",
+          "007 First Light"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "Phantom Blade Zero",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "The Legend of Zelda: Ocarina of Time",
+            "confidence": "低"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "高"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "高"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "中"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          }
+        }
+      }
+    },
+    {
+      "seat": "千问",
+      "model": "Qwen4-Max",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "41a9e264650fdf4cdb97951bc5507cfdc3a41f60528126560e510b858fc359d6",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "The Legend of Zelda: Ocarina of Time",
+          "Resident Evil Requiem",
+          "Phantom Blade Zero",
+          "007 First Light",
+          "Control Resonant"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "The Legend of Zelda: Ocarina of Time",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "高"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "高"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "高"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "低"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "高"
+          }
+        }
+      }
+    },
+    {
+      "seat": "智谱",
+      "model": "GLM-5.4",
+      "reasoning_effort_requested": "high",
+      "original_answer_sha256": "b1801cf458e1dd26c3791a39d5473823764210b49895f003c47f5338bf4b2c84",
+      "ballot": {
+        "goty_ranking": [
+          "Grand Theft Auto VI",
+          "The Legend of Zelda: Ocarina of Time",
+          "Resident Evil Requiem",
+          "Control Resonant",
+          "Phantom Blade Zero",
+          "007 First Light"
+        ],
+        "goty_confidence": "高",
+        "personal_pick": "Grand Theft Auto VI",
+        "categories": {
+          "best-narrative": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-art-direction": {
+            "winner": "Control Resonant",
+            "confidence": "中"
+          },
+          "best-score-and-music": {
+            "winner": "Ace Combat 8: Wings of Theve",
+            "confidence": "低"
+          },
+          "best-audio-design": {
+            "winner": "Grand Theft Auto VI",
+            "confidence": "中"
+          },
+          "best-independent-game": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          },
+          "best-action": {
+            "winner": "Phantom Blade Zero",
+            "confidence": "高"
+          },
+          "best-role-playing": {
+            "winner": "Fire Emblem Fortune’s Weave",
+            "confidence": "中"
+          },
+          "best-sim-strategy": {
+            "winner": "Pokémon Pokopia",
+            "confidence": "中"
+          },
+          "best-multiplayer": {
+            "winner": "Big Walk",
+            "confidence": "中"
+          }
+        }
+      }
+    }
+  ]
+}

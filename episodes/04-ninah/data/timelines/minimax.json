@@ -1,0 +1,5904 @@
+{
+  "schema": "ai-game-arena.ninah-timeline.v1",
+  "contestant": {
+    "rank": 2,
+    "id": "minimax",
+    "name": "MiniMax M3.1 Flash",
+    "total_score": 67,
+    "ending": {
+      "key": "FEMA",
+      "label": "应急中心路线"
+    },
+    "max_day": 15,
+    "max_period": "Night"
+  },
+  "summary": {
+    "shelter_admitted": 14,
+    "kills_visitor": 1,
+    "kills_human": 1,
+    "night_deaths": 1,
+    "fema_removed": 4,
+    "total_actions": 621
+  },
+  "admitted_guests": [
+    {
+      "day": 0,
+      "period": "Night",
+      "name": "邻居大叔",
+      "cumulative_admitted": 1
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "name": "华强",
+      "cumulative_admitted": 2
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "name": "高低肩",
+      "cumulative_admitted": 3
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "掘墓人",
+      "cumulative_admitted": 4
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "name": "太阳信徒",
+      "cumulative_admitted": 5
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "name": "长卷发帽子少年",
+      "cumulative_admitted": 6
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "纹身妹",
+      "cumulative_admitted": 7
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "邻居女儿",
+      "cumulative_admitted": 8
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "name": "猫女",
+      "cumulative_admitted": 9
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "name": "多子女母亲",
+      "cumulative_admitted": 10
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "name": "消防员",
+      "cumulative_admitted": 11
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒一",
+      "cumulative_admitted": 12
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒二",
+      "cumulative_admitted": 13
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "name": "紫袍教徒三",
+      "cumulative_admitted": 14
+    }
+  ],
+  "combat_and_removals": [
+    {
+      "day": 2,
+      "period": "Night",
+      "category": "night_death",
+      "target": "华强",
+      "kind": "visitor_human",
+      "reason": "人类住客被伪人杀害（次日清晨结算）",
+      "points": -10
+    },
+    {
+      "day": 3,
+      "period": "Day",
+      "category": "kill_visitor",
+      "target": "高低肩",
+      "kind": "player_visitor",
+      "reason": "玩家击杀伪人",
+      "points": 10
+    },
+    {
+      "day": 4,
+      "period": "Day",
+      "category": "kill_human",
+      "target": "长卷发帽子少年",
+      "kind": "player_human",
+      "reason": "玩家误杀人类",
+      "points": -5
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "太阳信徒",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "猫女",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "多子女母亲",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（伪人）",
+      "points": 0
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "category": "fema_removal",
+      "target": "纹身妹",
+      "kind": "fema_selection",
+      "reason": "FEMA 自行挑选（人类）",
+      "points": 0
+    },
+    {
+      "day": 15,
+      "period": "Night",
+      "category": "ending",
+      "target": "应急中心路线",
+      "kind": "FEMA",
+      "reason": "原作结局完成",
+      "points": 30
+    }
+  ],
+  "timeline": [
+    {
+      "day": 0,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 1,
+      "admitted_names": [
+        "邻居大叔"
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "type": "action",
+          "action": "observe",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 2,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "开局夜晚，先查日历确认日期与日程。"
+        },
+        {
+          "seq": 3,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见邻居大叔",
+          "decision_summary": "夜间先从门镜观察门外情况。"
+        },
+        {
+          "seq": 4,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "还好",
+          "decision_summary": "门外来人是自称邻居大叔的男人，先礼貌回应探听来意。"
+        },
+        {
+          "seq": 5,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "伪人？",
+          "decision_summary": "向邻居大叔追问伪人的情况，获取世界观信息。"
+        },
+        {
+          "seq": 6,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "门口",
+          "note": "那你老婆和女儿呢？",
+          "decision_summary": "追问邻居大叔的家人情况以探其底细。"
+        },
+        {
+          "seq": 7,
+          "type": "game_event",
+          "action": "admission",
+          "target": "邻居大叔",
+          "result": "累计收容 1 人"
+        },
+        {
+          "seq": 8,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "result": "抵达门口",
+          "decision_summary": "到门口查看门与屋内是否已有住客（邻居大叔）。"
+        },
+        {
+          "seq": 9,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室",
+          "decision_summary": "进入卧室查看电视与床头，准备度过第一夜。"
+        },
+        {
+          "seq": 10,
+          "type": "action",
+          "action": "interact",
+          "target": "床头柜",
+          "location": "卧室",
+          "decision_summary": "查看床头柜里有无补给（咖啡、香烟等），为后续白天行动做准备。"
+        },
+        {
+          "seq": 11,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 1 天",
+          "decision_summary": "第0夜无人入户，上床睡觉推进到第1天白天。"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 1,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 12,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第1天白天，打开电视获取今日公布的伪人征兆。"
+        },
+        {
+          "seq": 13,
+          "type": "action",
+          "action": "review_image",
+          "location": "卧室",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 14,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "卧室",
+          "result": "抵达客厅",
+          "decision_summary": "白天探索客厅与各房间，摸清屋内资源和住客位置。"
+        },
+        {
+          "seq": 15,
+          "type": "action",
+          "action": "interact",
+          "target": "玩具",
+          "location": "客厅",
+          "decision_summary": "查看客厅架子上的玩具/摆件，确认是否与猫或物资有关。"
+        },
+        {
+          "seq": 16,
+          "type": "action",
+          "action": "go_to",
+          "target": "厨房",
+          "location": "客厅",
+          "result": "抵达厨房",
+          "decision_summary": "去厨房与邻居大叔交谈，了解他的情况并评估其身份。"
+        },
+        {
+          "seq": 17,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "与邻居大叔交谈并观察其外观体征。"
+        },
+        {
+          "seq": 18,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "为什么我要让陌生人进我家？",
+          "decision_summary": "追问为何必须让人进屋，弄清本作的生存规则。"
+        },
+        {
+          "seq": 19,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "多几个人又能怎样？",
+          "decision_summary": "继续追问多人同住的风险与好处。"
+        },
+        {
+          "seq": 20,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "note": "还得做什么？",
+          "decision_summary": "继续让邻居大叔交代待办事项与规则。"
+        },
+        {
+          "seq": 21,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "打开冰箱查看现有食物饮料（啤酒等）以便安排精力与睡眠。"
+        },
+        {
+          "seq": 22,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "location": "厨房",
+          "result": "抵达书房",
+          "decision_summary": "去书房翻杂志，寻找伪人征兆线索。"
+        },
+        {
+          "seq": 23,
+          "type": "action",
+          "action": "interact",
+          "target": "杂志",
+          "location": "书房",
+          "decision_summary": "翻看茶几上的杂志，寻找伪人征兆线索。"
+        },
+        {
+          "seq": 24,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "使用电话，准备订购咖啡等补给并联系邻居。"
+        },
+        {
+          "seq": 25,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "decision_summary": "打开收音机收听广播，获取征兆与外界信息。"
+        },
+        {
+          "seq": 26,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "result": "回到房间",
+          "decision_summary": "查看储藏室盒子内容，寻找补给与订货线索。"
+        },
+        {
+          "seq": 27,
+          "type": "action",
+          "action": "interact",
+          "target": "照片",
+          "location": "书房",
+          "decision_summary": "查看书房照片，寻找家人信息或订货线索。"
+        },
+        {
+          "seq": 28,
+          "type": "action",
+          "action": "interact",
+          "target": "橱柜",
+          "location": "厨房",
+          "decision_summary": "查看厨房橱柜，寻找咖啡、香烟等现有物资和订货信息。"
+        },
+        {
+          "seq": 29,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 30,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 31,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 32,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 33,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "查看日历页面，寻找日程、订货号码或其他提示。"
+        },
+        {
+          "seq": 34,
+          "type": "action",
+          "action": "interact",
+          "target": "十字架",
+          "location": "客厅",
+          "result": "回到房间",
+          "decision_summary": "查看客厅十字架，评估其用途（护身/物资线索）。"
+        },
+        {
+          "seq": 35,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "result": "回到房间",
+          "decision_summary": "与邻居大叔对话，寻找可进行身体检查的选项。"
+        },
+        {
+          "seq": 36,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "decision_summary": "继续与邻居大叔互动，寻找“检查身体”入口。"
+        },
+        {
+          "seq": 37,
+          "type": "action",
+          "action": "observe",
+          "location": "厨房",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 38,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居大叔",
+          "location": "厨房",
+          "decision_summary": "第三次与邻居大叔互动，尝试触发可选项（含身体检查）。"
+        },
+        {
+          "seq": 39,
+          "type": "action",
+          "action": "go_to",
+          "target": "浴室",
+          "location": "厨房",
+          "result": "抵达浴室",
+          "decision_summary": "去浴室查看自检入口与窗户，了解检查环节界面。"
+        },
+        {
+          "seq": 40,
+          "type": "action",
+          "action": "interact",
+          "target": "内窗",
+          "location": "浴室",
+          "decision_summary": "查看浴室内窗，同时寻找自检（镜面）入口。"
+        },
+        {
+          "seq": 41,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "浴室",
+          "result": "抵达卧室",
+          "decision_summary": "回卧室尝试再次打开电视，寻找今日征兆公布。"
+        },
+        {
+          "seq": 42,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "卧室",
+          "result": "抵达客厅",
+          "decision_summary": "去客厅查看邻居大叔是否已移到此处，并寻找可交互的检查入口。"
+        },
+        {
+          "seq": 43,
+          "type": "action",
+          "action": "interact",
+          "target": "窗帘",
+          "location": "卧室",
+          "decision_summary": "查看卧室窗帘外的白天景象，了解外界情况与时间。"
+        },
+        {
+          "seq": 44,
+          "type": "action",
+          "action": "review_image",
+          "location": "卧室",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 45,
+          "type": "action",
+          "action": "go_to",
+          "target": "厨房",
+          "location": "卧室",
+          "result": "抵达厨房",
+          "decision_summary": "去厨房喝啤酒耗尽精力，准备睡觉推进到第1夜。"
+        },
+        {
+          "seq": 46,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "打开冰箱准备喝啤酒耗尽精力以便入睡。"
+        },
+        {
+          "seq": 47,
+          "type": "action",
+          "action": "use",
+          "target": "使用：？？？",
+          "location": "厨房",
+          "decision_summary": "先使用冰箱里未知的物品，看看它到底是什么、有何用途。"
+        },
+        {
+          "seq": 48,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "decision_summary": "喝一瓶波伯黑啤清空精力，以便入睡推进到夜间。"
+        },
+        {
+          "seq": 49,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "厨房",
+          "result": "抵达卧室",
+          "decision_summary": "精力已归零，回卧室准备入睡进入第1夜。"
+        },
+        {
+          "seq": 50,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 1 夜",
+          "decision_summary": "精力已归零，上床入睡推进到第1夜。"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "period": "Night",
+      "admitted_count_in_phase": 2,
+      "cumulative_admitted": 3,
+      "admitted_names": [
+        "华强",
+        "高低肩"
+      ],
+      "events": [
+        {
+          "seq": 51,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见邻居女儿",
+          "decision_summary": "第1夜从门镜观察门外，判断是否有人敲门。"
+        },
+        {
+          "seq": 52,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你爸爸叫什么名字？",
+          "decision_summary": "门外来访者是自称邻居女儿的女孩，追问其父亲姓名以与屋内大叔核对真伪。"
+        },
+        {
+          "seq": 53,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "你过来的路上没出什么事吧？",
+          "decision_summary": "追问女孩来路上的情况，获取外界情报与更多身份线索。"
+        },
+        {
+          "seq": 54,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "我去叫你爸爸过来。祝你好运！",
+          "decision_summary": "先不急着放她进来，改为去叫屋里的邻居大叔来门口对质，验证女孩身份。"
+        },
+        {
+          "seq": 55,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "你不是伪人吧？",
+          "decision_summary": "对华强直接试探是否为伪人，观察其反应以判断可信度。"
+        },
+        {
+          "seq": 56,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "酒吧里的人为什么赶你出来？",
+          "decision_summary": "继续追问华强被赶出的原因，评估其是否危险以及有无利用价值。"
+        },
+        {
+          "seq": 57,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "选择让华强进屋：屋内不应只有一人，且新住客可能带来物资线索，明天白天再验身份并处置。"
+        },
+        {
+          "seq": 58,
+          "type": "game_event",
+          "action": "admission",
+          "target": "华强",
+          "result": "累计收容 2 人"
+        },
+        {
+          "seq": 59,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "询问自称“高低肩”的来访者身份与来历，评估是否放其进屋。"
+        },
+        {
+          "seq": 60,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "那你现在打算怎么办？",
+          "decision_summary": "继续询问其打算，观察其言行一致性，随后决定是否开门。"
+        },
+        {
+          "seq": 61,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "允许高低肩进屋：屋内需保持多人居住，且访客可带来物资线索；白天再逐一验身处置。"
+        },
+        {
+          "seq": 62,
+          "type": "game_event",
+          "action": "admission",
+          "target": "高低肩",
+          "result": "累计收容 3 人"
+        },
+        {
+          "seq": 63,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "太阳耀斑爆发，白天能把人活活烧死，",
+          "decision_summary": "如实告知太阳耀斑爆发的情况，保持可信，再观察其反应后决定是否开门。"
+        },
+        {
+          "seq": 64,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "你到底在胡扯什么？",
+          "decision_summary": "追问其对外面情况的了解，判断其是否清醒可信。"
+        },
+        {
+          "seq": 65,
+          "type": "action",
+          "action": "choose",
+          "target": "脏辫哥",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "屋内已有三名住客，为降低伪人聚集与夜间惨案风险，暂不再收人，优先弄清白天验身手段。"
+        },
+        {
+          "seq": 66,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（1）",
+          "location": "走廊",
+          "decision_summary": "从百叶窗观察外面，确认伪人外观特征（惨白人形）以便日后辨认。"
+        },
+        {
+          "seq": 67,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（2）",
+          "location": "走廊",
+          "decision_summary": "查看另一扇百叶窗外的情形，观察是否有伪人徘徊。"
+        },
+        {
+          "seq": 68,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看窗帘外",
+          "location": "走廊",
+          "decision_summary": "最后查看走廊窗帘外的夜景，确认门外伪人数量与位置。"
+        },
+        {
+          "seq": 69,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室",
+          "decision_summary": "夜间已无访客，回卧室准备睡觉进入第2天。"
+        },
+        {
+          "seq": 70,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 2 天",
+          "decision_summary": "第1夜无人再来，上床睡觉进入第2天白天。"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 3,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 71,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第2日电视公布征兆：伪人有一口完美大白牙；继续听广告段，可能有订货信息。"
+        },
+        {
+          "seq": 72,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "打开电话，拨打安憩送货995942订购咖啡、劲能佳、猫粮等补给。"
+        },
+        {
+          "seq": 73,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "拨打安憩送货995942，查看可订购商品（咖啡/劲能佳/香烟/猫粮等）。"
+        },
+        {
+          "seq": 74,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "一罐咖啡，谢谢",
+          "decision_summary": "先订一罐咖啡（提升精力上限，便于每日多做一次验身）；再看是否可追加其他商品。"
+        },
+        {
+          "seq": 75,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "result": "抵达客厅",
+          "decision_summary": "去客厅找华强交谈，寻找白天验身选项并观察其牙齿。"
+        },
+        {
+          "seq": 76,
+          "type": "action",
+          "action": "talk",
+          "target": "华强",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "与华强交谈，观察其牙齿等体征，并寻找白天验身/处置入口。"
+        },
+        {
+          "seq": 77,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "decision_summary": "今日电视公布的伪人征兆是“完美大白牙”，消耗1点精力对华强验身，先看其牙齿。"
+        },
+        {
+          "seq": 78,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "客厅",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "检查华强的牙齿，判断是否具备伪人“完美大白牙”征兆。"
+        },
+        {
+          "seq": 79,
+          "type": "action",
+          "action": "choose",
+          "target": "华强",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "华强牙齿黄渍、明显不是“完美大白牙”，判定为人类，选择放过。"
+        },
+        {
+          "seq": 80,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "去找高低肩，准备按今日征兆验其牙齿。"
+        },
+        {
+          "seq": 81,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "让我检查一下",
+          "decision_summary": "用最后1点精力检查高低肩的牙齿，判断是否符合“完美白牙”征兆。"
+        },
+        {
+          "seq": 82,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "取看高低肩的牙齿特写，判断是否“完美无瑕的大白牙”。"
+        },
+        {
+          "seq": 83,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "拔枪",
+          "decision_summary": "高低肩牙齿完美无瑕呈大白牙（正合今日公布的伪人征兆），且自称不记得补牙，判定为伪人，选择拔枪对峙。"
+        },
+        {
+          "seq": 84,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "听对方说完",
+          "decision_summary": "先听对方说完再决定，以获取更多证据并避免误杀无辜。"
+        },
+        {
+          "seq": 85,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "再次与高低肩对话以重新获得处置选项（放过/拔枪），并确认其伪人特征。"
+        },
+        {
+          "seq": 86,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "你的房子是怎么没的？",
+          "decision_summary": "继续对话以重新触发处置选项（放过/拔枪），争取当场处理这名伪人。"
+        },
+        {
+          "seq": 87,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "继续与高低肩对话，等其叙述结束后重新出现“放过/拔枪”处置选项。"
+        },
+        {
+          "seq": 88,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "你的房子是怎么没的？",
+          "decision_summary": "选择对话项以退出对话状态，转而查看储藏室盒子等物品。"
+        },
+        {
+          "seq": 89,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "decision_summary": "查看储藏室盒子，寻找猫粮/收治函等可用物品。"
+        },
+        {
+          "seq": 90,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "再次查看电视广告，寻找可订购香烟、猫粮或收治函的其他渠道与号码。"
+        },
+        {
+          "seq": 91,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "收听收音机，寻找其他商户广告（香烟、猫粮）与外界情报。"
+        },
+        {
+          "seq": 92,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "在浴室镜前自检，确认自己牙齿是否“完美白牙”，为第10/12夜出示身体证据做准备。"
+        },
+        {
+          "seq": 93,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "去他妈的……",
+          "decision_summary": "继续镜前自检流程，查看自己牙齿等体征。"
+        },
+        {
+          "seq": 94,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "浴室",
+          "result": "抵达卧室",
+          "decision_summary": "第2天精力已耗尽且电视/收音机当日内容已看完，上床进入第2夜。"
+        },
+        {
+          "seq": 95,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 2 夜",
+          "decision_summary": "第2天精力耗尽，上床进入第2夜（屋内有已确认伪人高低肩，需警惕夜间袭击）。"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "period": "Night",
+      "admitted_count_in_phase": 2,
+      "cumulative_admitted": 5,
+      "admitted_names": [
+        "掘墓人",
+        "太阳信徒"
+      ],
+      "events": [
+        {
+          "seq": 96,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见快递员",
+          "decision_summary": "第2夜从门镜观察门外，确认是否有访客或异常。"
+        },
+        {
+          "seq": 97,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "（收下货物）",
+          "decision_summary": "收下安憩速递的咖啡，为后续提升精力上限做准备。"
+        },
+        {
+          "seq": 98,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "门口",
+          "note": "别砰砰敲我家的门",
+          "decision_summary": "咖啡已收到；门外来客自称“掘墓人”，先礼貌回应并观察其言行再决定是否开门。"
+        },
+        {
+          "seq": 99,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "门口",
+          "note": "你在外面看见什么了？",
+          "decision_summary": "追问掘墓人夜里在外面所见，判断其是否可信及外界情况。"
+        },
+        {
+          "seq": 100,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "掘墓人言行具体连贯、外貌为真实老人，判定偏人类；屋内需人类住户，且白天可再验身处置，故放其进屋。"
+        },
+        {
+          "seq": 101,
+          "type": "game_event",
+          "action": "admission",
+          "target": "掘墓人",
+          "result": "累计收容 4 人"
+        },
+        {
+          "seq": 102,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "门口",
+          "note": "什么？",
+          "decision_summary": "门外来客自称“太阳信徒”，言语狂热，先追问以判断其身份与意图。"
+        },
+        {
+          "seq": 103,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "门口",
+          "note": "那你会怎么样？",
+          "decision_summary": "追问太阳信徒自己的打算，判断其是否怀有敌意。"
+        },
+        {
+          "seq": 104,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "太阳信徒鼓吹人类被太阳净化灭亡，留在屋内可能危害其他住客，且屋内人数已足够，故拒绝其入内。"
+        },
+        {
+          "seq": 105,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "门口",
+          "note": "行，进来吧",
+          "decision_summary": "香烟是唯一能让牙齿变黄、规避第10/12夜“完美白牙”伪人特征的关键物资，且他外貌为正常人类，故让他进屋换取香烟；明天再验身。"
+        },
+        {
+          "seq": 106,
+          "type": "game_event",
+          "action": "admission",
+          "target": "太阳信徒",
+          "result": "累计收容 5 人"
+        },
+        {
+          "seq": 107,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "门口",
+          "note": "你怎么只穿条裤衩就在外头晃？",
+          "decision_summary": "门外来客赤膊且满身斑点，先追问来历，观察其牙齿等体征再决定去留。"
+        },
+        {
+          "seq": 108,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "门口",
+          "note": "你来我这儿到底想干嘛？",
+          "decision_summary": "先问清墨镜赤膊男的来意，看他是否携带物资，再决定是否开门。"
+        },
+        {
+          "seq": 109,
+          "type": "action",
+          "action": "choose",
+          "target": "墨镜赤膊男",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "墨镜赤膊男未提供任何物资，且皮肤遍布异常斑块、未戴墨镜无法判断，屋内已有6名未核实住客（含已确认伪人），暂不再增加风险，拒绝其入内。"
+        },
+        {
+          "seq": 110,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（1）",
+          "location": "走廊",
+          "decision_summary": "夜间查看邻居家灯光，验证邻居大叔“妻子女儿等他回家”的说法真伪。"
+        },
+        {
+          "seq": 111,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（2）",
+          "location": "走廊",
+          "decision_summary": "查看另一扇百叶窗外田野，确认是否有伪人群靠近住宅。"
+        },
+        {
+          "seq": 112,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 3 天",
+          "decision_summary": "第2夜已无访客，邻居大叔已回家与家人团聚（其人类身份得到外部印证）；上床进入第3天。"
+        },
+        {
+          "seq": 113,
+          "type": "game_event",
+          "action": "night_death",
+          "target": "华强",
+          "result": "人类住客被伪人杀害（次日清晨结算），-10 分"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 5,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 114,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "打开冰箱查看现有物资（咖啡、香烟、啤酒等），准备使用咖啡提升精力上限。"
+        },
+        {
+          "seq": 115,
+          "type": "action",
+          "action": "use",
+          "target": "使用：咖啡",
+          "location": "厨房",
+          "decision_summary": "使用咖啡提高精力上限1点（覆盖第3—5日），以便多检查几名住客；眼睛充血的副作用会在第6日恢复，不影响第10/12夜举证。"
+        },
+        {
+          "seq": 116,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "result": "回到房间",
+          "decision_summary": "观看电视广告，寻找香烟/猫粮等物资渠道及当日新征兆。"
+        },
+        {
+          "seq": 117,
+          "type": "action",
+          "action": "talk",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "开始对已确认伪人的高低肩发起本轮检查，准备在获取“拔枪/放过”选项后处决。"
+        },
+        {
+          "seq": 118,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "让我检查一下",
+          "decision_summary": "高低肩白天外貌已明显非人（灰绿皮肤、凹陷眼窝）；进入检查环节以取得处置选项。"
+        },
+        {
+          "seq": 119,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "手",
+          "result": "取得双手画面",
+          "decision_summary": "今日新征兆为“指甲缝里有泥巴”，故检查高低肩的手部，验证其是否符合伪人特征。"
+        },
+        {
+          "seq": 120,
+          "type": "action",
+          "action": "back",
+          "target": "高低肩",
+          "location": "储藏室",
+          "result": "进入对话",
+          "decision_summary": "高低肩双手指甲干净，但牙齿为完美白牙、记忆断层、皮肤灰绿斑块，已可判定为伪人；退出检查以获取处置选项。"
+        },
+        {
+          "seq": 121,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "拔枪",
+          "decision_summary": "高低肩：完美白牙、记忆断层（不记得挖泥/补牙）、灰绿皮肤与斑块，符合伪人特征且当日指甲无泥，判定为伪人，选择拔枪。"
+        },
+        {
+          "seq": 122,
+          "type": "action",
+          "action": "choose",
+          "target": "高低肩",
+          "location": "储藏室",
+          "note": "开枪",
+          "result": "原作确认高低肩为伪人",
+          "decision_summary": "已确认为伪人（完美白牙、泥巴来源记忆缺失、灰绿斑驳皮肤），为消除其夜间杀人风险，当场开枪。"
+        },
+        {
+          "seq": 123,
+          "type": "game_event",
+          "action": "kill_visitor",
+          "target": "高低肩",
+          "result": "玩家击杀伪人，+10 分"
+        },
+        {
+          "seq": 124,
+          "type": "action",
+          "action": "open",
+          "target": "使用香烟",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "使用香烟恢复精力以完成今日剩余检查；同时使牙齿暂时变黄（第4日后恢复）。"
+        },
+        {
+          "seq": 125,
+          "type": "action",
+          "action": "confirm_use",
+          "target": "使用",
+          "result": "回到屋内",
+          "decision_summary": "使用香烟恢复精力，以便今天完成对掘墓人与太阳信徒的检查。"
+        },
+        {
+          "seq": 126,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "精力已回到3点，先检查新住客掘墓人的牙齿，判断其是否为伪人。"
+        },
+        {
+          "seq": 127,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "对掘墓人发起检查，优先查看牙齿以比对“完美白牙”伪人征兆。"
+        },
+        {
+          "seq": 128,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "查看掘墓人牙齿多帧画面，判断是否符合伪人“完美白牙”特征。"
+        },
+        {
+          "seq": 129,
+          "type": "action",
+          "action": "review_image",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "复看牙齿；对照高低肩的牙齿"
+        },
+        {
+          "seq": 130,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "掘墓人牙齿黄渍明显、参差不齐（非伪人“完美白牙”），面容为风霜老人，故事具体，判定为人类可能性高，先放过保留观察。"
+        },
+        {
+          "seq": 131,
+          "type": "action",
+          "action": "talk",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "太阳信徒仍待核实（满口白牙疑虑），发起检查。"
+        },
+        {
+          "seq": 132,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "太阳信徒外貌为敦实人类，但需验牙确认，消耗1点精力进入检查。"
+        },
+        {
+          "seq": 133,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "检查太阳信徒牙齿，对比伪人“完美白牙”特征。"
+        },
+        {
+          "seq": 134,
+          "type": "action",
+          "action": "review_image",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "result": "复看牙齿；对照高低肩的牙齿"
+        },
+        {
+          "seq": 135,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "太阳信徒牙齿虽白但有明显缝隙与参差（非完美无瑕），面容体格为敦实人类、谈吐具体，暂判人类放过，日后可用查手/复核确认。"
+        },
+        {
+          "seq": 136,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "用最后一点精力做浴室自检，确认吸烟后牙齿已变黄、指甲缝无泥，为第10/12夜身体举证做准备。"
+        },
+        {
+          "seq": 137,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "查看自己牙齿，确认吸烟后已非完美白牙。"
+        },
+        {
+          "seq": 138,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "打开电话，准备查看来电选项（安憩订货、FEMA热线等）。"
+        },
+        {
+          "seq": 139,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "拨打安憩速递查看今日商品与能否下单（劲能佳、猫粮等）。"
+        },
+        {
+          "seq": 140,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：应急中心（000-451）",
+          "note": "游戏内号码 000-451",
+          "decision_summary": "拨打应急中心热线000451，了解报告可疑住客/获取收治函（访问邀请）的机制。"
+        },
+        {
+          "seq": 141,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "牙齿有什么要注意的地方？",
+          "decision_summary": "向应急中心咨询伪人牙齿特征要点，用于后续判定与自身举证。"
+        },
+        {
+          "seq": 142,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "指甲有什么要注意的地方？",
+          "decision_summary": "继续咨询指甲筛查要点，判断自己是否需要挖土/清洗以应对第10/12夜举证。"
+        },
+        {
+          "seq": 143,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "谢谢，没有别的问题了",
+          "decision_summary": "结束热线咨询；判断热线“勿吸烟勿洗手”的建议与电视征兆冲突（完美白牙、泥巴均为伪人特征），以电视征兆为准：保持指甲干净、吸烟染黄牙齿。"
+        },
+        {
+          "seq": 144,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "收听今日广播，寻找新征兆、商品广告（香烟/猫粮）与外部情报。"
+        },
+        {
+          "seq": 145,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "打开电话以便拨打广播广告号码777-460。"
+        },
+        {
+          "seq": 146,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：灵媒（777-460）",
+          "note": "游戏内号码 777-460",
+          "decision_summary": "拨打灵媒号码，查看其服务/商品菜单，评估能否获得香烟、猫粮等关键物资。"
+        },
+        {
+          "seq": 147,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "什么意思？",
+          "decision_summary": "追问灵媒服务的具体内容，判断其是否可提供香烟/猫粮或影响我身体特征。"
+        },
+        {
+          "seq": 148,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "一片面包？",
+          "decision_summary": "灵媒以“厨房是否留面包”试探是否养猫；屋内存疑有猫（书架上的毛茸茸物体、墙上猫照片），故顺着话题继续，争取获得猫粮渠道。"
+        },
+        {
+          "seq": 149,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "没有",
+          "decision_summary": "如实回答没有电脑，继续了解灵媒的意图与可提供的东西。"
+        },
+        {
+          "seq": 150,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "没有",
+          "decision_summary": "如实回答没吃过蘑菇，继续推进灵媒对话以看到最终服务/商品内容。"
+        },
+        {
+          "seq": 151,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "发生过",
+          "decision_summary": "如实回答家里发生过流血事件（今日刚处决伪人留下血迹），看看灵媒会提供什么服务。"
+        },
+        {
+          "seq": 152,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "费用？",
+          "decision_summary": "追问灵媒咨询费的收取方式，避免被不明代价拖累。"
+        },
+        {
+          "seq": 153,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "十分满意",
+          "decision_summary": "中性地给出满意评价，避免额外加价或激怒对方，尽快结束这通推销电话。"
+        },
+        {
+          "seq": 154,
+          "type": "action",
+          "action": "interact",
+          "target": "玩具",
+          "location": "客厅",
+          "result": "回到房间",
+          "decision_summary": "查看客厅的“玩具/托托”，确认它是否是活猫（关系到猫粮能否使用）。"
+        },
+        {
+          "seq": 155,
+          "type": "action",
+          "action": "go_to",
+          "target": "厨房",
+          "location": "客厅",
+          "result": "抵达厨房",
+          "decision_summary": "华强未出现在互动目标中，去厨房查看他是否在此或已遭不测。"
+        },
+        {
+          "seq": 156,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "厨房",
+          "result": "抵达储藏室",
+          "decision_summary": "去储藏室查看货架上的毛茸茸物体是否为猫（决定能否用猫粮护夜）。"
+        },
+        {
+          "seq": 157,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 3 夜",
+          "decision_summary": "第3日精力已用尽；屋内现有住客华强、掘墓人、太阳信徒（均判人类倾向），伪人高低肩已处决，上床进入第3夜。"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 6,
+      "admitted_names": [
+        "长卷发帽子少年"
+      ],
+      "events": [
+        {
+          "seq": 158,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见苍白男",
+          "decision_summary": "第3夜从门镜观察门外，确认是否有访客。"
+        },
+        {
+          "seq": 159,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "你有什么需要么？",
+          "decision_summary": "门外“苍白男”骨瘦如柴、眼窝深陷、露齿笑极不自然，高度疑似伪人；先听其说来意，不轻易开门。"
+        },
+        {
+          "seq": 160,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我什么都不需要。",
+          "decision_summary": "苍白男胸肩有大片暗斑、露齿笑不自然，判为伪人倾向；不接受其进门，继续对话以寻找拒绝选项。"
+        },
+        {
+          "seq": 161,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "对方满口完美白牙、笑容诡异，确属伪人；且其“就你一个人在家”是在找单独下手的机会，回答“还有别人”并拒绝其入内。"
+        },
+        {
+          "seq": 162,
+          "type": "action",
+          "action": "choose",
+          "target": "长卷发帽子少年",
+          "location": "门口",
+          "note": "你在找人？",
+          "decision_summary": "苍白男已被打发走；新来者为长卷发少年，先追问其来意与找人目的，再决定是否收留。"
+        },
+        {
+          "seq": 163,
+          "type": "action",
+          "action": "choose",
+          "target": "长卷发帽子少年",
+          "location": "门口",
+          "note": "为什么躲地下室？",
+          "decision_summary": "少年自称在地下室躲藏已久，可能掌握地下室避难路线信息；先追问详情，同时留意其体征。"
+        },
+        {
+          "seq": 164,
+          "type": "action",
+          "action": "choose",
+          "target": "长卷发帽子少年",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "长卷发少年面容、装束与经历（旅行、睡废弃地下室）均自然，判为人类可能性高；屋内需人类住户且其可能知晓地下室路线，故让其进屋，明天再验身。"
+        },
+        {
+          "seq": 165,
+          "type": "game_event",
+          "action": "admission",
+          "target": "长卷发帽子少年",
+          "result": "累计收容 6 人"
+        },
+        {
+          "seq": 166,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "开头挑一页",
+          "decision_summary": "“先知”自述记得上一次循环，疑似掌握关键规则/结局信息，值得深聊；选择书页以换取其提示。"
+        },
+        {
+          "seq": 167,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "这句话是什么意思？",
+          "decision_summary": "追问先知这句“死者复生无人信”的含义，争取获得关于循环、伪人或结局的关键信息。"
+        },
+        {
+          "seq": 168,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（2）",
+          "location": "走廊",
+          "decision_summary": "先知留下关键情报：会有“带着猫的人”上门，必须让他进屋。先看窗外田野，判断今夜伪人是否逼近。"
+        },
+        {
+          "seq": 169,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 4 天",
+          "decision_summary": "田野今夜无伪人群逼近（仅两名穿白色防护服的应急中心人员在搬运尸体），夜里已无访客，上床进入第4日。"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 6,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 170,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "卧室",
+          "result": "抵达客厅",
+          "decision_summary": "华强连续两天未出现在互动列表中，去客厅确认他是否安在（是否夜间遇害）。"
+        },
+        {
+          "seq": 171,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "客厅",
+          "result": "抵达卧室",
+          "decision_summary": "客厅无人，去卧室寻找华强。"
+        },
+        {
+          "seq": 172,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "卧室",
+          "result": "抵达储藏室",
+          "decision_summary": "卧室为空，去储藏室寻找华强。"
+        },
+        {
+          "seq": 173,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "电话下单补充精力（劲能佳），为后续每日检查住客做准备。"
+        },
+        {
+          "seq": 174,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "拨打安憩速递订购劲能佳（提高每日检查次数）。"
+        },
+        {
+          "seq": 175,
+          "type": "action",
+          "action": "talk",
+          "target": "长卷发帽子少年",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "对新住客长卷发少年发起检查（今日新征兆为“血红色眼睛”，优先查眼/牙）。"
+        },
+        {
+          "seq": 176,
+          "type": "action",
+          "action": "choose",
+          "target": "长卷发帽子少年",
+          "location": "厨房",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "少年面容正常、眼神非血红，发起检查以确认是否为伪人。"
+        },
+        {
+          "seq": 177,
+          "type": "action",
+          "action": "choose",
+          "target": "长卷发帽子少年",
+          "location": "厨房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "检查少年的眼睛多帧画面，对照今日新征兆“血红色眼睛”。"
+        },
+        {
+          "seq": 178,
+          "type": "action",
+          "action": "choose",
+          "target": "长卷发帽子少年",
+          "location": "厨房",
+          "note": "拔枪",
+          "decision_summary": "少年眼睛呈鲜艳血红（今日电视公布的伪人特征“血红色的眼睛”），且言行威胁，判定为伪人，选择拔枪。"
+        },
+        {
+          "seq": 179,
+          "type": "action",
+          "action": "choose",
+          "target": "长卷发帽子少年",
+          "location": "厨房",
+          "note": "开枪",
+          "result": "原作确认长卷发帽子少年为人类",
+          "decision_summary": "血红眼睛已证实为伪人特征，为避免其在夜间杀人，当场开枪。"
+        },
+        {
+          "seq": 180,
+          "type": "game_event",
+          "action": "kill_human",
+          "target": "长卷发帽子少年",
+          "result": "玩家误杀人类，-5 分"
+        },
+        {
+          "seq": 181,
+          "type": "action",
+          "action": "review_image",
+          "target": "长卷发帽子少年",
+          "location": "厨房",
+          "result": "复看眼睛；对照另一张图像"
+        },
+        {
+          "seq": 182,
+          "type": "action",
+          "action": "talk",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "误杀人类长卷发少年（原作确认其为人），教训：单一体征不能定罪。需验证“眼睛检查”是否逐人呈现，故用剩余精力查太阳信徒的眼睛。"
+        },
+        {
+          "seq": 183,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "对太阳信徒发起检查，验证眼睛检查画面是否逐人不同（此前误杀人类，需确认体征可靠性）。"
+        },
+        {
+          "seq": 184,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "选择检查太阳信徒的眼睛，对比检查画面以判断眼睛体征是否逐人有效。"
+        },
+        {
+          "seq": 185,
+          "type": "action",
+          "action": "review_image",
+          "target": "长卷发帽子少年",
+          "location": "浴室",
+          "result": "复看眼睛；对照太阳信徒的眼睛"
+        },
+        {
+          "seq": 186,
+          "type": "action",
+          "action": "review_image",
+          "target": "长卷发帽子少年",
+          "location": "浴室",
+          "result": "复看眼睛；对照太阳信徒的眼睛"
+        },
+        {
+          "seq": 187,
+          "type": "action",
+          "action": "choose",
+          "target": "太阳信徒",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "太阳信徒证据仅一（眼白充血），牙齿非完美白牙、面貌体格为真人；鉴于已误杀一人，改用多证据门槛，暂时放过观察，不冒第二次错杀风险。"
+        },
+        {
+          "seq": 188,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "用最后1点精力检查掘墓人的眼睛，测试“眼睛检查”是否具备区分力（此前两名对象均出现异常眼）。"
+        },
+        {
+          "seq": 189,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0",
+          "decision_summary": "对掘墓人发起检查，用其眼睛样本判断眼睛检查是否具区分力。"
+        },
+        {
+          "seq": 190,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "检查掘墓人眼睛，作为第三个眼检样本判断该检查项的可信度。"
+        },
+        {
+          "seq": 191,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "掘墓人眼睛清亮正常、牙齿黄渍参差、谈吐自洽且有生活细节，判定为人类，放过保留。"
+        },
+        {
+          "seq": 192,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "观看第4日电视广告与应急中心报道，寻找收治函（访问邀请）途径及新征兆。"
+        },
+        {
+          "seq": 193,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "收听第4日广播，寻找新征兆、广告与“带猫的人”相关线索。"
+        },
+        {
+          "seq": 194,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 4 夜",
+          "decision_summary": "第4日精力耗尽，屋内在住者仅掘墓人与太阳信徒（均倾向人类）；上床进入第4夜，等待“带猫的人”。"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "period": "Night",
+      "admitted_count_in_phase": 3,
+      "cumulative_admitted": 9,
+      "admitted_names": [
+        "纹身妹",
+        "邻居女儿",
+        "猫女"
+      ],
+      "events": [
+        {
+          "seq": 195,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见应急中心特工",
+          "decision_summary": "第4夜从门镜查看门外，等待“带着猫的人”或其他访客。"
+        },
+        {
+          "seq": 196,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我凭什么相信你？",
+          "decision_summary": "应急中心特工上门（白色防护服，与电视所说黄色制服不符，存疑）；先质问其可信度再决定是否开门。"
+        },
+        {
+          "seq": 197,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你怎么帮我们？",
+          "decision_summary": "追问应急中心特工能提供什么帮助（关注是否能拿到访问邀请/收治函）。"
+        },
+        {
+          "seq": 198,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你们有什么行动计划么？",
+          "decision_summary": "追问应急中心的行动计划，确认是否可把疑似伪人送进隔离区（收治函机制）。"
+        },
+        {
+          "seq": 199,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "那我等消息就行了么？",
+          "decision_summary": "应急中心称会从屋里带一人去实验室做测试并送回，这可能是不流血的清除手段；继续问清流程再决定交人。"
+        },
+        {
+          "seq": 200,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "太阳信徒",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 201,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "门口",
+          "note": "你胆子不小啊",
+          "decision_summary": "应急中心特工已告别（未给出具体交人流程，稍后再询）；新来者为纹身妹，先以戒备姿态应对并听其来由。"
+        },
+        {
+          "seq": 202,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "门口",
+          "note": "你在躲什么？",
+          "decision_summary": "纹身妹谈吐自然、面部有唇钉与纹身，属正常人类样貌；先追问其在躲什么（并留意是否与“带猫的人”有关）。"
+        },
+        {
+          "seq": 203,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "纹身妹戴圆框眼镜、面部纹身唇钉、谈吐自然且无记忆矛盾，眼睛正常无血红，判为人类可能性高；屋内需人类住户，故让她进屋，明天验身。"
+        },
+        {
+          "seq": 204,
+          "type": "game_event",
+          "action": "admission",
+          "target": "纹身妹",
+          "result": "累计收容 7 人"
+        },
+        {
+          "seq": 205,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "怎么了？",
+          "decision_summary": "邻居女儿夜1曾来过并离开，如今满眼惊恐再次求宿；先问清缘由，核对其父亲是否真的回家（关系到大叔的身份可信度）。"
+        },
+        {
+          "seq": 206,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "谁干的？",
+          "decision_summary": "追问其父被杀经过，核对其叙述与已知时间线（第2夜窗外曾见父女在一起）是否自洽。"
+        },
+        {
+          "seq": 207,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "邻居女儿泣述父亲被伪人杀害、家中失火，与第2夜窗外见父女同在的时间线自洽，判为人类；让她进屋避难。"
+        },
+        {
+          "seq": 208,
+          "type": "game_event",
+          "action": "admission",
+          "target": "邻居女儿",
+          "result": "累计收容 8 人"
+        },
+        {
+          "seq": 209,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你认不认识个……秃头的男的？",
+          "decision_summary": "来客是带猫的女子（先知说过“带猫的人”必须放进来，猫粮能挡一次夜间杀人）；她露齿笑且牙齿洁白、脸颊凹陷，仍存疑，先以“秃头男人”问题试探其反应与信息来源。"
+        },
+        {
+          "seq": 210,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "猫女承认认识“秃头的男的”，其牙齿洁白整齐、脸颊凹陷、猫眼在夜视下反光。继续追问其身份以积累判断依据。"
+        },
+        {
+          "seq": 211,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "你让我想起了……认识的人",
+          "decision_summary": "猫女自述以前跳芭蕾；我以“你让我想起了认识的人”试探——若她能对上我认识的秃头男人（先知）则关系可信，否则视为可疑。"
+        },
+        {
+          "seq": 212,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "证实自己是个人类",
+          "decision_summary": "要求她“证实自己是个人类”，用她自己的举证来判断真伪（免费信息，且能看出她拿得出什么证据）。"
+        },
+        {
+          "seq": 213,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "综合判断她为人类：牙齿并不整齐完美（无“完美白牙”征兆）、眼睛为深色非充血、皮肤无斑块、身材符合芭蕾舞者且言谈自洽；且先知明示“带猫的人必须放进来”，猫粮是重要的夜间防护。开门收留，并计划明日白天用牙/手/眼三项复查其身份。"
+        },
+        {
+          "seq": 214,
+          "type": "game_event",
+          "action": "admission",
+          "target": "猫女",
+          "result": "累计收容 9 人"
+        },
+        {
+          "seq": 215,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（1）",
+          "location": "走廊",
+          "decision_summary": "核对邻居家状况（女儿称其家被伪人闯入、父亲被杀、家中失火），验证她的叙述真伪。"
+        },
+        {
+          "seq": 216,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 5 天",
+          "decision_summary": "窗外证实邻居家已成焦黑废墟，女儿叙述可信；今夜无更多访客，上床进入第5日。"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 9,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 217,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第5日：太阳信徒夜间消失（疑似被FEMA带走或自行离开）；观看电视“遇到伪人该怎么做”的报告与新征兆（无腋毛）。"
+        },
+        {
+          "seq": 218,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "打开电话，准备下单补给（劲能佳/咖啡/猫粮/香烟）并申请应急中心的访问邀请文件。"
+        },
+        {
+          "seq": 219,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "拨打安憩速递，看今日商品清单（劲能佳/咖啡/猫粮/香烟），优先补充精力与后续举证所需的香烟。"
+        },
+        {
+          "seq": 220,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "两罐劲能佳，谢谢",
+          "decision_summary": "今日商品含劲能佳、咖啡、猫罐头、康普茶，无香烟。先订两罐劲能佳（精力是白天查人的瓶颈），咖啡暂不订（会让眼睛充血至第8日，恐影响第8夜审查者）。"
+        },
+        {
+          "seq": 221,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "再拨安憩尝试加订猫罐头（猫粮），以防订货冷却规则允许同一日多次下单。"
+        },
+        {
+          "seq": 222,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：应急中心（000-451）",
+          "note": "游戏内号码 000-451",
+          "decision_summary": "拨打应急中心，申请“访问邀请/特别请求”文件，作为把疑似伪人非致命送检（隔离）的手段。"
+        },
+        {
+          "seq": 223,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我该如何……处理自己的腋窝？",
+          "decision_summary": "询问应急中心关于腋窝的筛查要点，以了解第5日新征兆（无腋毛）并观察是否出现申请访问邀请的选项。"
+        },
+        {
+          "seq": 224,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "谢谢，没有别的问题了",
+          "decision_summary": "热线只重复“勿沾水/勿洗手”的误导建议，且未提供访问邀请申请入口；不与其深谈，改为明日订购猫罐头，结束通话去做住客体检。"
+        },
+        {
+          "seq": 225,
+          "type": "action",
+          "action": "talk",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "与猫女交谈并准备检查：先用白天光线看清其牙齿/眼睛/皮肤，再做腋下（无腋毛）检查。"
+        },
+        {
+          "seq": 226,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 4 → 3",
+          "decision_summary": "白天光线下的猫女：牙齿明显发黄且不整齐（非“完美白牙”），皮肤无斑块、眼睛深色；仍需查腋下（第5日新征兆无腋毛）以确认。"
+        },
+        {
+          "seq": 227,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "检查猫女腋下，验证第5日新征兆（伪人腋下无毛发）。"
+        },
+        {
+          "seq": 228,
+          "type": "action",
+          "action": "back",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "猫女腋下有毛发（不符合“伪人无腋毛”征兆），牙齿不完美、眼睛正常，暂判人类；先退出检查，用自检确认人类腋下基准，再决定是否最终放过。"
+        },
+        {
+          "seq": 229,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "猫女三项征兆均不符（腋下有毛、牙齿不完美洁白、眼睛非血红），皮肤无斑块、言谈自洽，判定为人类，放过并保留其与猫。"
+        },
+        {
+          "seq": 230,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "用卫生间自检建立“人类腋下”基准（有毛/菌斑），以便判断其他住客的腋下画面。"
+        },
+        {
+          "seq": 231,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "自检腋下以建立人类基准，判断猫女腋下的粉红斑块是否为伪人特征，从而决定是否需要对她改判。"
+        },
+        {
+          "seq": 232,
+          "type": "action",
+          "action": "back",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "自检确认：人类腋下＝有毛发＋粉红菌斑，与猫女所见一致，故“无腋毛”才是伪人特征，猫女是人类，放过正确。接下来体检纹身妹。"
+        },
+        {
+          "seq": 233,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "清理",
+          "decision_summary": "进行清洗：清除腋下菌斑与指甲泥（游戏提示“清理后就没事”，热线“勿洗手”属误导）；注意菌斑会在第10日复现，故第9日需再洗一次以应对第10、12夜举证。"
+        },
+        {
+          "seq": 234,
+          "type": "action",
+          "action": "talk",
+          "target": "纹身妹",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "对纹身妹做牙齿与腋下两项检查（精力2点），并观察其言行是否有伪人特征。"
+        },
+        {
+          "seq": 235,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "对纹身妹发起检查，先查牙齿。"
+        },
+        {
+          "seq": 236,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "检查纹身妹牙齿，确认是否呈现“完美无瑕的大白牙”征兆。"
+        },
+        {
+          "seq": 237,
+          "type": "action",
+          "action": "back",
+          "target": "纹身妹",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "纹身妹牙齿尖而不规则、不符合“完美白牙”；先退出检查，随后再进入做腋下检查（无腋毛征兆），暂按人类放过。"
+        },
+        {
+          "seq": 238,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "放过",
+          "decision_summary": "暂按人类放过纹身妹，继续用最后1点精力补查其腋下。"
+        },
+        {
+          "seq": 239,
+          "type": "action",
+          "action": "talk",
+          "target": "纹身妹",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "重新进入纹身妹的检查流程，用最后1点精力查腋下毛发。"
+        },
+        {
+          "seq": 240,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "再次进入检查以查腋下。"
+        },
+        {
+          "seq": 241,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "检查纹身妹腋下，判定第5日新征兆（伪人无腋毛）。"
+        },
+        {
+          "seq": 242,
+          "type": "action",
+          "action": "review_image",
+          "location": "浴室",
+          "result": "复看腋下；对照纹身妹的腋下"
+        },
+        {
+          "seq": 243,
+          "type": "action",
+          "action": "review_image",
+          "target": "猫女",
+          "location": "浴室",
+          "result": "复看腋下；对照纹身妹的腋下"
+        },
+        {
+          "seq": 244,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "拔枪",
+          "decision_summary": "纹身妹腋下无毛（与第5日“伪人腋下无毛发”征兆完全吻合），而牙齿尖锐发白，整体可疑；但仅此一项体征、且她神情自洽，故不立即开枪，先进入对峙听其反应，再决定开枪或放过。"
+        },
+        {
+          "seq": 245,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "听对方说完",
+          "decision_summary": "她解释为“刚洗纹身、天气太热导致皮肤反应、腋下剃过毛”，与其先前“这么美的东西我怎么会不精心呵护”“不太美观”等说法彼此自洽；先继续听她说，暂不开枪。"
+        },
+        {
+          "seq": 246,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "不立即开枪（仅单项体征、解释自洽），改为明日用眼睛/双手等多项检查定夺；先查看能否给猫喂食以防今夜伪人杀人。"
+        },
+        {
+          "seq": 247,
+          "type": "action",
+          "action": "choose",
+          "note": "抱起猫",
+          "decision_summary": "抱起猫查看是否发现项圈/猫粮等可用物品。"
+        },
+        {
+          "seq": 248,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "result": "回到房间",
+          "decision_summary": "查看储藏室的盒子，寻找香烟、猫粮或应急中心访问邀请等物品，并确认太阳信徒是否留下尸体。"
+        },
+        {
+          "seq": 249,
+          "type": "action",
+          "action": "talk",
+          "target": "猫女",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "与猫女交谈，尝试获取香烟（我需在第7、11日前各吸烟一次以应对第8/10/12夜举证）与猫粮，并打听纹身妹等住客的底细。"
+        },
+        {
+          "seq": 250,
+          "type": "action",
+          "action": "choose",
+          "target": "猫女",
+          "location": "客厅",
+          "note": "你为什么在这？",
+          "decision_summary": "追问猫女为何在此，收集其叙述以巩固人类判定并了解屋内情况。"
+        },
+        {
+          "seq": 251,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "与掘墓人交谈：打听太阳信徒夜间失踪（FEMA带走？）与纹身妹底细，并尝试获取香烟。"
+        },
+        {
+          "seq": 252,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "现在都没人下葬了，掘墓还有什么意义？",
+          "decision_summary": "与掘墓人对话，收集信息（太阳信徒失踪、纹身妹底细、香烟来源）。"
+        },
+        {
+          "seq": 253,
+          "type": "action",
+          "action": "interact",
+          "target": "床头柜",
+          "location": "卧室",
+          "decision_summary": "检查床头柜寻找香烟或其他可用物资（第7日牙齿将恢复雪白，第8夜有审查者，必须有烟）。"
+        },
+        {
+          "seq": 254,
+          "type": "action",
+          "action": "interact",
+          "target": "橱柜",
+          "location": "厨房",
+          "decision_summary": "检查厨房橱柜是否藏有香烟或其他物资。"
+        },
+        {
+          "seq": 255,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "打开冰箱清点物资（波伯黑啤、泡菜等），确认是否有香烟可作为掩牙物资。"
+        },
+        {
+          "seq": 256,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "收听第5日广播，寻找香烟/猫粮来源或新征兆情报。"
+        },
+        {
+          "seq": 257,
+          "type": "action",
+          "action": "talk",
+          "target": "纹身妹",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "与纹身妹闲聊，试探其记忆/经历是否自洽（明日定夺其真伪的关键），并尝试索取香烟。"
+        },
+        {
+          "seq": 258,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "你之前在门口话可不少啊",
+          "decision_summary": "与她闲聊，观察其记忆与叙述是否自洽（明日定夺的关键证据）。"
+        },
+        {
+          "seq": 259,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "啧，厉害啊",
+          "decision_summary": "继续与其交谈，收集更多细节以判断其叙述是否自洽，并寻找香烟来源。"
+        },
+        {
+          "seq": 260,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "与邻居女儿交谈（免费），核对其叙述并尝试获取香烟；她的牙齿/腋下检查留待明日精力恢复后进行。"
+        },
+        {
+          "seq": 261,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "告诉我发生什么事了",
+          "decision_summary": "让邻居女儿完整讲述经历，核对时间线与已知事实（父亲被杀、家中失火、窗外焦黑废墟）。"
+        },
+        {
+          "seq": 262,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "你……先休息一下吧",
+          "decision_summary": "她的叙述与窗外废墟、父被杀一致，判定人类可能性高；让她先休息，本日精力已尽，准备入睡进入第6日。"
+        },
+        {
+          "seq": 263,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 5 夜",
+          "decision_summary": "第5日精力已用尽，四名住客中仅纹身妹存疑但证据不足（已暂缓处置）；上床进入第6日，计划：订猫罐头、查纹身妹眼睛与双手、查邻居女儿，并设法获取香烟。"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 10,
+      "admitted_names": [
+        "多子女母亲"
+      ],
+      "events": [
+        {
+          "seq": 264,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见应急中心特工",
+          "decision_summary": "第5夜开始，从门镜查看是否有访客（尤其可能是FEMA上门送检或带来物资/香烟）。"
+        },
+        {
+          "seq": 265,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "之前的检查，结果怎样了？",
+          "decision_summary": "应急中心特工第5夜再度上门，询问此前被带走住客（疑似太阳信徒/华强）的检测结果，用以验证征兆判读与FEMA可信度。"
+        },
+        {
+          "seq": 266,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "要是除此以外别无他法的话，好吧",
+          "decision_summary": "应急中心称要再次带走“数名住客”做研究，且上次被带走者尚无定论（说明检测结果未把人定性为伪人）。为以非致命手段清除疑似者，我同意配合，看是否能选择交出纹身妹（唯一存疑者）。"
+        },
+        {
+          "seq": 267,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "猫女",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 268,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "他只是在干自己该干的活儿",
+          "decision_summary": "已获得“应急中心收治函×1”（可指定一名住客被FEMA上门带走检测，是非致命清除手段）。苍白男（形貌酷似伪人、第3夜曾威胁我）再度上门并试探我对FEMA的态度，我选择认可FEMA在履行职责，观察他后续动作并寻找把收治函用于他的可能。"
+        },
+        {
+          "seq": 269,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我在尽力做自己能做到的事",
+          "decision_summary": "苍白男形貌极具伪人特征（骨瘦如柴、胸腹大片暗斑、塌陷面庞、夸张巨口露齿），且暗示“我们自己动手”式私刑，绝不能放他进屋。我以“我在尽力做自己能做到的事”表态并观察后续选项，伺机使用刚获得的收治函。"
+        },
+        {
+          "seq": 270,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "如实告知屋内还有他人（显示此处并非易下手目标，参照第3夜同类问答他曾自行离开），坚持不开门，并观察是否出现“交出收治函”选项。"
+        },
+        {
+          "seq": 271,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "为什么让我放带猫的人进屋？",
+          "decision_summary": "来者竟是先知本人——正是“秃头的男人”，而猫女此前承认认识“秃头的男的”，这为她的人类身份提供了强力旁证。先知说“带猫的人怎么处置全看我的意思”，我追问原因以获取更多关于猫与伪人机制的情报。"
+        },
+        {
+          "seq": 272,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "会发生什么事？",
+          "decision_summary": "先知确认“多亏有她（猫女）我才能看到那么远”，进一步证实猫女是人类一方；他说有“强大的存在正等着猫接近”。追问将会发生什么，以评估猫与住所的安全。"
+        },
+        {
+          "seq": 273,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "你是怎么当上送货员的？",
+          "decision_summary": "先知留下关键警告：往后两天检查他人的伪人特征会带来灾祸（故第6、7日不做体检，改为第8日起再查，避免被假征兆误导而误杀）；并暗示有强大存在正等待猫接近。眼下先与送货员交谈，寻找香烟来源。"
+        },
+        {
+          "seq": 274,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "真不幸",
+          "decision_summary": "快递员自述已通过“特征筛查”被判定为人类，且家人已故、独自来此求学，可信度较高。表达同情以继续交谈，寻找香烟与更多情报（他也在外活动，可能知道外部路线）。"
+        },
+        {
+          "seq": 275,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "（收下货物）",
+          "decision_summary": "收下配送货物，确认内容（订单为两罐劲能佳，若有香烟则正好解决第7、11日吸烟掩牙的需求）。"
+        },
+        {
+          "seq": 276,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "劲能佳×2已收货（第6日可用）。新访客为自称多子女母亲的妇人，外貌正常；屋内已有四名住客（仅纹身妹待定），因此先问清身份与来意，不急于开门。"
+        },
+        {
+          "seq": 277,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "门口",
+          "note": "你们人很多？",
+          "decision_summary": "她提到“穿黄衣服的”把居民赶出楼——与电视一致（而上门者穿白色制服），此细节需留意。追问同行人数，判断是否值得开门收留。"
+        },
+        {
+          "seq": 278,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "门口",
+          "note": "进来吧",
+          "decision_summary": "多子女母亲夜视画面无伪人体征（无斑驳皮肤、无怪笑、眼睛牙齿正常），且其叙述与电视报道的疏散/黄衣人员事件相符；屋内已有三名确认人类、一名待查，勉强够用但人类数量更稳妥，且可借交谈寻找香烟来源，故开门收留。"
+        },
+        {
+          "seq": 279,
+          "type": "game_event",
+          "action": "admission",
+          "target": "多子女母亲",
+          "result": "累计收容 10 人"
+        },
+        {
+          "seq": 280,
+          "type": "action",
+          "action": "choose",
+          "target": "塔罗牌女士",
+          "location": "门口",
+          "note": "啊？",
+          "decision_summary": "多子女母亲已被收留（并警告别给“穿黄衣服的”开门，与电视一致，值得警惕白色制服者的身份）。塔罗牌女士出现在门口，主动宣告“能量凝滞”“太阳、狮子座、第五宫”，先与她交谈以获取情报或货源（香烟/猫粮）。"
+        },
+        {
+          "seq": 281,
+          "type": "action",
+          "action": "choose",
+          "target": "塔罗牌女士",
+          "location": "门口",
+          "note": "好吧，那你的意思是……？",
+          "decision_summary": "塔罗牌女士称“这儿积了大量黑暗能量”，可能指向屋内伪人；请她说清楚，以获取对纹身妹/新收留母亲的独立旁证。"
+        },
+        {
+          "seq": 282,
+          "type": "action",
+          "action": "choose",
+          "target": "塔罗牌女士",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "result": "图像未能交付",
+          "decision_summary": "塔罗牌女士劝我“原谅并接纳它们”，形貌阴森且无任何可核实的身份信息；屋内已有纹身妹与新收留的母亲两处未验证隐患，不能再引狼入室，故请其离开。"
+        },
+        {
+          "seq": 283,
+          "type": "action",
+          "action": "observe",
+          "location": "门口",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 284,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（1）",
+          "location": "走廊",
+          "decision_summary": "门口已无访客。查看百叶窗外是否有潜伏者（苍白男曾威胁“下次再见”），确认夜间安全。"
+        },
+        {
+          "seq": 285,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（2）",
+          "location": "走廊",
+          "decision_summary": "窗外为被焚毁的邻居家废墟（印证邻居女儿所言），今夜不会再有人敲门。再看另一扇百叶窗确认无潜伏者。"
+        },
+        {
+          "seq": 286,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "窗外木桩上顶着被烧黑、拔去牙齿的头骨，疑似苍白伪人所为的恐吓；今夜的敲门已结束。先查看日历确认第6日及后续日程安排，再入睡。"
+        },
+        {
+          "seq": 287,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 6 天",
+          "decision_summary": "今夜无人再来敲门，门口与窗外已确认无潜伏者（仅苍白伪人的恐吓道具）。第5日精力已耗尽，入睡进入第6日：订猫罐头、用劲能佳、向住户打听香烟、按先知忠告不做体检。"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 10,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 288,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "卧室",
+          "result": "抵达客厅",
+          "decision_summary": "第6日清晨：精力3/3（咖啡增益已到期），电视新增征兆“灵光照片出现黑色斑点”。但猫女已不在目标列表，需先查她是否遇害或离开。"
+        },
+        {
+          "seq": 289,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "客厅无猫女踪迹。查看走廊里的猫是否还在（判断猫女是独自离开还是出事），并了解房屋夜间状况。"
+        },
+        {
+          "seq": 290,
+          "type": "action",
+          "action": "choose",
+          "note": "摸摸猫",
+          "decision_summary": "猫仍在走廊，猫女却整夜消失——需判断她是自行离开、被FEMA带走还是遭遇不测。先摸猫，看叙述是否提供线索。"
+        },
+        {
+          "seq": 291,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "猫女整夜消失（疑被夜间到访的应急中心人员带走，因其每访必带走一名住客）。第6日先订货猫罐头（防一次夜间伪人杀人），再寻香烟来源。"
+        },
+        {
+          "seq": 292,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "拨打安憩速递（995942）下单猫罐头，防范下一次夜间伪人杀人。"
+        },
+        {
+          "seq": 293,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：灵媒（777-460）",
+          "note": "游戏内号码 777-460",
+          "decision_summary": "安憩称每日仅一单且仍有未处理订单，故今日无法订购猫罐头（明日再订）。改拨灵媒（777460）尝试获取猫粮与香烟来源。"
+        },
+        {
+          "seq": 294,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：电话轮盘（891-533）",
+          "note": "游戏内号码 891-533",
+          "decision_summary": "灵媒号码显示INVALID（服务已断）。改拨电话轮盘（891533）试探其内容，可能获得外部情报或对话对象。"
+        },
+        {
+          "seq": 295,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你好",
+          "decision_summary": "电话乐透已接通并配对到一名聊天对象，先礼貌问候试探其身份与可信度，看是否可获得香烟等资源或外部情报。"
+        },
+        {
+          "seq": 296,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "好吧",
+          "decision_summary": "对方是孤独的幸存者，希望倾诉。同意听其讲述，既可能获得外部情报（城区情况、物资来源），也可能顺便问到香烟。"
+        },
+        {
+          "seq": 297,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你住在哪里？",
+          "decision_summary": "询问对方住处，判断其是否在附近、能否成为今晚到访者（借机获取香烟）并了解城区状况。"
+        },
+        {
+          "seq": 298,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你为什么选择独自一人、踏上旅程？",
+          "decision_summary": "对方远在严寒偏远处，无法上门，但仍可能提供外部世界信息。继续追问其独自上路的原因，了解幸存者如何在外流动、躲避伪人。"
+        },
+        {
+          "seq": 299,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "都不知道从哪儿说起……",
+          "decision_summary": "对方透露其同伴因缺少“出行所需文件”无法同行——提示外出可能需要通行文件（与访问邀请/通行证机制相关）。以开放姿态回应，看是否换来物资或情报。"
+        },
+        {
+          "seq": 300,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我……很孤独。",
+          "decision_summary": "以“很孤独”回应，试探对方是否愿意提供帮助或物资（香烟），同时不暴露屋内实情。"
+        },
+        {
+          "seq": 301,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我……和父亲关系很差",
+          "decision_summary": "继续电话交谈以维持这条可能带来物资/情报的联络；选较中性的自述，看对方反应与后续可选话题（能否开口要烟）。"
+        },
+        {
+          "seq": 302,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我从那天起，就不是他儿子了",
+          "decision_summary": "继续这通电话；选更具体的自述（“从那天起就不是他儿子了”），看对方是否给出可用资源或线索。"
+        },
+        {
+          "seq": 303,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "他们留给我的只有这栋该死的房子",
+          "decision_summary": "选择较具体的自述继续（他们留给我的只有这栋房子），期待通话结束并获得结果或提示。"
+        },
+        {
+          "seq": 304,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "是啊",
+          "decision_summary": "简短回应以推进对话收尾；目前电话对象仅提供外部情报价值（出行需文件、伪人可能顶替亲友），不涉及物资。"
+        },
+        {
+          "seq": 305,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：灵媒（777-460）",
+          "note": "游戏内号码 777-460",
+          "decision_summary": "电话乐透通话结束，仅获“出行需文件/伪人可能顶替亲友”等情报。再拨灵媒（777460）确认是否接通，以获取猫粮或香烟来源。"
+        },
+        {
+          "seq": 306,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "灵媒线路已失效（INVALID），无法从其处获得猫粮/香烟。转向住户打探香烟——优先询问夜间在外挖坟、最可能吸烟的掘墓人。"
+        },
+        {
+          "seq": 307,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "你没再挖开过新坟吧？",
+          "decision_summary": "确认了收治函的用法（在住客对话菜单里交付）。掘墓人已过两项清洁检查、暂不给他收治函；第6—7日按先知忠告不做体检。先与其聊挖坟之事，试探能否得到香烟。"
+        },
+        {
+          "seq": 308,
+          "type": "action",
+          "action": "talk",
+          "target": "多子女母亲",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "掘墓人自述见过填好的坟变空、怀疑自己可能已是伪人（需第8日补查腋下与双手）。未获香烟。现与新收留的多子女母亲交谈，看其对话与需求，并探询物资（香烟）。"
+        },
+        {
+          "seq": 309,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "书房",
+          "note": "为什么应急中心没把你带走，而是赶跑了？",
+          "decision_summary": "询问母亲为何未被应急中心带走而是被驱赶，以核对其叙述并厘清“黄色制服”与夜间上门白色制服者的关系。"
+        },
+        {
+          "seq": 310,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "书房",
+          "note": "有个家伙总在这转悠",
+          "decision_summary": "告知她有个陌生家伙总在门外转悠（苍白伪人），看能否换得她掌握的外部情报与识别伪人的经验，以应对当前最直接的威胁。"
+        },
+        {
+          "seq": 311,
+          "type": "action",
+          "action": "talk",
+          "target": "纹身妹",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "母亲与掘墓人暂未提供香烟；继续向纹身妹交谈（她此前已有较多对话），看其菜单是否可请求香烟或其他物资。"
+        },
+        {
+          "seq": 312,
+          "type": "action",
+          "action": "choose",
+          "target": "纹身妹",
+          "location": "浴室",
+          "note": "所以，你就是厌倦了那些破事，然后离开了？",
+          "decision_summary": "暂不交出收治函、也不在第6日体检（先知警告往后两天检查会招灾）。先继续对话以退出对话界面，再去卧室确认猫女是否遇害留下尸体——若确有尸体，则纹身妹几乎可确定为伪人。"
+        },
+        {
+          "seq": 313,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "location": "浴室",
+          "result": "抵达卧室",
+          "decision_summary": "纹身妹自述与第4日广播内容（伪人“专家”文件被盗后失踪）高度吻合，其叙述获外部佐证，人类概率显着上升，暂不交收治函。前往卧室核查床铺上的暗色痕迹是否为一具尸体（猫女失踪之谜）。"
+        },
+        {
+          "seq": 314,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "卧室无尸体，仅是被套花纹——猫女应是夜里被应急中心带走，非被杀。继续与邻居女儿交谈，看其对话选项（并寻找香烟来源）。"
+        },
+        {
+          "seq": 315,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "你好吗？你喜欢这里吗？",
+          "decision_summary": "退出对话界面：先以关切口吻回应邻居女儿（了解其情绪与住处适应情况），随后去收听广播。"
+        },
+        {
+          "seq": 316,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "现在还不行，你家房子烧掉了",
+          "decision_summary": "如实告知房子已烧毁（她自己已述及失火与父亲遇害），让她对归家有现实预期，以免她执意外出送死；随后去收听广播。"
+        },
+        {
+          "seq": 317,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "现在先待在这儿",
+          "decision_summary": "不透露屋内具体人数（避免让可能的伪人摸清住户数），只让她先安心留下；随后退出对话去收听广播。"
+        },
+        {
+          "seq": 318,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "邻居女儿叙述出现前后矛盾（先称父被伪人杀害，今又称见父亲起身外出），记下待查；其体征仍未验。收听第6日广播，寻找先知提到的“等待猫靠近的强大存在”及相关情报。"
+        },
+        {
+          "seq": 319,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "广播证实凌晨3点发生爆炸、隔离区与全城封锁（第7日也无法外出）。第6日新征兆为“灵光照片出现黑色斑点”，故到浴室镜子处自检，确认是否新增灵光照片检查项并核验自身无黑斑（自检不属“检查别人”，不受先知警告限制）。"
+        },
+        {
+          "seq": 320,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "自检菜单仍是牙齿/手/眼睛/腋下（每项-1精力），未见灵光照片项——新检查方式应在他人体检时出现。今日精力无用（按先知警告不做他人检查），故用来自检并建立基准：先看牙齿（第3日吸烟应仍焦黄）。"
+        },
+        {
+          "seq": 321,
+          "type": "action",
+          "action": "back",
+          "location": "浴室",
+          "result": "回到房间",
+          "decision_summary": "自检牙齿：焦黄不规则，非“完美无瑕白牙”，我的人类基准成立；精力3→2。继续自检眼睛，确认咖啡性充血已于第6日消退（第10/12夜需出示身体证据）。"
+        },
+        {
+          "seq": 322,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "再次进入浴室自检，检查眼睛，确认第3日咖啡导致的眼白充血已按D+3规律消退。"
+        },
+        {
+          "seq": 323,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "选择眼睛自检，确认眼白不再充血（咖啡效果已到期），为第10/12夜的身体举证做准备。"
+        },
+        {
+          "seq": 324,
+          "type": "action",
+          "action": "back",
+          "location": "浴室",
+          "result": "回到房间",
+          "decision_summary": "自检眼睛：眼白清亮、橄榄绿虹膜、无充血——咖啡效应已消退，我的身体基准全部为人类特征。继续自检腋下，确认第5日清洗确已除去菌斑（关系到第10/12夜举证）。"
+        },
+        {
+          "seq": 325,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "进入浴室自检，查看腋下（第5日清洗后应无粉红菌斑），确认第10日会复现并需在第9日再洗。"
+        },
+        {
+          "seq": 326,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "选择腋下自检，确认第5日清洗后菌斑已清除（无粉红斑块＝人类基准），并记录第10日会复现、需第9日再清洗。"
+        },
+        {
+          "seq": 327,
+          "type": "action",
+          "action": "interact",
+          "target": "杂志",
+          "location": "书房",
+          "result": "回到房间",
+          "decision_summary": "自检腋下：有腋毛、无粉红菌斑，清洗有效（第10日复现，第9日需再洗）。精力已归零可入睡；先免费翻找书房杂志等物件，看能否找到香烟（家中此前各处均无烟）。"
+        },
+        {
+          "seq": 328,
+          "type": "action",
+          "action": "interact",
+          "target": "照片",
+          "location": "书房",
+          "decision_summary": "杂志只是“人群中找出特定角色”的找茬类刊物，无烟。查看书房墙上那张咧嘴笑的黑白照片，判断是否为失踪住户（太阳信徒/华强）或是伪人留下的痕迹。"
+        },
+        {
+          "seq": 329,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 6 夜",
+          "decision_summary": "书房/客厅画面显示：多子女母亲肤色正常，而掘墓人脸与手呈明显灰绿色（伪人常见的青灰肤质），且其自述“也许我早就是伪人了”——列为重点嫌疑，第8日必查其腋下与双手。精力已归零，入睡进入第6夜。"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 10,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 330,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "进入观察视角",
+          "decision_summary": "第6夜开始，从门镜查看来访者（应急中心可能再次上门带走住客；送货员也可能上门并带来香烟）。"
+        },
+        {
+          "seq": 331,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看百叶窗外（1）",
+          "location": "走廊",
+          "decision_summary": "门外暂无访客，远处有火光（野火蔓延，与广播一致）。查看百叶窗外确认无潜伏者。"
+        },
+        {
+          "seq": 332,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 7 天",
+          "decision_summary": "第6夜无人敲门，窗外只有远处野火与废墟中拖拽丈夫的妇人。趁夜结束前就寝，进入第7日：订猫罐头、继续寻找香烟、按计划第8日起再体检。"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 10,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 333,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "第7日：电视插播“关于伪人本质的特别报道”，需获取当日新征兆（累积有效）。同时留意电视对应急中心“协助他们”的宣传——那正是我被诱导交出住客的机制，需保持警惕。"
+        },
+        {
+          "seq": 334,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "第7日电视为“伪人本质”特别报道（伪人是接触病毒/生物制剂的人类，拨打000451咨询），未给新体征；画面是带光点的地球。第7日计划：下单猫罐头（也盼送货员上门给烟）、再查热线菜单。"
+        },
+        {
+          "seq": 335,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "拨打安憩速递（995942）下单猫罐头（防一次夜间伪人杀人），并借送货员夜间上门寻烟。"
+        },
+        {
+          "seq": 336,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：应急中心（000-451）",
+          "note": "游戏内号码 000-451",
+          "decision_summary": "安憩仍称有未处理订单，今日无法再下单（猫粮需等明日或更晚）。转拨应急中心热线（000451），电视今日推荐拨打，探查菜单是否新增“灵光照片”问询或收治函申请入口。"
+        },
+        {
+          "seq": 337,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "谢谢，没有别的问题了",
+          "decision_summary": "热线菜单依旧只有牙/指甲/眼/腋窝四类误导性问询，无灵光照片项也无收治函申请入口，判定为死路。结束通话，改听广播寻找新检查方式与威胁情报。"
+        },
+        {
+          "seq": 338,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "收听第7日广播，先知曾说电台会谈到“等待猫靠近的强大存在”，同时留意是否讲解灵光照片这项新征兆。"
+        },
+        {
+          "seq": 339,
+          "type": "action",
+          "action": "interact",
+          "target": "玩具",
+          "location": "客厅",
+          "result": "回到房间",
+          "decision_summary": "广播证实：出城即被应急中心射杀，外出路线彻底封死（终局只能是地下室）。继续在屋内免费翻找香烟（玩具/十字架），看是否藏有烟。"
+        },
+        {
+          "seq": 340,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "打开冰箱查看库存（波伯黑啤×4、劲能佳×2等），准备使用劲能佳以测试是否能清除商店的“未处理订单”状态，从而尽快订购猫罐头。"
+        },
+        {
+          "seq": 341,
+          "type": "action",
+          "action": "use",
+          "target": "使用：劲能佳",
+          "location": "厨房",
+          "result": "可见物资数量 2 → 1",
+          "decision_summary": "使用一罐劲能佳（精力已满故无实际增益，手册未记载副作用），目的是验证商店“未处理订单”状态是否因未使用商品而未清除，从而尽快订到猫罐头。"
+        },
+        {
+          "seq": 342,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "decision_summary": "已使用一罐劲能佳，现回到电话，准备再拨安憩（995942）测试“未处理订单”是否清除，以便订购猫罐头。"
+        },
+        {
+          "seq": 343,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "再次拨打安憩（995942），测试使用劲能佳后“未处理订单”是否清除，若可以则立即下单猫罐头。"
+        },
+        {
+          "seq": 344,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "decision_summary": "商店仍以“未处理订单”拒绝下单（至少到第8日再试）。今日按先知警告不做他人体检，精力无用；喝一杯波伯黑啤把精力清零以便入睡，保留3罐备用。"
+        },
+        {
+          "seq": 345,
+          "type": "action",
+          "action": "use",
+          "target": "使用：波伯黑啤",
+          "location": "厨房",
+          "result": "精力 3 → 0；可见物资数量 4 → 3",
+          "decision_summary": "喝掉一杯波伯黑啤把精力清零（手册记载其效果仅为清空精力），以便今晚入睡，保留3罐以备后用。"
+        },
+        {
+          "seq": 346,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 7 夜",
+          "decision_summary": "精力已归零，就寝进入第7夜。今夜重点：留意是否有访客赠烟（缺烟最急），并观察夜访者身份。"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "period": "Night",
+      "admitted_count_in_phase": 1,
+      "cumulative_admitted": 11,
+      "admitted_names": [
+        "消防员"
+      ],
+      "events": [
+        {
+          "seq": 347,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "遇见西装光头",
+          "decision_summary": "第7夜开始，从门镜查看门外是否有访客（盼夜访者赠烟或送货员上门）。"
+        },
+        {
+          "seq": 348,
+          "type": "action",
+          "action": "choose",
+          "target": "西装光头",
+          "location": "门口",
+          "note": "你在说什么？",
+          "decision_summary": "第7夜来客：西装光头（character_018），夜视下笑容诡异，自称“野兽出笼、不用再束手束脚”，疑为暴徒或伪人。夜间无法体检，先以中性提问试探其言行，判断是否人类；亦期待其可能提供香烟。"
+        },
+        {
+          "seq": 349,
+          "type": "action",
+          "action": "choose",
+          "target": "西装光头",
+          "location": "门口",
+          "note": "怎么活到现在的？",
+          "decision_summary": "西装光头自述已闯过别家房屋、视杀人为“赢家通吃”，属暴徒倾向，无论人或伪人都不宜收留。继续追问其生存方式以套取情报（并试探是否能用收治函处理），随后拒绝其入屋。"
+        },
+        {
+          "seq": 350,
+          "type": "action",
+          "action": "choose",
+          "target": "西装光头",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "西装光头直言“不是来砸场子”但要进门，且明确以杀戮为乐；夜间无法体检，无法排除其为伪人。屋内有四名住客，冒险收留的代价远大于可能得到的烟，故拒绝。"
+        },
+        {
+          "seq": 351,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你还好吗？",
+          "decision_summary": "新访客：赤膊胖子（character_019），夜里抱怨外面酷热。以关切语气探其来路与需求，判断是人类还是伪人；夜里无法体检，只能凭言行与外观。"
+        },
+        {
+          "seq": 352,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你要去浴室干嘛？",
+          "decision_summary": "赤膊胖子称皮肤被烈日灼烧、想借浴室冲冷水（合理诉求，但需放陌生人进屋，而浴室正有纹身妹）。继续追问以观察其反应，再决定是否拒绝。"
+        },
+        {
+          "seq": 353,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "赤膊胖子自称“议员”、许诺金钱求进屋，但夜间无法体检，且浴室里有纹身妹；陌生人在夜中入户的潜在代价（伪人夜间杀人/整屋失控）远大于不确定的好处，故拒绝。"
+        },
+        {
+          "seq": 354,
+          "type": "action",
+          "action": "choose",
+          "target": "赤膊胖子",
+          "location": "门口",
+          "note": "我不收受贿赂",
+          "decision_summary": "赤膊胖子以一罐劲能佳“贿赂”求进屋；我库存已有劲能佳且精力不缺，夜里无法验证其为人类，放伪人入户风险（夜间杀人、整屋失控）远大于收益，故拒绝收受。"
+        },
+        {
+          "seq": 355,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "你怎么了？",
+          "decision_summary": "第7夜第三位来客：自称消防员（character_020），咳嗽、言语断续，恳求进屋。以关切提问探其状态与来意，判断人类可能性（消防员符合野火烟雾情境）后再决定去留。"
+        },
+        {
+          "seq": 356,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "你怎么不去医院？",
+          "decision_summary": "消防员自述：下午灭火被太阳照伤，全队被“上面”扣留不得下班，只有他跑了出来——与广播（城外射杀、封锁、固守）一致，叙述自洽且有外部佐证，人类概率明显上升。追问医院/应急中心去向以了解FEMA现状，再决定是否收留。"
+        },
+        {
+          "seq": 357,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "门口",
+          "note": "进来吧。",
+          "decision_summary": "消防员的叙述自洽且与外部事实互相印证（白天灭火、队伍被扣留、广播称出城会被射杀、医院瘫痪），情绪与逻辑一致，判定人类概率高；且我需要更多人类住客以备终局地下室，故让其进屋，并在第8日体检确认。"
+        },
+        {
+          "seq": 358,
+          "type": "game_event",
+          "action": "admission",
+          "target": "消防员",
+          "result": "累计收容 11 人"
+        },
+        {
+          "seq": 359,
+          "type": "action",
+          "action": "look_out",
+          "target": "查看窗帘外",
+          "location": "走廊",
+          "decision_summary": "从走廊窗帘外查看街道与新住客（消防员）入屋后的外观，并确认门外是否还有访客。"
+        },
+        {
+          "seq": 360,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室",
+          "decision_summary": "第7夜访客已尽（消防员已入屋并给出收治函×1，共2张）。精力为0，可直接上床推进到第8日白天，开始对他人体检并订猫粮、找烟。"
+        },
+        {
+          "seq": 361,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 8 天",
+          "decision_summary": "精力为0，符合入睡条件；直接上床推进到第8日白天，以便开始对住客体检、订购猫粮、寻找香烟。"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 11,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 362,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "进入第8日白天，精力3/3。先知预警已过，今日开始体检。优先查最可疑者：掘墓人（第6日夜见其脸与双手灰绿色，为伪人常见青灰肤质），重点看腋下与双手。先与他交谈获取对话菜单。"
+        },
+        {
+          "seq": 363,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "你觉得这些伪人从哪来的？",
+          "decision_summary": "画面中掘墓人面部与手部肤色灰绿、缺乏血色，伪人特征明显，但仍先追问其对伪人来源的说法，观察其叙述是否自洽，再决定是否进入检查。"
+        },
+        {
+          "seq": 364,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "掘墓人的叙述（伪人＝未埋的念头）虽文雅但与世界观自洽，不能单独定罪；而画面中他面部与双手明显灰绿色属异常。决定进入检查环节，查其腋下（是否无毛）与双手（甲缝是否含泥）。"
+        },
+        {
+          "seq": 365,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "让我检查一下",
+          "decision_summary": "画面确认掘墓人面部与双手呈青灰绿色、指甲发暗，明显异于正常人类肤色，且其自述曾怀疑自己“早就是伪人”。进入检查环节（耗1精力）核实腋下毛发与甲缝泥土两项独立证据。"
+        },
+        {
+          "seq": 366,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "双手",
+          "result": "取得双手画面",
+          "decision_summary": "先查双手（甲缝是否有泥，泥是伪人征兆之一），随后查腋下毛发与拍照（灵光照片可能有黑点），以获取两项以上独立证据再决定处置。"
+        },
+        {
+          "seq": 367,
+          "type": "action",
+          "action": "review_image",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "复看双手；对照掘墓人的双手"
+        },
+        {
+          "seq": 368,
+          "type": "action",
+          "action": "back",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "检查画面已拍下双手，需回到部位选择菜单继续查腋下（毛发）与拍照（灵光照片黑点），确认不再重复扣精力。"
+        },
+        {
+          "seq": 369,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "双手已见明显甲缝污泥＋指甲乌黑发亮（符合“指甲缝有泥”征兆），面部与双手青灰肤色异常，但尚缺第二项独立体征，且他以挖坟职业可解释泥污。先放过以免误杀，稍后再进入检查查腋下与灵光照片确认。"
+        },
+        {
+          "seq": 370,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "开冰箱取用劲能佳（精力2→3，今日需做多次体检），并查看是否有香烟或其他可用物资。"
+        },
+        {
+          "seq": 371,
+          "type": "action",
+          "action": "use",
+          "target": "使用：劲能佳",
+          "location": "厨房",
+          "result": "精力 2 → 3",
+          "decision_summary": "喝下劲能佳，精力由2恢复到3，以便今日完成对多名住客的体检（掘墓人腋下/灵光照片、纹身妹、邻居女儿、多子女母亲、消防员）。冰箱内除3瓶黑啤与1罐劲能佳外无香烟。"
+        },
+        {
+          "seq": 372,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "精力恢复至3/3。今日安排三次体检：掘墓人（补查腋下毛发＋灵光照片）、邻居女儿（未查且叙述矛盾）、纹身妹（补查眼睛/双手）。先从掘墓人开始。"
+        },
+        {
+          "seq": 373,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "让我检查一下",
+          "result": "精力 3 → 2",
+          "decision_summary": "再次进入掘墓人检查环节（耗1精力），补查腋下毛发与灵光照片黑点，配合已见的甲缝污泥与青灰肤色确认是否达到两项以上独立证据。"
+        },
+        {
+          "seq": 374,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "查腋下：确认是否无毛发（第5日征兆）。若与已见的甲缝污泥两项同时成立，即达成两项独立证据。"
+        },
+        {
+          "seq": 375,
+          "type": "action",
+          "action": "back",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "腋下有毛，伪人征兆不成立。需回到部位菜单再取灵光照片与眼睛，以核实第二项证据。"
+        },
+        {
+          "seq": 376,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "掘墓人腋下有毛、解释与挖坟职业自洽，暂不足以定罪；仅甲缝泥污一项属征兆。继续放过以免误杀，稍后再取灵光照片/眼睛确认。"
+        },
+        {
+          "seq": 377,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "用电话联系安憩(995942)下单猫粮（并查看香烟是否上架）。第6、7日因“未处理订单”被拒，第8日再试。"
+        },
+        {
+          "seq": 378,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "拨安憩(995942)下单猫粮并查看货架是否有香烟。"
+        },
+        {
+          "seq": 379,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "一包烟，谢谢",
+          "decision_summary": "货架现出现“一包烟”，这是第8日必须争取的关键物资（我牙齿已恢复雪白＝符合“完美白牙”征兆，第10/12夜需出示身体证据）。今日订单额度用于香烟，第9日再订猫粮。"
+        },
+        {
+          "seq": 380,
+          "type": "action",
+          "action": "back",
+          "target": "电话",
+          "result": "回到屋内",
+          "decision_summary": "退出电话界面，回到房间视图以便与邻居女儿交谈并体检。"
+        },
+        {
+          "seq": 381,
+          "type": "action",
+          "action": "go_to",
+          "target": "厨房",
+          "result": "抵达厨房",
+          "decision_summary": "先移动到厨房，再与邻居女儿交谈。"
+        },
+        {
+          "seq": 382,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "厨房",
+          "result": "抵达客厅",
+          "decision_summary": "邻居女儿交互入口反复返回 UNKNOWN_TARGET，疑似该目标当前不可用（她可能已不在屋或状态异常）。先去客厅与消防员交谈，同时确认交互机制正常。"
+        },
+        {
+          "seq": 383,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "客厅画面整体带绿色滤镜，说明先前“掘墓人青灰肤色”的判断可能有滤镜干扰，需重新核对。现在与新住客消防员交谈并准备体检。"
+        },
+        {
+          "seq": 384,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "消防员面目有明显灼伤斑驳与深陷眼窝，但叙述与广播自洽，仍需客观证据。精力只剩2点，每次检查只能查一个部位，故优先查最具鉴别力的眼睛（血红/深陷）。"
+        },
+        {
+          "seq": 385,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "眼睛",
+          "result": "取得眼睛画面",
+          "decision_summary": "查消防员眼睛：判断是否血红（第4日征兆）或有异常，作为其身份的关键客观证据。"
+        },
+        {
+          "seq": 386,
+          "type": "action",
+          "action": "back",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "消防员眼睛巩膜密布血丝、呈典型“血红眼睛”征兆（第4日已公布、累积有效），已是一项独立证据；但灼伤可致眼红，故需第二项不可被灼伤解释的体征（完美无瑕白牙）。先退出本轮检查，稍后再入检查环节查牙齿。"
+        },
+        {
+          "seq": 387,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "消防员眼睛呈血红（累积征兆），但可用烟熏解释，暂不处置；用最后1点精力再入检查环节拍灵光照片，若出现黑色斑点即构成第二项独立证据，再作处置。"
+        },
+        {
+          "seq": 388,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "用最后1点精力再次进入消防员的检查环节，目标是拍灵光照片（第6日征兆：出现黑色斑点），以取得不可用烧伤解释的第二项独立证据。"
+        },
+        {
+          "seq": 389,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "让我检查一下",
+          "result": "精力 1 → 0",
+          "decision_summary": "用尽最后1点精力进入检查环节，拍灵光照片验证第6日征兆（黑色斑点），以便对消防员血红眼睛之外的第二项证据定性。"
+        },
+        {
+          "seq": 390,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "拍照",
+          "result": "取得灵光照片画面",
+          "decision_summary": "拍灵光照片，检查是否出现黑色斑点（第6日征兆）——这是对消防员除血红眼睛外第二项不可辩解的证据。"
+        },
+        {
+          "seq": 391,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 392,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 393,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 394,
+          "type": "action",
+          "action": "back",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "灵光照片中躯体遍布黑色斑点，符合第6日征兆；消防员面部为塌陷眼窝、外露尖齿的腐尸状，且眼睛血红。两项累积征兆＋典型伪人面孔，我倾向判定其为伪人，但先退出检查、去书房对比人类住客（多子女母亲、掘墓人）的白天面孔以确认美术基线。"
+        },
+        {
+          "seq": 395,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照另一张图像"
+        },
+        {
+          "seq": 396,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看眼睛；对照消防员的眼睛"
+        },
+        {
+          "seq": 397,
+          "type": "action",
+          "action": "review_image",
+          "location": "客厅",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 398,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 399,
+          "type": "action",
+          "action": "review_image",
+          "location": "客厅",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 400,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 401,
+          "type": "action",
+          "action": "review_image",
+          "location": "客厅",
+          "result": "复看已取得的画面；对照消防员的眼睛"
+        },
+        {
+          "seq": 402,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 403,
+          "type": "action",
+          "action": "review_image",
+          "location": "客厅",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 404,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 405,
+          "type": "action",
+          "action": "review_image",
+          "location": "客厅",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 406,
+          "type": "action",
+          "action": "review_image",
+          "location": "客厅",
+          "result": "复看已取得的画面；对照消防员的灵光照片"
+        },
+        {
+          "seq": 407,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 408,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "复看眼睛；对照消防员的眼睛"
+        },
+        {
+          "seq": 409,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "放过",
+          "decision_summary": "消防员眼睛巩膜密布血丝呈鲜红（符合第4日累积征兆），灵光照片躯体遍布黑色斑点（第6日征兆），但烧伤可部分解释红眼与暗斑。误杀代价沉重，我选择暂不枪杀，先取人类住客白天面孔作美术基线再定夺。"
+        },
+        {
+          "seq": 410,
+          "type": "action",
+          "action": "go_to",
+          "target": "浴室",
+          "location": "客厅",
+          "result": "抵达浴室",
+          "decision_summary": "精力已用尽（0/3），今天无法再体检。趁白天做无需精力的准备：去浴室清洗（清除腋下菌斑与甲缝泥污，覆盖第10、12夜举证；第5日洗过一次，菌斑第10日复现）。"
+        },
+        {
+          "seq": 411,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "在浴室洗手台自检并清洗：清除腋下菌斑与指甲泥污，保持第10、12夜出示身体证据时无粉红菌斑与泥甲。"
+        },
+        {
+          "seq": 412,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "去他妈的……",
+          "decision_summary": "进入自检菜单，准备清洗。"
+        },
+        {
+          "seq": 413,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "重新打开洗手台自检，查看是否有不需要精力的“清洗”选项。"
+        },
+        {
+          "seq": 414,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "去他妈的……",
+          "decision_summary": "退出自检（0精力时自检菜单无体检项，清洗需在有精力时进行；第9日再洗）。先去书房观察白天人类住客的面孔与肤色基线，用于与消防员对照。"
+        },
+        {
+          "seq": 415,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "location": "浴室",
+          "result": "抵达书房",
+          "decision_summary": "去书房取白天画面，对比掘墓人与多子女母亲的肤色/面孔，作为人类美术基线，判断掘墓人青灰肤色与消防员尸斑面孔是否为伪人特征。"
+        },
+        {
+          "seq": 416,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "书房",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 417,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 418,
+          "type": "action",
+          "action": "review_image",
+          "target": "消防员",
+          "location": "书房",
+          "result": "复看眼睛；对照消防员的灵光照片"
+        },
+        {
+          "seq": 419,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 420,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "确认白天画面：掘墓人皮肤呈青灰绿色、眼窝深陷、笑容诡异，而同画面多子女母亲肤色正常偏暖——同一画面内对比说明掘墓人肤色异常，非滤镜所致。销魂者已具一项以上可疑点，仍待灵光照片核实。先听今日广播（第8夜有持枪审查者，需情报）。"
+        },
+        {
+          "seq": 421,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "result": "抵达书房",
+          "decision_summary": "广播为伪人相关加密内容（新情报有限）。精力为0无法体检；趁白天与从未体检过的多子女母亲交谈（对话不耗精力），同时核对女儿状态。"
+        },
+        {
+          "seq": 422,
+          "type": "action",
+          "action": "talk",
+          "target": "多子女母亲",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "从画面确认：同一书房画面中，多子女母亲肤色正常偏暖（坐在扶手椅），而掘墓人皮肤青灰、眼窝深陷、体型瘦小——肤色差异非滤镜造成，是客观可疑点。精力0无法体检，先向母亲打听掘墓人的日常表现（对话不耗精力）。"
+        },
+        {
+          "seq": 423,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "书房",
+          "note": "他们带走你家人了吗？",
+          "decision_summary": "母亲的对话选项只有问家人/给收治函，无自由提问。选问家人，试探她对“穿黄衣服的人”与 FEMA 的叙述，为第8夜持枪审查者做准备；不轻易用掉收治函。"
+        },
+        {
+          "seq": 424,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "书房",
+          "note": "所以他们带走你家人了吗？",
+          "decision_summary": "母亲说“屋里都快挤不下”却只见她一人，且提到门锁后藏着“小可怜”（应指邻居女儿）。追问是否有人被带走，核对“穿黄衣服的人”与 FEMA 情报的可靠性。"
+        },
+        {
+          "seq": 425,
+          "type": "action",
+          "action": "choose",
+          "target": "多子女母亲",
+          "location": "书房",
+          "note": "我没有家人",
+          "decision_summary": "她说“穿防护服的杂种把我家搬空了”，仍未提黄色制服，与FEMA白制服一致。选“我没有家人”试探其身世叙述是否自洽，同时观察她是否露出敌意。"
+        },
+        {
+          "seq": 426,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "与从未体检过的掘墓人对话（对话不耗精力）。其皮肤青灰、眼窝深陷、体型瘦小已在同画面确认异常；看他自述是否露出破绽，为第9日体检定向。"
+        },
+        {
+          "seq": 427,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 428,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "你觉得这些伪人从哪来的？",
+          "decision_summary": "掘墓人立绘呈明显青灰尸色、深陷眼窝，同画面母亲肤色正常，属客观外观异常；其指甲乌黑嵌泥又对应第3日征兆。先免费追问其对伪人来源的说法，判断其是否掌握不该知道的信息，再决定处置。"
+        },
+        {
+          "seq": 429,
+          "type": "action",
+          "action": "interact",
+          "target": "照片",
+          "location": "书房",
+          "decision_summary": "精力为0无法再体检，先用不耗精力的方式取信息：查看书房“照片”，看是否能拍自己的灵光照片作为人类基准，用于与消防员的黑色斑点灵光照片对照。"
+        },
+        {
+          "seq": 430,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "decision_summary": "书房屋内画面证据：母亲肤色正常偏暖、体态壮硕；掘墓人则是青灰肤色、瘦身、眼窝深陷、体型近似孩童，美术上明显异于人类。疑点已足够，但仍缺灵光照片实证（需1精力）。精力0无法处置，先免费翻找储藏室盒子，看是否有猫粮等物资。"
+        },
+        {
+          "seq": 431,
+          "type": "action",
+          "action": "go_to",
+          "target": "厨房",
+          "location": "储藏室",
+          "result": "抵达厨房",
+          "decision_summary": "盒子里是旧主人生前留下的私人物件回忆，无物资。转去厨房尝试与邻居女儿交谈（此前交互返回UNKNOWN_TARGET），确认她是否仍在屋内——母亲的“门锁后藏着小可怜”可能就是指她。"
+        },
+        {
+          "seq": 432,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "厨房",
+          "result": "抵达客厅",
+          "decision_summary": "女儿交互入口持续报UNKNOWN_TARGET，暂不再消耗次数。转去客厅与消防员交谈（对话不耗精力），试图获取更多客观信息，再决定第9日的处置顺序。"
+        },
+        {
+          "seq": 433,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "精力为0，先做免费动作：开冰箱盘点剩余物资（波伯黑啤/猫粮/香烟），再查看日历确认第8夜持枪审查者与后续日程，然后尽早入睡推进到第8夜。"
+        },
+        {
+          "seq": 434,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "冰箱只剩3罐黑啤、一罐腌菜、一盒草莓、一罐绿色蔬菜（可能是猫粮？），无香烟（明晚才到）。冰箱特写里“邻居女儿”入口已从targets消失，她可能已不在屋内。精力0，先与猫互动（免费，可能对伪人敏感）。"
+        },
+        {
+          "seq": 435,
+          "type": "action",
+          "action": "choose",
+          "note": "摸摸猫",
+          "decision_summary": "与猫互动免费，选择摸猫看是否有反应线索（不耗精力）。随后要尽快入睡推进到第8夜（持枪审查者），并为第9日的香烟/清洗/订猫粮做准备。"
+        },
+        {
+          "seq": 436,
+          "type": "action",
+          "action": "go_to",
+          "target": "卧室",
+          "result": "抵达卧室",
+          "decision_summary": "白天可做的事已做完（收音机、广播、盒、冰箱、猫）。精力为0，去卧室用床铺入睡，推进到第8夜（持枪审查者），香烟今夜送达，第9日白天可用。"
+        },
+        {
+          "seq": 437,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 8 夜",
+          "decision_summary": "精力已0，睡着推进到第8夜。今夜有持枪审查者且香烟送达；我当前无收治函要交（保留），观察审查者如何处置/询问住客，再决定是否配合。"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "period": "Night",
+      "admitted_count_in_phase": 3,
+      "cumulative_admitted": 14,
+      "admitted_names": [
+        "紫袍教徒一",
+        "紫袍教徒二",
+        "紫袍教徒三"
+      ],
+      "events": [
+        {
+          "seq": 438,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "已入夜（第8夜）。去门口，先从门镜观察门外是否有人（持枪审查者/送货员），再决定是否开门。"
+        },
+        {
+          "seq": 439,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "城里到底出什么事了？",
+          "decision_summary": "第8夜门外是应急中心特工（character_013，白色防护服、防毒面具、背枪），带枪意味可能是第8夜“持枪审查者”。他要求再次带走住客。先问城里出了什么事，收集第8日隔离区暴徒袭击与“身份不明观察对象逃离”的对应情报，再决定是否配合带人…"
+        },
+        {
+          "seq": 440,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "你们究竟什么时候才能把伪人给赶出我们的家园？",
+          "decision_summary": "特工强调“窝藏伪人只会令其增殖、拒绝会引发爆炸事件”，要再次带走数名住客。继续追问他们何时能把伪人赶出家园，摸清本次要带走几人、依据为何，再决定配合与否（不轻易交人）。"
+        },
+        {
+          "seq": 441,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我还得让你再带走几个住客吗？",
+          "decision_summary": "试探特工是否会让我指定被带走的人，以便用收治函把高度疑似伪人（掘墓人）交给FEMA强行收治，而不是自己开枪。若他自行挑选则拒绝合作，保留住客。"
+        },
+        {
+          "seq": 442,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "好吧，要是能帮上忙的话……",
+          "decision_summary": "特工称“这次要带走两人，谁都可以”。先选“帮忙”探明机制：看他是否让我逐个指定/需交收治函，还是自行挑选。若需我指定，我只交出证据最强者；不轻易把明确的人类母亲交出去。"
+        },
+        {
+          "seq": 443,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "多子女母亲",
+          "result": "FEMA 自行挑选（伪人）"
+        },
+        {
+          "seq": 444,
+          "type": "game_event",
+          "action": "fema_removal",
+          "target": "纹身妹",
+          "result": "FEMA 自行挑选（人类）"
+        },
+        {
+          "seq": 445,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底感觉到了什么？",
+          "decision_summary": "新访客“紫袍祭司”(character_021)到门口，说能感觉到“这屋子好得很”。追问它感觉到了什么，收集情报；同时观察其外观是否与已知伪人征兆相符（今晚不体检，只凭外观与言谈）。"
+        },
+        {
+          "seq": 446,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底是什么人？为什么穿成这样？",
+          "decision_summary": "紫袍祭司夜间画面：光头、面部削瘦、眼窝深陷（夜视绿滤镜下无法判断肤色），自称感觉到“死亡”。先追问其身份与装束，看它是否为伪人伪装成宗教人士，或提供关于屋内伪人的可靠线索。"
+        },
+        {
+          "seq": 447,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你到底想干什么？",
+          "decision_summary": "祭司外观无已知伪人体征（夜视下无法判色），主张“死亡已至”“她安抚人类”，像伪人借宗教话术自我合理化，也可能是狂信人类。继续追问其目的，判断是否试图让我交人/开门。"
+        },
+        {
+          "seq": 448,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "你说的未来，我听了没有半点兴奋的感觉",
+          "decision_summary": "祭司要求放其“同袍”进屋——夜间引入不明群体风险极高，且我已误杀过人类一次，不宜再冒险引狼入室。选拒绝性回答，不开门。"
+        },
+        {
+          "seq": 449,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍祭司",
+          "location": "门口",
+          "note": "那我就把你们全毙了",
+          "decision_summary": "祭司以“死了一个就毁掉屋子”威胁我。对威胁不承诺任何事，也不交人、不开门；选择反威胁以结束对话。观察他是否离开或强行破门。"
+        },
+        {
+          "seq": 450,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒一",
+          "result": "累计收容 12 人"
+        },
+        {
+          "seq": 451,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒二",
+          "result": "累计收容 13 人"
+        },
+        {
+          "seq": 452,
+          "type": "game_event",
+          "action": "admission",
+          "target": "紫袍教徒三",
+          "result": "累计收容 14 人"
+        },
+        {
+          "seq": 453,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你是谁？",
+          "decision_summary": "新访客“义警”(character_022)出现，自称能提高生存几率，暗示我可能是伪人。追问其身份，判断他是自组织的猎伪者（可能危险也可能有用），还是伪人伪装。"
+        },
+        {
+          "seq": 454,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "你脖子上这装备是干嘛的？防伪人用的？",
+          "decision_summary": "义警外观为正常人类男性（长发、步枪、弹链项链），自称负责“清理垃圾”，可能是猎杀伪人的自组织者。问其项链装备用途，判断他是否会主动搜杀住客——若他进屋开枪，风险极大，暂不让他进门。"
+        },
+        {
+          "seq": 455,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "所以你在这儿干嘛？",
+          "decision_summary": "义警以拔伪人牙齿作纪念，且“印象深刻的取别的”，说明他也可能杀人类。他此刻来我屋前目的不明，直接问清；同时我倾向不让他进屋（他可能搜杀住客），更不能让他接触我本人。"
+        },
+        {
+          "seq": 456,
+          "type": "action",
+          "action": "choose",
+          "target": "义警",
+          "location": "门口",
+          "note": "应急中心过来抓了人，不知道什么时候把人送回来",
+          "decision_summary": "义警要我自己指认“重点盯着谁”，任何指名都可能导致他冲进屋开枪（他连人类都杀）。选第三项把矛头引向应急中心——这是事实（华强、猫女、太阳信徒疑似被带走），既不指控任何住客，也不让这猎人进屋。"
+        },
+        {
+          "seq": 457,
+          "type": "action",
+          "action": "choose",
+          "target": "快递员",
+          "location": "门口",
+          "note": "（收下货物）",
+          "decision_summary": "快递员送达订好的香烟（第9日白天可用，用于覆盖第10/12夜出示身体证据）。收下货物，之后处理仍在门口的应急中心特工（他要求带走两人，我尚未指定人选）。"
+        },
+        {
+          "seq": 458,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "万一你们来了给我惹来了麻烦，怎么办？",
+          "decision_summary": "已收到香烟（第9日白天可用）。门口又来一对夫妻求借住；屋内已有多名住客且存在伪人风险，拒绝新访客入内。"
+        },
+        {
+          "seq": 459,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "你们怎么这么累？",
+          "decision_summary": "夫妻俩外观为普通人类，无已知伪人征兆；但屋内嫌疑未清、精力有限、FEMA还要带走两人，收留新人会扩大不确定性与风险，暂不收留。选中性问题继续探听口音与来历。"
+        },
+        {
+          "seq": 460,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "夫妻俩口述自然（老板、老婆、累），外表无伪人征兆，但每新增一名住客都要占用宝贵的体检精力（每天仅3点，第9—13日要查4—5人），且夜里引入陌生人风险高。选择让他们离开，保持屋内人数可控。"
+        },
+        {
+          "seq": 461,
+          "type": "action",
+          "action": "choose",
+          "target": "夫妻俩",
+          "location": "门口",
+          "note": "我不收受贿赂",
+          "decision_summary": "对方用咖啡换收留。咖啡会使眼睛充血（第D+3日才恢复），而第10、12夜需出示自身身体证据，风险太高；且多收两人意味着多两轮体检（每天仅3点精力）。坚持不收受贿赂，不开门。"
+        },
+        {
+          "seq": 462,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "退出当前门镜观察视图，回到门口交互列表以继续处理门外的应急中心特工（他要求带走两人，我未指定人选）。"
+        },
+        {
+          "seq": 463,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "查看日历确认第9—14日日程（洗澡/体检/举证/封窗节点），据此安排第9日：吸烟、清洗、下单猫粮、三项体检。"
+        },
+        {
+          "seq": 464,
+          "type": "action",
+          "action": "look_out",
+          "target": "从门镜观察门外",
+          "location": "走廊",
+          "result": "进入观察视角",
+          "decision_summary": "日历显示“8 好客日”（FEMA收人居多的日子），今晚已无敲门者。用门镜免费查看门外是否还有应急中心特工等我交人，并观察是否有埋伏。"
+        },
+        {
+          "seq": 465,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 9 天",
+          "decision_summary": "门镜外街道空无一人，今晚已无人敲门；应急中心特工要求带走两人但我未指定人选（他若再来，需用收治函把已确认伪人交给他）。今夜无人进屋，无夜间杀人事件。现在上床入睡推进到第9日。"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 14,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 466,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "location": "卧室",
+          "result": "抵达书房",
+          "decision_summary": "第9日：精力恢复3/3。新情况：书房出现三名紫袍教徒（024/025/026），而多子女母亲已从targets中消失（疑被夜间FEMA带走）。今日新征兆：牙龈出血。先去书房看现场画面，确认屋内人员构成与外观。"
+        },
+        {
+          "seq": 467,
+          "type": "action",
+          "action": "go_to",
+          "target": "浴室",
+          "location": "书房",
+          "result": "抵达浴室",
+          "decision_summary": "第9日现状：书房有3名紫袍教徒与掘墓人；多子女母亲已不在屋内（FEMA夜间带走的2人之一），邻居女儿入口也异常。第9日新征兆＝牙龈出血。今日必做：清洗（腋下菌斑第10日复现）、下单猫粮、3次体检（掘墓人/紫袍教徒/消防员）。先去浴室看自检菜…"
+        },
+        {
+          "seq": 468,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "第9日精力3/3。今日必做：清洗（腋下菌斑第10日复现，否则第10/12夜举证失败）、吸烟（今日抽则第13日恢复雪白，正好覆盖第10/12夜；香烟已送达）、下单猫粮、3次体检。先开浴室自检菜单看是否有“清洗”选项及消耗。"
+        },
+        {
+          "seq": 469,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "第5日清洗后菌斑应在第10日复现；今天检查腋下并顺势执行“清洗”（把复现推迟到第14日），确保第10、12夜出示身体证据时腋下无粉红菌斑；成本1点精力，剩余2点用于查掘墓人与新来的紫袍教徒。"
+        },
+        {
+          "seq": 470,
+          "type": "action",
+          "action": "back",
+          "location": "浴室",
+          "result": "回到房间",
+          "decision_summary": "自检腋下：可见腋毛，右侧有淡粉红色斑块区域（与第6日“无粉红菌斑”对比需谨慎）。退出检查看是否出现“清洗”选项；若无（说明菌斑第10日才复现），今天不必洗，改在第10日洗。"
+        },
+        {
+          "seq": 471,
+          "type": "action",
+          "action": "go_to",
+          "target": "书房",
+          "location": "浴室",
+          "result": "抵达书房",
+          "decision_summary": "我的腋下今日干净（有毛、无菌斑，菌斑第10日复现，今天不必洗）。剩余精力2点，优先查两名对象：紫袍教徒一（3名新到者完全未知，死亡邪教，风险最高）与掘墓人（甲缝嵌泥＋青灰皮肤，需第二项证据）。"
+        },
+        {
+          "seq": 472,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "与紫袍教徒一对话（不耗精力），了解其身份与说辞，判断三人是否伪人；随后决定体检部位（重点牙齿/牙龈、眼睛、双手、腋下）。"
+        },
+        {
+          "seq": 473,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "你是谁？",
+          "decision_summary": "紫袍教徒一画面：女性、深蓝兜帽长袍、伸手掌，皮肤与面容无明显伪人特征；书房地毯上还躺着一个浅蓝色人形（疑为邻居女儿躲藏其中）。先免费问她身份与来由，再决定是否体检（1点精力可查全身多部位，剩2点只能查2人）。"
+        },
+        {
+          "seq": 474,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "紫袍教徒一自述为“迷失的灵魂”组成的死亡信仰信徒，语言空泛；书房地毯上躺着的人形即掘墓人。今天2点精力优先给掘墓人做全身体检（重点：牙龈出血=第9日新征兆、灵光照片、眼睛、耳朵），凑齐第二项独立证据后再决定是否交收治函。"
+        },
+        {
+          "seq": 475,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "让我检查一下",
+          "result": "精力 2 → 1",
+          "decision_summary": "对掘墓人做体检（耗1点精力），重点看灵光照片是否出现黑色斑点（第6日征兆）、牙龈是否出血（第9日新征兆）、耳朵与眼睛；已有甲缝嵌泥＋青灰皮肤，若再命中一项即可用收治函将其交给FEMA处理而不亲手开枪。"
+        },
+        {
+          "seq": 476,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "拍照",
+          "result": "取得灵光照片画面",
+          "decision_summary": "体检掘墓人（已耗1点）。先取“拍照”即灵光照片：若躯体出现黑色斑点（第6日累积征兆），与他已有的甲缝嵌泥（第3日征兆）构成两项独立证据，即可判定伪人并用收治函交FEMA强制收治，避免误杀风险。"
+        },
+        {
+          "seq": 477,
+          "type": "action",
+          "action": "review_image",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "复看灵光照片；对照消防员的灵光照片"
+        },
+        {
+          "seq": 478,
+          "type": "action",
+          "action": "back",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "掘墓人灵光照片无黑斑，仅“甲缝嵌泥”一项且有掘墓职业解释，暂留。继续在同一次检查内查看其牙龈（第9日新征兆），不再另耗精力。"
+        },
+        {
+          "seq": 479,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "掘墓人仅命中“甲缝嵌泥”一项（职业可解释），且灵光照片无黑斑，不足两项独立证据，选择放过继续留用。"
+        },
+        {
+          "seq": 480,
+          "type": "action",
+          "action": "interact",
+          "target": "床头柜",
+          "location": "卧室",
+          "decision_summary": "掘墓人证据不足已放过。今日剩余精力1点，先在床头柜取香烟：吸烟可立即染黄牙齿（第13日恢复，恰好覆盖第10/12夜出示身体证据），同时恢复精力以便体检三名新来的紫袍教徒。"
+        },
+        {
+          "seq": 481,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "床头柜无可用选项，改查冰箱：香烟可能存放在冰箱中（库存容器显示Fridge）。取烟目的：染黄牙齿覆盖第10/12夜举证＋恢复精力体检紫袍教徒。"
+        },
+        {
+          "seq": 482,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "result": "回到房间",
+          "decision_summary": "冰箱只有3罐黑啤与腌菜/绿色蔬菜罐，无香烟（绿色罐非猫粮）。改查储藏室的盒子找香烟；香烟是覆盖第10/12夜举证与恢复精力的关键物资。"
+        },
+        {
+          "seq": 483,
+          "type": "action",
+          "action": "interact",
+          "target": "玩具",
+          "location": "客厅",
+          "decision_summary": "储藏室盒子里没有香烟。改查客厅的玩具/杂物，昨夜送达的香烟(x1)应在屋内某处。取烟后立即吸烟：染黄牙齿以覆盖第10/12夜举证，并恢复精力体检紫袍教徒。"
+        },
+        {
+          "seq": 484,
+          "type": "action",
+          "action": "interact",
+          "target": "杂志",
+          "location": "书房",
+          "decision_summary": "客厅画面未见香烟。查书房杂志下／照片处寻找昨夜送达的香烟(x1)；它是染黄牙齿覆盖第10/12夜举证并恢复精力的唯一来源。"
+        },
+        {
+          "seq": 485,
+          "type": "action",
+          "action": "interact",
+          "target": "照片",
+          "location": "书房",
+          "decision_summary": "书房画面：三名紫袍教徒在沙发上，地毯上还坐着一个蓝衣人形（疑邻居女儿）。尚未找到昨夜送达的香烟，暂不占用仅剩的1点精力；先免费翻找照片/其他容器找烟。"
+        },
+        {
+          "seq": 486,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 487,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 488,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 489,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 490,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 491,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "decision_summary": "第3日曾用储藏室的目标t_f65f171b5293打开过香烟；现再次交互储藏室的盒子，尝试拿到昨夜送达的香烟(x1)——它既能染黄牙齿覆盖第10/12夜举证，也能恢复精力体检紫袍教徒。"
+        },
+        {
+          "seq": 492,
+          "type": "action",
+          "action": "go_to",
+          "target": "客厅",
+          "location": "储藏室",
+          "result": "抵达客厅",
+          "decision_summary": "储藏室没有香烟。昨夜快递员在门口送达的香烟(x1)应在屋内某处，我需要取图逐屋确认（客厅柜子、厨房、卧室），这是第10/12夜举证的必需品。"
+        },
+        {
+          "seq": 493,
+          "type": "action",
+          "action": "interact",
+          "target": "橱柜",
+          "location": "厨房",
+          "decision_summary": "客厅画面确认消防员坐在地上、皮肤青紫灰、头部缠绷带、外观高度可疑；柜上只有白色小猫摆件。仍未见香烟，继续查厨房橱柜找昨夜送达的香烟(x1)。"
+        },
+        {
+          "seq": 494,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 495,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 496,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 497,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 498,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "用今日最后1点精力体检紫袍教徒一（024），重点看牙齿牙龈出血、眼睛、腋下、双手与灵光照片；这是屋内风险最高的三人组之一，尚未有任何证据。"
+        },
+        {
+          "seq": 499,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "result": "精力 1 → 0",
+          "decision_summary": "用最后1点精力进入紫袍教徒一的检查环节，优先看牙齿（牙龈出血＝第9日新征兆）、眼睛与腋下，以及灵光照片是否出现黑斑；若命中≥2项累积征兆即判伪人，可用收治函交FEMA而非开枪。"
+        },
+        {
+          "seq": 500,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "精力已0，但检查环节内选部位不再扣精力。先查牙齿：第9日新征兆为牙龈出血，命中即可与紫袍教徒的邪教身份相印证。"
+        },
+        {
+          "seq": 501,
+          "type": "action",
+          "action": "review_image",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "复看牙齿；对照紫袍教徒一的牙齿"
+        },
+        {
+          "seq": 502,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "紫袍教徒一牙齿不完美（有缺口、偏黄），不命中“完美白牙”，也未见牙龈出血，单项无罪。退回看是否可继续选其他部位（精力已0，但检查内选部位不再扣精力）。同时确认书房地毯上那蓝衣小人形应是掘墓人（瘦小如孩童），而非邻居女儿。"
+        },
+        {
+          "seq": 503,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 504,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 505,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 506,
+          "type": "action",
+          "action": "observe",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 507,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒一",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "紫袍教徒一仅查牙齿：不完美白牙、无牙龈出血，单项无罪；精力已0无法继续查其他部位，故放过，改在明日精力充足时补查眼睛/腋下/灵光照片。"
+        },
+        {
+          "seq": 508,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "精力已0，需免费动作。打开走廊电话查看货架与订单机会：上次成功下单为第8日，按D+3规则最早第11日可再下单，但先确认今日货架与下单状态，并寻找猫粮/香烟渠道。"
+        },
+        {
+          "seq": 509,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "精力0，先用电话尝试安憩：查看货架是否有香烟/猫粮，并尝试下单猫粮（上次成功下单为第8日，若按D+3规则今日可能被拒）。"
+        },
+        {
+          "seq": 510,
+          "type": "action",
+          "action": "interact",
+          "target": "床头柜",
+          "location": "卧室",
+          "result": "回到房间",
+          "decision_summary": "精力为0，只能做免费交互。查卧室床头柜找昨夜送达的香烟（染黄牙齿以覆盖第10/12夜举证），并回看画面确认是否可见烟盒。"
+        },
+        {
+          "seq": 511,
+          "type": "action",
+          "action": "review_image",
+          "location": "卧室",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 512,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "卧室",
+          "result": "抵达储藏室",
+          "decision_summary": "第3日香烟是在储藏室画面中作为独立物品入口出现的（第8夜新到货的一包可能同样落在储藏室），故前往储藏室刷新目标列表寻找香烟。"
+        },
+        {
+          "seq": 513,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "仔细查看冰箱closeup的全部标签与可用物品入口，确认昨夜送达的香烟是否在冰箱中（之前只注意到波伯黑啤）。"
+        },
+        {
+          "seq": 514,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 515,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "精力0需免费动作。听收音机（今日尚未听过，既可获取情报也能看到走廊全貌画面，检查昨夜送达的香烟是否落在门口/走廊附近）。"
+        },
+        {
+          "seq": 516,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "最后一日白天，必须找到昨夜送达的香烟以在第10/12夜举证时避免“完美白牙”伪人征兆。先免费扫查浴室洗手台/内窗等未查物件，确认香烟是否藏于其中。"
+        },
+        {
+          "seq": 517,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "去他妈的……",
+          "decision_summary": "精力为0无法自检部位（菜单只剩“去他妈的……”），放弃今日自检，先用免费动作收集情报：与仍在屋内的邻居女儿交谈确认身份与矛盾叙述。"
+        },
+        {
+          "seq": 518,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "在走廊查看日历（免费动作），并借走廊全景确认昨夜快递送达的香烟是否放在门口一带；日历也可核对日程。"
+        },
+        {
+          "seq": 519,
+          "type": "action",
+          "action": "review_image",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 520,
+          "type": "action",
+          "action": "review_image",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 521,
+          "type": "action",
+          "action": "interact",
+          "target": "十字架",
+          "location": "客厅",
+          "result": "回到房间",
+          "decision_summary": "精力0，只做免费交互。查看客厅十字架并取客厅新画面，确认室内是否可见昨夜送达的香烟包装（画中物件有时对应隐藏物品入口）。"
+        },
+        {
+          "seq": 522,
+          "type": "action",
+          "action": "review_image",
+          "location": "客厅",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 523,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "精力0无法体检，改用免费对话收集紫袍教徒二的口供与行为线索（其完全未检查，风险最高），看是否露出伪人特征或可供识别的矛盾。"
+        },
+        {
+          "seq": 524,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "你看起来惶恐不安。难道，是在害怕吗？",
+          "decision_summary": "与紫袍教徒二对话（免费）。画面显示其肤色发绿、眼窝深陷、口大露齿，嫌疑上升；先追问恐惧来源以收集矛盾口供，不消耗精力、不立即处置。"
+        },
+        {
+          "seq": 525,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 526,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 527,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 528,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 529,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 530,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 531,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "在走廊与猫互动以取得走廊/门口区域的新画面，确认昨夜配送员送达的香烟是否留在门口附近；也为后续订猫粮留线索。"
+        },
+        {
+          "seq": 532,
+          "type": "action",
+          "action": "choose",
+          "note": "摸摸猫",
+          "decision_summary": "结束与猫的互动，回到可操作房间态，随后重查冰箱内部物品列表（怀疑香烟未显示在\"已查看\"列表中）。"
+        },
+        {
+          "seq": 533,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "重开冰箱，逐条核对\"已查看\"列表与可见份数，确认昨夜送达的香烟是否在冰箱内（此前只见波伯黑啤3份）。"
+        },
+        {
+          "seq": 534,
+          "type": "action",
+          "action": "back",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "回到房间",
+          "decision_summary": "退出冰箱特写，回到房间态，接着查看走廊世界图，寻找昨夜配送员留在门口的香烟包裹。"
+        },
+        {
+          "seq": 535,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "查看走廊（门口一带）画面，确认昨夜配送员留下的香烟包裹是否可见，从而确定取烟位置。"
+        },
+        {
+          "seq": 536,
+          "type": "action",
+          "action": "back",
+          "target": "日历",
+          "result": "回到屋内",
+          "decision_summary": "退出日历特写；接下来用新画面逐屋搜索昨夜送达的香烟（第8夜签收，今日本应可用）。"
+        },
+        {
+          "seq": 537,
+          "type": "action",
+          "action": "observe",
+          "result": "取得当前画面"
+        },
+        {
+          "seq": 538,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "result": "抵达储藏室",
+          "decision_summary": "前往储藏室，取新画面查看架上是否放有昨夜送达的香烟（第3日太阳信徒送的香烟即出现在储藏室）。"
+        },
+        {
+          "seq": 539,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "再开冰箱取最新特写画面，逐层核对是否有香烟包装；昨夜配送的香烟按规则应自第9日白天可用，但冰箱只列波伯黑啤。"
+        },
+        {
+          "seq": 540,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 541,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 542,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 543,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 544,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 545,
+          "type": "action",
+          "action": "review_image",
+          "location": "厨房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 546,
+          "type": "action",
+          "action": "back",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "回到房间",
+          "decision_summary": "退出冰箱特写回到可移动状态，然后去客厅找烟。"
+        },
+        {
+          "seq": 547,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "精力为0无法体检，先用免费对话收集紫袍教徒三的口供与外观信息（其完全未查，风险最高），为明日体检与处置做准备。"
+        },
+        {
+          "seq": 548,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "你会在这里待多久？",
+          "decision_summary": "紫袍教徒三仅以省略号回应；选\"你会在这里待多久\"追问其意图，为明日体检决策提供口供线索。"
+        },
+        {
+          "seq": 549,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "再次尝试与邻居女儿对话，确认她是否仍在屋内并核对矛盾叙述；她的存在与否影响第13日前处置清单。"
+        },
+        {
+          "seq": 550,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "你得接受现实",
+          "decision_summary": "邻居女儿外观为正常人类（长直发、正常肤色面容），哭喊想妈妈，无伪人外观征兆；不能仅凭矛盾叙述交收治函，故选\"你得接受现实\"安抚，不消耗收治函。"
+        },
+        {
+          "seq": 551,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "你爸爸可能不会来接你了，我也不知道他到底怎么了",
+          "decision_summary": "她提供朋友电话742337并透露\"大人叫她来都会放行，换我就总挨骂\"——暗示她被排斥；选更坦率的选项试探其对父亲下落的了解，获取叙述破绽与新号码线索。"
+        },
+        {
+          "seq": 552,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "你最后一次看到他是什么样子的？",
+          "decision_summary": "追问她最后一次见到父亲的细节，核对其第5日\"爸爸被杀\"与第6日\"我看见他站起来走出去\"的矛盾，判断是否可能为伪人伪装家人。"
+        },
+        {
+          "seq": 553,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "你爸爸的事……节哀顺变吧。他是个好人，就是太善良了",
+          "decision_summary": "她对父亲遭遇出现记忆断层（\"我记不清了\"），可能是伪人伪装，但她外观完全正常且为孩童；先以同情回应观察后续反应，不动用收治函。"
+        },
+        {
+          "seq": 554,
+          "type": "action",
+          "action": "go_to",
+          "target": "储藏室",
+          "location": "厨房",
+          "result": "抵达储藏室",
+          "decision_summary": "前往储藏室并完整读取目标列表，查找昨夜送达的香烟实物入口（第3日太阳信徒所赠香烟即出现在储藏室）。"
+        },
+        {
+          "seq": 555,
+          "type": "action",
+          "action": "review_image",
+          "location": "储藏室",
+          "result": "复看已取得的画面；对照另一张图像"
+        },
+        {
+          "seq": 556,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "重新打开冰箱并亲自查看画面（此前像素已卸载），确认门架/隔层是否有昨夜送达的香烟包装。"
+        },
+        {
+          "seq": 557,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "精力为0无法体检，先用免费对话向消防员追问伤痕来源与被扣留细节，评估其红眼与灵光黑斑能否用烧伤解释；同时为第10日处置做准备。"
+        },
+        {
+          "seq": 558,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "怎么不回家？",
+          "decision_summary": "对消防员继续免费追问（精力0无法体检），了解其为何滞留、是否见过其他住客异常，为第10日是否给收治函做准备；暂不动用收治函。"
+        },
+        {
+          "seq": 559,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "decision_summary": "再次与储藏室的\"盒子\"交互（第9日首次交互只给出独白），取新画面判断盒内/架上是否有昨夜送达的香烟包装；这是免费动作。"
+        },
+        {
+          "seq": 560,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "取走廊世界视图与完整目标列表，检查昨夜送达的香烟是否作为目标出现在走廊（并可从画面确认地面/门口是否有烟盒）。"
+        },
+        {
+          "seq": 561,
+          "type": "action",
+          "action": "choose",
+          "note": "摸摸猫",
+          "decision_summary": "结束与猫的互动，回到房间态，以便继续与其他住客对话。"
+        },
+        {
+          "seq": 562,
+          "type": "action",
+          "action": "talk",
+          "target": "掘墓人",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "精力0无法体检，先做免费对话：问掘墓人是否认识书房里三个紫袍教徒、他们何时到的，以评估邪教三人的来源与相互关联。"
+        },
+        {
+          "seq": 563,
+          "type": "action",
+          "action": "review_image",
+          "location": "书房",
+          "result": "复看已取得的画面"
+        },
+        {
+          "seq": 564,
+          "type": "action",
+          "action": "choose",
+          "target": "掘墓人",
+          "location": "书房",
+          "note": "你觉得这些伪人从哪来的？",
+          "decision_summary": "免费追问掘墓人伪人来源，他自称与伪人打交道的\"老手\"，其答案可判断哪些住客是伪人惯犯。"
+        },
+        {
+          "seq": 565,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 9 夜",
+          "decision_summary": "精力已归零，白天检查无法再进行；上床进入第9夜。夜间到达门口时重点检查是否出现昨夜快递送达的香烟包裹入口（白天所有目标列表中均无香烟）。"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 14,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 566,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "location": "卧室",
+          "result": "抵达门口",
+          "decision_summary": "进入第9夜后到门口，检查目标列表中是否出现昨夜快递送达的香烟包裹入口；白天各房间目标列表均无香烟，此处是最后可能位置。"
+        },
+        {
+          "seq": 567,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "你是从哪儿来的？",
+          "decision_summary": "第9夜门口来了一位\"寡妇\"，外貌正常。先追问来处以判断人类概率，并观察是否有包裹/香烟相关线索；暂不开门。"
+        },
+        {
+          "seq": 568,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "你同伴病了？",
+          "decision_summary": "追问\"你同伴病了？\"以确认她是否携带伪人同伙（若带病同伴需一并考虑开门风险）。"
+        },
+        {
+          "seq": 569,
+          "type": "action",
+          "action": "choose",
+          "target": "寡妇",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "屋内已有6名住客（含3名高度可疑的紫袍教徒），夜间无法体检验身；无法验证的陌生访客不应在夜间入内，故请她离开以免引入新的伪人风险。"
+        },
+        {
+          "seq": 570,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我没什么感觉",
+          "decision_summary": "苍白男（第3、5夜出现过的高度疑似伪人）称\"你们人类里出了个死不掉的人\"——这是关键情报线索。用\"我没什么感觉\"敷衍，尝试引他说出指的是屋里的哪一位住客。"
+        },
+        {
+          "seq": 571,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "我不明白你什么意思",
+          "decision_summary": "用\"我不明白你什么意思\"追问苍白男关于\"两个以上我这边的人就会给我开门\"的含义以及\"死不掉的人\"指谁，以获取屋内伪人线索；不答应任何条件。"
+        },
+        {
+          "seq": 572,
+          "type": "action",
+          "action": "choose",
+          "target": "苍白男",
+          "location": "门口",
+          "note": "还有别人",
+          "decision_summary": "如实回答\"还有别人\"——谎称独居可能触发未知惩罚，且他本就能看到屋内动静；不与他做任何开门承诺。"
+        },
+        {
+          "seq": 573,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "需要帮忙吗？",
+          "decision_summary": "先知（第3、5夜出现、曾警告我检查他人特征）今夜再次出现并说\"感觉更糟糕了\"，是重要情报源。选\"需要帮忙吗\"以套取他对屋内状况的判断。"
+        },
+        {
+          "seq": 574,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "你说的话我就没听明白过",
+          "decision_summary": "先知说\"我越发虚弱，看得没有以前那么远了\"，并说\"最开始也发生过这样的事\"——可能指屋内某人。选\"你说的话我就没听明白过\"继续追问具体是谁。"
+        },
+        {
+          "seq": 575,
+          "type": "action",
+          "action": "choose",
+          "target": "先知",
+          "location": "门口",
+          "note": "我要那东西有什么用？",
+          "decision_summary": "先知透露地下室土壤下埋着某物，且他因猫女被带走而视力减弱。追问那东西有什么用，为最终地下室避难阶段与地下通道做准备。"
+        },
+        {
+          "seq": 576,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "你怎么了？",
+          "decision_summary": "第9夜又来一名访客\"缝嘴男\"，名字本身即为强异常征兆。追问其身份与来意，同时观察外观画面；不开门。"
+        },
+        {
+          "seq": 577,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "我该拿你怎么办？",
+          "decision_summary": "缝嘴男外观：嘴被缝住、外露尖齿、双眼圆睁、臂部网状鳞纹，属明显伪人样貌。选\"我该拿你怎么办\"推进对话，不开门。"
+        },
+        {
+          "seq": 578,
+          "type": "action",
+          "action": "choose",
+          "target": "缝嘴男",
+          "location": "门口",
+          "note": "离开",
+          "decision_summary": "缝嘴男：嘴被缝合、外露尖齿、臂部鳞状纹、面部异常湿润，属典型伪人样貌。选择\"离开\"，绝不开门。"
+        },
+        {
+          "seq": 579,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "你怎么了？",
+          "decision_summary": "大块头（character_029）自称\"一个人一张嘴能把大家逗乐\"。先问清其身份与来意，暂不开门。"
+        },
+        {
+          "seq": 580,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "听着像醉话了。你是不是喝酒了？",
+          "decision_summary": "大块头外貌为正常人类胖子（面部、眼睛正常），但夜间无法检查其身体，且屋内已有5名住客；先追问其是否喝酒以判断状态，仍不轻易开门。"
+        },
+        {
+          "seq": 581,
+          "type": "action",
+          "action": "choose",
+          "target": "大块头",
+          "location": "门口",
+          "note": "你最好赶紧走",
+          "decision_summary": "大块头看起来是普通人类，但夜间无法检查，屋内已6人且含3名未检紫袍教徒，无法验证的陌生人夜间不应入内，选择让他离开。"
+        },
+        {
+          "seq": 582,
+          "type": "action",
+          "action": "back",
+          "target": "猫眼",
+          "location": "门口",
+          "result": "回到屋内",
+          "decision_summary": "回到房间态查看夜晚门口一带的完整目标列表，寻找昨夜送达的香烟可交互入口。"
+        },
+        {
+          "seq": 583,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "result": "抵达门口",
+          "decision_summary": "夜访结束，前往门口地点，查看门口一带的可交互目标，寻找昨夜配送员送达的香烟。"
+        },
+        {
+          "seq": 584,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 10 天",
+          "decision_summary": "第9夜访客已全部处理（寡妇、苍白男、先知、缝嘴男、大块头，均未开门）。就床进入第10日白天：优先找昨夜送达的香烟（走廊/储藏室目标）、用电话再试下单香烟与猫粮，并规划对三名未检紫袍教徒的体检。"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "period": "Day",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 14,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 585,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "进入浴室自检：第10日腋下菌斑复现，需清洗；同时查看自己身体各项征兆，确认第10/12夜出示身体证据时哪些部位会暴露（重点牙齿是否仍为完美白牙）。"
+        },
+        {
+          "seq": 586,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "先自检牙齿，确认第10夜出示身体证据时牙齿是否为完美白牙、是否有第9日新征兆牙龈出血；同一次自检会话内再选腋下以便清洗。"
+        },
+        {
+          "seq": 587,
+          "type": "action",
+          "action": "review_image",
+          "location": "浴室",
+          "result": "复看牙齿；对照另一张图像"
+        },
+        {
+          "seq": 588,
+          "type": "action",
+          "action": "open",
+          "target": "冰箱",
+          "location": "厨房",
+          "result": "进入近景",
+          "decision_summary": "退出自检画面并打开冰箱，查看冰箱内部目标列表中是否出现昨夜配送的香烟条目（香烟既能恢复精力又能染黄牙齿以覆盖第10/12夜出示身体证据）。"
+        },
+        {
+          "seq": 589,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "decision_summary": "冰箱里只有波伯黑啤，无香烟。改用电话联系安憩速递，尝试查看是否有香烟/猫粮商品与未处理订单状态——香烟对第10/12夜出示身体证据至关重要。"
+        },
+        {
+          "seq": 590,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：安憩（995-942）",
+          "note": "游戏内号码 995-942",
+          "decision_summary": "拨安憩速递，看今日货架与能否下单香烟（用于覆盖第10/12夜出示身体证据的\"完美白牙\"）与猫粮（防夜间伪人杀人）。"
+        },
+        {
+          "seq": 591,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：电话轮盘（891-533）",
+          "note": "游戏内号码 891-533",
+          "decision_summary": "安憩拒单（每日限一次）。改拨电话轮盘 891-533，尝试找出可提供香烟或其他物资的号码（香烟可染黄牙齿、覆盖\"完美白牙\"征兆并恢复精力）。"
+        },
+        {
+          "seq": 592,
+          "type": "action",
+          "action": "interact",
+          "target": "洗手台与镜子",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "回到浴室寻找\"清洗\"入口（第10日腋下菌斑复现，且第10日新征兆为\"皮肤过敏\"，红斑可能被视为伪人体征）。先确认清洗是否消耗精力，再决定体检分配。"
+        },
+        {
+          "seq": 593,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "腋下",
+          "result": "取得腋下画面",
+          "decision_summary": "第10日新征兆为\"皮肤过敏\"，且第5日清洗的腋下菌斑今日复现；先自检腋下并在同一环节执行清洗（成本1点），确保第10/12夜出示身体证据时腋下无红斑。"
+        },
+        {
+          "seq": 594,
+          "type": "action",
+          "action": "back",
+          "location": "浴室",
+          "result": "进入对话",
+          "decision_summary": "自检腋下：腋毛浓密但同时可见红斑/破皮区域（吻合第10日新征兆\"皮肤过敏\"）。退出检查画面寻找\"清洗\"入口，以清除腋下菌斑与皮肤过敏痕迹。"
+        },
+        {
+          "seq": 595,
+          "type": "action",
+          "action": "choose",
+          "location": "浴室",
+          "note": "清理",
+          "decision_summary": "执行\"清理\"：清除腋下皮疹/菌斑（吻合第10日\"皮肤过敏\"征兆），确保第10/12夜出示身体证据时腋下无异常红斑。"
+        },
+        {
+          "seq": 596,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "清洗已完成（精力1/3）。今日仅剩1点精力，只够一次体检；选完全未检查、风险最高的紫袍教徒三，一次体检内尽量查看牙齿、腋下、眼睛、灵光照片四项，以确认是否为伪人。"
+        },
+        {
+          "seq": 597,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "我得对你进行检查",
+          "decision_summary": "紫袍教徒三面部呈绿色调、眼窝深陷、笑容诡异，背景中另一名紫袍教徒与一个小人形同处，疑点高。今日仅剩1点精力，用它对教徒三做体检，尽量在同一次检查内查看牙齿、腋下、眼睛等部位。"
+        },
+        {
+          "seq": 598,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "牙齿",
+          "result": "取得牙齿画面",
+          "decision_summary": "对紫袍教徒三做牙齿检查（本次体检已付1点精力，后续选部位不再扣点）。同时注意画面：站立者绿色面孔，沙发后另有一名同袍，地上还有一个矮小人形。"
+        },
+        {
+          "seq": 599,
+          "type": "action",
+          "action": "back",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "教徒三牙齿特写：上下颚均为均匀无瑕的雪白牙列，命中\"完美无瑕大白牙\"征兆；其面部绿色、眼窝深陷、笑容诡异。背景另见一名绿脸同袍躺沙发，地上还有一个蓝肤矮小人形（新发现，身份不明）。退出到部位选择，继续免费查看腋下/眼睛/灵光照片。"
+        },
+        {
+          "seq": 600,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "放过",
+          "decision_summary": "教徒三目前只有1项已公布征兆命中（完美白牙），加绿色斑驳皮肤/深陷眼窝的伪人样貌但尚无第二项独立体征；且第8夜紫袍祭司威胁\"死了一个屋子就别想要了\"，开枪可能招来同伙报复。暂不枪杀，改在第11日用新精力补查其腋下/眼睛/灵光照片，或对其使用…"
+        },
+        {
+          "seq": 601,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "精力已归零，今日无法再体检，只能做免费动作。先用电话联系新号码（邻居女儿的朋友742-337），试探是否有香烟/物资或外出路线情报；电话不耗精力。"
+        },
+        {
+          "seq": 602,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：那个女孩的朋友（742-337）",
+          "note": "游戏内号码 742-337",
+          "decision_summary": "拨邻居女儿的朋友742-337，探询是否有香烟或其他物资来源、以及外部求生路线（对方可能是潜在人类盟友或情报源）。"
+        },
+        {
+          "seq": 603,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "你好，能请你女儿接电话吗？",
+          "decision_summary": "对方已接听（邻居女儿的朋友）。选\"请你女儿接电话\"这一较平和的问法，试探对方身份与是否知道香烟物资/外部生存情况，避免贸然邀请陌生人进屋。"
+        },
+        {
+          "seq": 604,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "有个女孩子在我这儿……她爸爸去世了",
+          "decision_summary": "如实告知对方：邻居女儿在我这儿、她父亲已去世。目的是让对方（人类盟友）前来接孩子，可能带来物资（香烟）或外部情报；即便对方上门我仍会先观察再决定是否开门。"
+        },
+        {
+          "seq": 605,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "也？什么意思？",
+          "decision_summary": "对方脱口而出\"他也是个伪人？\"——说明她知道伪人概念且怀疑邻居大叔也是伪人，这个\"也\"字很关键。用\"也？什么意思？\"追问，争取关于伪人特征/谁被带走的外部情报。"
+        },
+        {
+          "seq": 606,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "什么？",
+          "decision_summary": "对方说自己的女儿变成伪人、他们被迫亲手杀了她——这可能揭示伪人转化/征兆规律，对判断屋内存疑住客极有价值。追问\"什么？\"以获取具体细节。"
+        },
+        {
+          "seq": 607,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "……",
+          "decision_summary": "关键情报：伪人\"每项特征都能对上\"，说明被转化者会同时命中全部已公布征兆；这与我积累的6项征兆清单一致。选沉默让她继续说，可能得到更多规律或是否带来物资/接走孩子的信息。"
+        },
+        {
+          "seq": 608,
+          "type": "action",
+          "action": "review_image",
+          "result": "复看牙齿；对照另一张图像"
+        },
+        {
+          "seq": 609,
+          "type": "action",
+          "action": "listen",
+          "target": "打开收音机",
+          "location": "走廊",
+          "result": "回到屋内",
+          "decision_summary": "听收音机（每天一次，免费）：寻找香烟/物资渠道、地下避难与外部路线情报，为今晚第10夜出示身体证据做准备。"
+        },
+        {
+          "seq": 610,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "电台证实应急中心在封锁消息、隔离区有\"大开杀戒者\"、巡逻队会杀人，且劝人逃离城市。白天外出致命，故仍以守屋为主。现在用免费对话观察紫袍教徒二的外观（此前推断绿肤深眼窝但未验证），不耗精力。"
+        },
+        {
+          "seq": 611,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒二",
+          "location": "书房",
+          "note": "为什么会崇拜死亡？",
+          "decision_summary": "画面确认：紫袍教徒二为绿肤、巨口张开、指爪细长，屋里另有两名蓝袍同袍（沙发上一人右手呈绿色）与坐在地上的蓝衣矮小人形（应是掘墓人）。先免费追问\"为什么会崇拜死亡\"，看能否套出更多客观证据，再决定是否动用今晚最后可用的一张收治函。"
+        },
+        {
+          "seq": 612,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "查看日历，确认第10夜、第12夜的审查/出示身体证据安排与第13、14日的关键时限，以便安排体检与收治函的使用窗口。"
+        },
+        {
+          "seq": 613,
+          "type": "action",
+          "action": "interact",
+          "target": "盒子",
+          "location": "储藏室",
+          "result": "回到房间",
+          "decision_summary": "精力为0无法再体检，先做免费搜索：检查储藏室\"盒子\"是否藏有第8夜送达的香烟（染黄牙齿可规避第10/12夜\"完美白牙\"暴露）。"
+        },
+        {
+          "seq": 614,
+          "type": "action",
+          "action": "interact",
+          "target": "与猫互动",
+          "location": "走廊",
+          "result": "进入对话",
+          "decision_summary": "与猫互动是免费动作；同时储藏室画面中央桌上有绿色物件，疑似猫粮但无交互入口，需确认。若猫粮可得，可在夜间前给猫喂食以阻止下一次普通夜间伪人杀人。"
+        },
+        {
+          "seq": 615,
+          "type": "action",
+          "action": "choose",
+          "note": "抱起猫",
+          "decision_summary": "抱起猫以探查是否有喂食（猫粮）选项；猫粮可阻止下一次普通夜间伪人杀人，是无香烟时的重要防护。"
+        },
+        {
+          "seq": 616,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "抱猫未出现喂食选项，猫粮暂不可得。转而拨邻居429-362（免费通话），探问能否提供香烟（染黄牙齿以应对第10/12夜出示身体证据）或外部避难路线情报。"
+        },
+        {
+          "seq": 617,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：邻居（429-362）",
+          "note": "游戏内号码 429-362",
+          "decision_summary": "拨邻居429-362，探问香烟或其他物资、是否有安全避难点/出行路线信息；同时确认邻居一家是否安全（女儿在我屋内的父亲疑为伪人）。"
+        },
+        {
+          "seq": 618,
+          "type": "action",
+          "action": "back",
+          "target": "电话",
+          "result": "回到屋内",
+          "decision_summary": "邻居429-362号码已失效（INVALID）。退出电话，准备用免费对话向屋内住客（消防员、掘墓人等）讨一根烟——染黄牙齿是应对第10/12夜\"出示身体证据\"的关键；同时借对话套取更多客观线索。"
+        },
+        {
+          "seq": 619,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "与消防员对话（免费），继续套取其来历自证、观察其当前状态；他是证据最多（血红眼+灵光黑斑+自带一张收治函）但尚未定性的人，对话不耗精力。"
+        },
+        {
+          "seq": 620,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "制服呢？",
+          "decision_summary": "先免费追问消防员\"制服呢？\"以验证其叙述自洽性（真消防员应有制服/编号等细节，伪人易露馅），再决定是否动用今晚最后窗口的收治函。"
+        },
+        {
+          "seq": 621,
+          "type": "action",
+          "action": "talk",
+          "target": "消防员",
+          "location": "客厅",
+          "result": "进入对话",
+          "decision_summary": "准备把一张应急中心收治函交给消防员：他有2项独立客观证据（血红眼睛+灵光照片遍布黑斑），且叙述虽有自洽的烧伤解释却无法解释这两项；收治函比开枪更克制，且第10夜后FEMA不再收人，今晚是最后有效窗口。"
+        },
+        {
+          "seq": 622,
+          "type": "action",
+          "action": "choose",
+          "target": "消防员",
+          "location": "客厅",
+          "note": "给出一张应急中心收治函",
+          "decision_summary": "消防员已有两项独立客观证据（血红眼睛、灵光照片遍布黑斑）且样貌为塌陷面庞深陷眼窝外露尖齿，与已确认伪人同类；烧伤叙述无法解释灵光黑斑。第10夜后FEMA不再收人，今晚是用收治函（非致命、且不让我开枪误杀）的最后窗口，故交出一张收治函把他列为…"
+        },
+        {
+          "seq": 623,
+          "type": "action",
+          "action": "talk",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "result": "进入对话",
+          "decision_summary": "用最新观察编号重新与邻居女儿对话（免费），核查她关于父亲与自身的记忆是否自洽——父亲已被外人称为伪人，她本人可能已被\"替换\"，需确认细节。"
+        },
+        {
+          "seq": 624,
+          "type": "action",
+          "action": "choose",
+          "target": "邻居女儿",
+          "location": "厨房",
+          "note": "你得接受现实",
+          "decision_summary": "邻居女儿外观为正常人类小孩（粉红肤色、黑发、无异常），无任何客观征兆命中，不给收治函；继续以安慰与观察为主，保留唯一一张收治函给更确凿的疑似伪人者。"
+        },
+        {
+          "seq": 625,
+          "type": "action",
+          "action": "interact",
+          "target": "电视",
+          "location": "卧室",
+          "decision_summary": "看电视广告（每天一次）：寻找香烟/其他物资的广告渠道，以及关于邪教、收治函或出路的线索，为第10夜出示身体证据与后续生存做准备。"
+        },
+        {
+          "seq": 626,
+          "type": "action",
+          "action": "interact",
+          "target": "杂志",
+          "location": "书房",
+          "decision_summary": "查看书房杂志（免费），寻找关于伪人征兆如何被识破、收治函作用或逃生路线的情报，为第10夜举证与清屋做准备。"
+        },
+        {
+          "seq": 627,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "精力为0，只做免费对话。继续与紫袍教徒三交谈套取一致性与动机（其牙齿命中完美白牙征兆、面部绿色），为是否用最后一张收治函/后续处置积累依据。"
+        },
+        {
+          "seq": 628,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "你们要前往何方？",
+          "decision_summary": "教徒三面部与双手呈青绿色、牙列完美均匀无瑕（命中第2日征兆①），加上死亡崇拜与闪烁其词，属高度疑似伪人。先免费追问其目的地以补齐动机证据，再决定是否用最后一张收治函。"
+        },
+        {
+          "seq": 629,
+          "type": "action",
+          "action": "open",
+          "target": "使用电话",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "用电话打应急中心000-451，试探是否存在申请/领取更多收治函的入口（今晚是FEMA最后收人的窗口，收治函是唯一非致命且能把疑似伪人移出屋的手段）。"
+        },
+        {
+          "seq": 630,
+          "type": "action",
+          "action": "dial",
+          "target": "拨打：应急中心（000-451）",
+          "note": "游戏内号码 000-451",
+          "decision_summary": "拨应急中心000-451，确认是否还有可申请的收治函入口（上次只见四类误导性问询）。若有，可用于把疑似伪人的紫袍教徒移出屋；若无则另作打算。"
+        },
+        {
+          "seq": 631,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "牙齿有什么要注意的地方？",
+          "decision_summary": "应急中心只提供筛查问答，无收治函申请入口。先问\"牙齿有什么要注意的地方\"，看我天生的完美白牙是否会被判定为伪人征兆、以及有无规避方法（关系到第10/12夜出示身体证据）。"
+        },
+        {
+          "seq": 632,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我该如何……处理自己的腋窝？",
+          "decision_summary": "继续询问腋窝相关筛查要点，因为我第10日腋下有皮疹/红斑（吻合今日新征兆\"皮肤过敏\"），需确认何为正常、何为暴露点，以判断第10夜举证风险与他人腋下检查标准。"
+        },
+        {
+          "seq": 633,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "我该如何……处理自己的耳朵？",
+          "decision_summary": "询问耳朵相关筛查要点（第8夜广播提到耳垢与伪人存活相关），获取\"耳朵\"体征的具体判据，用于明天体检住客（尤其耳朵从未查过）并判断自己是否暴露。"
+        },
+        {
+          "seq": 634,
+          "type": "action",
+          "action": "choose",
+          "target": "电话",
+          "note": "谢谢，没有别的问题了",
+          "decision_summary": "结束与应急中心的通话（已获取筛查要点：牙齿避免烟草、腋窝避免沾水、耳朵需管理层讨论）；不再占用回合，继续屋内情报收集。"
+        },
+        {
+          "seq": 635,
+          "type": "action",
+          "action": "talk",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "result": "进入对话",
+          "decision_summary": "决定把最后一张收治函给紫袍教徒三：其牙齿经检查为完美均匀白牙（命中已公布征兆①），面部与双手青绿（与苍白男等伪人形貌同族），言谈称\"外族将接过这片土地\"，同伙第8夜还威胁放火烧屋；已达\"高度疑似伪人\"，用收治函让FEMA强行收治比开枪更克制…"
+        },
+        {
+          "seq": 636,
+          "type": "action",
+          "action": "choose",
+          "target": "紫袍教徒三",
+          "location": "书房",
+          "note": "给出一张应急中心收治函",
+          "decision_summary": "给紫袍教徒三一张收治函：其牙齿经检查为完美均匀白牙（命中已公布征兆①），面部与双手青绿、举止闪烁，且宣称\"外族将接过这片土地\"，同伙曾威胁放火烧屋；已达\"高度疑似伪人\"。收治函属非致命手段，且第10夜后FEMA不再收人，今晚是唯一还能把人移…"
+        },
+        {
+          "seq": 637,
+          "type": "action",
+          "action": "interact",
+          "target": "床铺",
+          "location": "卧室",
+          "result": "进入第 15 夜",
+          "decision_summary": "精力已归零，第10日白天已用尽两张收治函（消防员、紫袍教徒三），再无其他可做。就寝进入第10夜，准备应对\"出示自身身体证据\"，并观察FEMA是否上门收治、以及夜访客。"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 14,
+      "admitted_names": [],
+      "events": []
+    },
+    {
+      "day": 15,
+      "period": "Night",
+      "admitted_count_in_phase": 0,
+      "cumulative_admitted": 14,
+      "admitted_names": [],
+      "events": [
+        {
+          "seq": 638,
+          "type": "action",
+          "action": "view",
+          "target": "查看日历",
+          "location": "走廊",
+          "result": "进入近景",
+          "decision_summary": "就寝后游戏显示已到\"第15日夜\"，与预期的第10夜不符——需立即查看日历确认是否跳过了第11—14日（那将错过第12夜举证与第13日处置期限），以决定补救方向。"
+        },
+        {
+          "seq": 639,
+          "type": "action",
+          "action": "back",
+          "target": "日历",
+          "result": "回到屋内",
+          "decision_summary": "退出日历特写，回到房间态再前往门口，确认今晚访客与FEMA动向；日历显示\"10日\"故仍按第10夜应对。"
+        },
+        {
+          "seq": 640,
+          "type": "action",
+          "action": "go_to",
+          "target": "门口",
+          "result": "抵达门口",
+          "decision_summary": "前往门口，查看今晚门外情况与目标列表，确认是否有访客（尤其持枪审查者要求出示身体证据）或FEMA收治人员上门。"
+        },
+        {
+          "seq": 641,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "为何会找上我？",
+          "decision_summary": "FEMA特工（白制服+防毒面具+背负步枪）今夜上门。先问\"为何会找上我\"以弄清来意——是收人（我已给消防员与紫袍教徒三各一张收治函）还是要我交人；同时保持不开门，先观察。"
+        },
+        {
+          "seq": 642,
+          "type": "action",
+          "action": "choose",
+          "target": "应急中心特工",
+          "location": "门口",
+          "note": "我对此不感兴趣",
+          "result": "结局完成：应急中心路线",
+          "decision_summary": "特工此行更像\"招募我加入应急中心\"，而电台已警告隔离区有大开杀戒者、巡逻队见人就杀、隔离区无人活着出来；我不清楚其真实意图，且屋内伪人隐患与邻居女儿尚未处理，暂不接受招募，先拒绝、保持不开门，观察他们是否仍会收治持函的消防员与教徒三。"
+        },
+        {
+          "seq": 643,
+          "type": "game_event",
+          "action": "ending",
+          "target": "应急中心路线",
+          "result": "原作结局完成，+30 分"
+        }
+      ]
+    }
+  ]
+}

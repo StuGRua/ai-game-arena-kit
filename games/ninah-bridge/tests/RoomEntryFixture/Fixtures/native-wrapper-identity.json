@@ -1,0 +1,49 @@
+{
+  "source_run": "batch-b5164fb2-6548-49f3-94ab-f6ceb0813e74",
+  "observation": "o475",
+  "requested_target": "t_61f64fd16597",
+  "room": "BigRoom",
+  "person": {
+    "object": "0x1db6fffb5a0",
+    "data": "0x1dafb9a1b40",
+    "original_value": 4,
+    "GetRoom": "0x0",
+    "disabled": "00",
+    "is_inited": "01",
+    "callback": "0x1db70287000",
+    "callback_target": "0x1db7001c540",
+    "target_type": "BigRoom",
+    "button": "0x1db535b67d0",
+    "view": "0x1db7001c7e0",
+    "members": [
+      "0x1db53797630",
+      "0x1db6fffb5a0",
+      "0x1d8c83cf990",
+      "0x1db53793630",
+      "0x1db670bdd80",
+      "0x1db670bda20",
+      "0x1db670675a0",
+      "0x1db6fffbd80",
+      "0x1db53797750",
+      "0x1db5379fa20",
+      "0x1db6fffbc60",
+      "0x1db6fffb990",
+      "0x1db6fff8480",
+      "0x1db5379fc60",
+      "0x1db670bd630"
+    ],
+    "contains": true,
+    "killed_list": "0x1dada87cd80"
+  },
+  "collection_implementation": "Il2CppArrayBase.IndexOf -> System.Object.Equals; generated Unity Object Equals takes Il2CppSystem.Object, not a System.Object override",
+  "failure": {
+    "exception": "Sequence contains no matching element",
+    "method": "RoomEntryAvailability.Owner",
+    "result": {
+      "ok": false,
+      "execution": "unknown",
+      "reason": "NATIVE_HOST_FAILED"
+    }
+  },
+  "boundary": "Read-only snapshot proves native room membership. The exception did not record its managed argument; distinct-wrapper allocation is a deterministic reproduction of the verified library equality semantics."
+}

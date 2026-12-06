@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../NativeBridge/UiTextCache.cs" Link="UiTextCache.cs" />
+    <Compile Include="../../NativeBridge/BridgeDiagnostics.cs" Link="BridgeDiagnostics.cs" />
+    <Compile Include="../../NativeBridge/EndingCompletion.cs" Link="EndingCompletion.cs" />
+    <Compile Include="../../NativeBridge/IdentityRevealPolicy.cs" Link="IdentityRevealPolicy.cs" />
+    <Compile Include="../../NativeBridge/CharacterLabels.cs" Link="CharacterLabels.cs" />
+    <Compile Include="../../NativeBridge/PersonRegistry.cs" Link="PersonRegistry.cs" />
+    <EmbeddedResource Include="../../NativeBridge/calendar-pages.json" LogicalName="Ninah.CalendarPages" />
+    <Compile Include="../../NativeBridge/PlayerTimeReading.cs" Link="PlayerTimeReading.cs" />
+    <Compile Include="../../NativeBridge/PlayerState.cs" Link="PlayerState.cs" />
+    <Compile Include="../../NativeBridge/StateLedger.cs" Link="StateLedger.cs" />
+    <Compile Include="../../NativeBridge/PerceptionBuffer.cs" Link="PerceptionBuffer.cs" />
+    <Compile Include="../../NativeBridge/RadioSignal.cs" Link="RadioSignal.cs" />
+    <Compile Include="../../NativeBridge/AccessPolicy.cs" Link="AccessPolicy.cs" />
+    <Compile Include="../../NativeBridge/Wire.cs" Link="Wire.cs" />
+    <Compile Include="../../NativeBridge/PipeEndpoint.cs" Link="PipeEndpoint.cs" />
+    <Compile Include="../../NativeBridge/ActionReadback.cs" Link="ActionReadback.cs" />
+    <Compile Include="../../NativeBridge/ChoiceHighlight.cs" Link="ChoiceHighlight.cs" />
+    <Compile Include="../../NativeBridge/DayTransitionGate.cs" Link="DayTransitionGate.cs" />
+    <Compile Include="../../NativeBridge/VisitorTransitionGate.cs" Link="VisitorTransitionGate.cs" />
+    <Compile Include="../../NativeBridge/DialogueAdvance.cs" Link="DialogueAdvance.cs" />
+    <Compile Include="../../NativeBridge/DecisionReadiness.cs" Link="DecisionReadiness.cs" />
+    <Compile Include="../../NativeBridge/ConnectionLifecycle.cs" Link="ConnectionLifecycle.cs" />
+    <Compile Include="../../NativeBridge/VisibleInventory.cs" Link="VisibleInventory.cs" />
+    <Compile Include="../../NativeBridge/FridgeInteraction.cs" Link="FridgeInteraction.cs" />
+    <Compile Include="../../NativeBridge/RunSettings.cs" Link="RunSettings.cs" />
+    <Compile Include="../../NativeBridge/CaptureSchedule.cs" Link="CaptureSchedule.cs" />
+    <Compile Include="../../NativeBridge/InspectionFrames.cs" Link="InspectionFrames.cs" />
+    <Compile Include="../../NativeBridge/DirectInteractionPolicy.cs" Link="DirectInteractionPolicy.cs" />
+  </ItemGroup>
+</Project>

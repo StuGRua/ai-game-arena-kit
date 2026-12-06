@@ -1,0 +1,702 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run",
+    "observation",
+    "errors"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "ninah-agent-v2"
+    },
+    "run": {
+      "$ref": "#/$defs/run"
+    },
+    "action": {
+      "$ref": "#/$defs/action"
+    },
+    "observation": {
+      "$ref": "#/$defs/observation"
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/error"
+      }
+    }
+  },
+  "$defs": {
+    "run": {
+      "type": "object",
+      "required": [
+        "status",
+        "ending_completed"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "active",
+            "suspended",
+            "finished"
+          ]
+        },
+        "ending_completed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "action": {
+      "type": "object",
+      "required": [
+        "status",
+        "request"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "completed",
+            "unconfirmed",
+            "refused",
+            "not_dispatched"
+          ]
+        },
+        "request": {
+          "type": "object",
+          "required": [
+            "tool",
+            "args"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "tool": {
+              "type": "string",
+              "pattern": "^mcp__game__game_(?:observe|go_to|choose|interact|back|dial|review_image)$"
+            },
+            "args": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    "error": {
+      "type": "object",
+      "required": [
+        "code",
+        "stage",
+        "message"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "subject": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "player"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "character_id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "character"
+            },
+            "character_id": {
+              "type": "string",
+              "pattern": "^character_[0-9]{3,}$"
+            },
+            "display_name": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "text": {
+      "type": "object",
+      "required": [
+        "kind",
+        "text",
+        "complete"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "dialogue",
+            "subtitle",
+            "label"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "interaction_subject": {
+          "$ref": "#/$defs/subject"
+        },
+        "rendered_events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rendered_event"
+          }
+        }
+      }
+    },
+    "transcript": {
+      "type": "object",
+      "required": [
+        "kind",
+        "text",
+        "complete"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "dialogue",
+            "subtitle",
+            "label"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "o": {
+          "$ref": "#/$defs/observation_alias"
+        },
+        "event_id": {
+          "type": "string"
+        },
+        "interaction_subject": {
+          "$ref": "#/$defs/subject"
+        },
+        "rendered_events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rendered_event"
+          }
+        }
+      }
+    },
+    "recent_event": {
+      "type": "object",
+      "required": [
+        "kind",
+        "text",
+        "complete",
+        "event_id",
+        "captured_ms",
+        "source"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "dialogue",
+            "subtitle",
+            "label"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "complete": {
+          "type": "boolean"
+        },
+        "event_id": {
+          "type": "string"
+        },
+        "captured_ms": {
+          "type": "number"
+        },
+        "source": {
+          "type": "string"
+        },
+        "interaction_subject": {
+          "$ref": "#/$defs/subject"
+        }
+      }
+    },
+    "observation_alias": {
+      "type": "string",
+      "pattern": "^o[0-9]+$"
+    },
+    "place": {
+      "type": "object",
+      "required": [
+        "place_id",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "place_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "option": {
+      "type": "object",
+      "required": [
+        "choice_index",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "choice_index": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "required": [
+        "target_id",
+        "text",
+        "action"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "target_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string"
+        },
+        "action": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_id": {
+          "type": "string",
+          "pattern": "^character_[0-9]{3,}$"
+        },
+        "room": {
+          "type": "string"
+        }
+      }
+    },
+    "dial_option": {
+      "type": "object",
+      "required": [
+        "number",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "number": {
+          "type": "string",
+          "pattern": "^[0-9]{6}$"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "required": [
+        "image_id",
+        "source_o",
+        "captured_ms"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "image_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sign": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tile": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "row": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_o": {
+          "$ref": "#/$defs/observation_alias"
+        },
+        "captured_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "subject": {
+          "$ref": "#/$defs/subject"
+        }
+      }
+    },
+    "change": {
+      "type": "object",
+      "required": [
+        "field",
+        "before",
+        "after"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "field": {
+          "type": "string"
+        },
+        "before": {},
+        "after": {},
+        "delta": {
+          "type": "number"
+        },
+        "source": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "relation": {
+          "type": "string"
+        },
+        "from_observation_id": {
+          "type": "string"
+        },
+        "to_observation_id": {
+          "type": "string"
+        }
+      }
+    },
+    "hint": {
+      "type": "object",
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "energy": {
+      "type": "object",
+      "required": [
+        "read_status"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "read_status": {
+          "enum": [
+            "known",
+            "not_displayed",
+            "not_requested"
+          ]
+        }
+      }
+    },
+    "state": {
+      "type": "object",
+      "required": [
+        "location",
+        "energy",
+        "time",
+        "inventory"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "location": {
+          "type": "object"
+        },
+        "energy": {
+          "$ref": "#/$defs/energy"
+        },
+        "time": {
+          "type": "object"
+        },
+        "inventory": {
+          "type": "object"
+        }
+      }
+    },
+    "current_observation": {
+      "type": "object",
+      "required": [
+        "kind",
+        "status"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "kind": {
+          "const": "current"
+        },
+        "status": {
+          "enum": [
+            "ready",
+            "failed"
+          ]
+        },
+        "image_requested": {
+          "type": "boolean"
+        },
+        "o": {
+          "$ref": "#/$defs/observation_alias"
+        },
+        "view": {
+          "type": "object"
+        },
+        "texts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "transcript": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/transcript"
+          }
+        },
+        "recent_events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/recent_event"
+          }
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/place"
+          }
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/option"
+          }
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/target"
+          }
+        },
+        "can_back": {
+          "type": "boolean"
+        },
+        "dial": {
+          "type": "boolean"
+        },
+        "dial_options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dial_option"
+          }
+        },
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "interaction_subject": {
+          "$ref": "#/$defs/subject"
+        },
+        "inspection_subject": {
+          "$ref": "#/$defs/subject"
+        },
+        "inspection_sign": {
+          "type": "string"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/image"
+          }
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/change"
+          }
+        },
+        "observation_hints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/hint"
+          }
+        },
+        "disposition_updates": {
+          "type": "array"
+        }
+      }
+    },
+    "historical_observation": {
+      "type": "object",
+      "required": [
+        "kind",
+        "status",
+        "historical",
+        "o",
+        "images"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "historical"
+        },
+        "status": {
+          "const": "ready"
+        },
+        "historical": {
+          "const": true
+        },
+        "o": {
+          "$ref": "#/$defs/observation_alias"
+        },
+        "images": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "image_id",
+              "source_o",
+              "captured_ms"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "image_id": {
+                "type": "string"
+              },
+              "source_o": {
+                "$ref": "#/$defs/observation_alias"
+              },
+              "captured_ms": {
+                "type": "number"
+              },
+              "subject": {
+                "$ref": "#/$defs/subject"
+              },
+              "sign": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "historical_failure": {
+      "type": "object",
+      "required": [
+        "kind",
+        "status",
+        "historical",
+        "requested_image_id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "historical"
+        },
+        "status": {
+          "const": "failed"
+        },
+        "historical": {
+          "const": true
+        },
+        "requested_image_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "o": {
+          "$ref": "#/$defs/observation_alias"
+        },
+        "compare_image_id": {
+          "type": "string"
+        }
+      }
+    },
+    "observation": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/current_observation"
+        },
+        {
+          "$ref": "#/$defs/historical_observation"
+        },
+        {
+          "$ref": "#/$defs/historical_failure"
+        }
+      ]
+    },
+    "rendered_event": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "captured_ms",
+        "source"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "type": "string"
+        },
+        "captured_ms": {
+          "type": "number"
+        },
+        "source": {
+          "const": "rendered_text"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Ninah.NativeBridge</AssemblyName>
+  </PropertyGroup>
+  <Target Name="RequireGameReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(NINAH_GAME_DIR)' == ''" Text="Set NINAH_GAME_DIR to a game directory with BepInEx IL2CPP installed." />
+    <Error Condition="'$(NINAH_GAME_DIR)' != '' And (!Exists('$(NINAH_GAME_DIR)/BepInEx/core/BepInEx.Unity.IL2CPP.dll') Or !Exists('$(NINAH_GAME_DIR)/BepInEx/interop/Assembly-CSharp.dll'))"
+           Text="BepInEx IL2CPP and its generated interop assemblies are required under NINAH_GAME_DIR." />
+  </Target>
+  <ItemGroup>
+    <EmbeddedResource Include="calendar-pages.json" LogicalName="Ninah.CalendarPages" />
+    <Reference Include="$(NINAH_GAME_DIR)/BepInEx/core/BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(NINAH_GAME_DIR)/BepInEx/core/BepInEx.Unity.Common.dll" Private="false" />
+    <Reference Include="$(NINAH_GAME_DIR)/BepInEx/core/BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(NINAH_GAME_DIR)/BepInEx/core/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(NINAH_GAME_DIR)/BepInEx/core/Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(NINAH_GAME_DIR)/BepInEx/core/0Harmony.dll" Private="false" />
+    <Reference Include="$(NINAH_GAME_DIR)/BepInEx/interop/*.dll" Private="false" />
+  </ItemGroup>
+</Project>

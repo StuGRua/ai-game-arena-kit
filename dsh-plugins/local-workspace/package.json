@@ -1,0 +1,18 @@
+{
+  "name": "dsh-local-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./provider.mjs",
+    "./local-workspace": "./local-workspace.mjs",
+    "./search-policy": "./search-policy.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
