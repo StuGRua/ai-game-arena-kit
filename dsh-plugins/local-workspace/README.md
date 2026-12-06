@@ -1,22 +1,49 @@
-# DSH 本地工作区
+# DSH 本地路径守卫工作区（`local-workspace`）
 
-在 Node.js 中提供虚拟路径文件工具。`/work` 可读写，`/reference` 与 `/observations` 只读。访问前检查路径与真实父目录。使用本机 Node.js 和 ripgrep，无需 Docker、WSL 或 shell 执行器。
+[← 返回技术套件总览](../../README.md)
 
-## 使用
+纯 Node.js 实现的进程内虚拟工作区插件，让大模型安全地读写个人笔记、检索只读资料和查看工作区图片——**无需 Docker Desktop、无需 WSL、不开放 `bash` 执行器**。
 
-将 [provider.mjs](provider.mjs) 加载到提供 DSH 文件系统与子进程服务的宿主。插件的 `apply(ctx, config)` 需要以下配置，均由宿主提供：
+## 解决什么问题？
 
-| 字段 | 用途 |
-| --- | --- |
-| `runtime` | DSH 安装目录，含 `node_modules/@deepseek-ai/` |
-| `host_root` | 虚拟工作区对应的本地目录 |
-| `directory` | 独立的运行记录目录 |
-| `run_id` | 本次运行标识 |
-| `segment_id` | 可选，会话段标识，默认 `0000` |
-| `rg_path` | 可信 ripgrep 程序的绝对路径。Windows DSH 内置版本可省略此字段 |
+在长程游戏实测（如 04 期《寻找伪人》）中，我们需要让 AI 自己记笔记、翻参考资料，同时必须严格防止模型读到宿主目录或篡改只读文件。本插件在 Node 进程内完成了虚拟路径映射与安全拦截：
 
-子进程提供程序只运行宿主指定的 ripgrep，搜索目标经路径检查，参数限于检索选项。宿主应仅开放文件读写、检索和工作区图片工具。此模块限制 DSH 经过该提供程序的调用，文件目录和宿主配置应由可信使用方控制。
+- **分区权限清晰**：`/work` 可读写（存放玩家笔记），`/reference` 与 `/observations` 强制只读。
+- **防路径逃逸**：每次读写与搜索前均校验路径规范化与 `realpath` 真实父目录，拦截 `..` 穿越、Windows 盘符/UNC 路径、以及指向宿主外部的 `symlink` / `junction`。
+- **安全检索**：通过受控 `ripgrep` 参数白名单执行检索，禁止跟随符号链接，并在输出中剥离宿主机真实盘符路径。
 
-可直接从 [local-workspace.mjs](local-workspace.mjs) 导入 `LocalWorkspace`，传入 `{ directory, workspaceRoot, runId }`，调用 `start()` 后用 `fs(op, args)` 操作虚拟路径，结束时调用 `close()`。
+## 快速接入
 
-在本目录使用 Node.js 20 或更高版本运行 `node --test`。测试只用本地临时文件，无需 DSH 或 ripgrep。
+### 1. 作为 DSH 插件加载（`provider.mjs`）
+
+将 [provider.mjs](provider.mjs) 加载到提供 DSH 文件系统与子进程服务的宿主中，`apply(ctx, config)` 接收以下配置：
+
+| 字段 | 必填 | 用途 |
+| :--- | :-: | :--- |
+| `runtime` | 是 | DSH 安装目录（包含 `node_modules/@deepseek-ai/`） |
+| `host_root` | 是 | 虚拟工作区对应的本地根目录 |
+| `directory` | 是 | 独立的运行记录目录 |
+| `run_id` | 是 | 本次运行标识 |
+| `segment_id` | 否 | 会话段标识，默认 `0000` |
+| `rg_path` | 否 | 可信 `ripgrep` 可执行文件绝对路径（Windows DSH 内置版本可省略） |
+
+### 2. 直接在 Node.js 中调用（`local-workspace.mjs`）
+
+```js
+import { LocalWorkspace } from './local-workspace.mjs'
+
+const ws = new LocalWorkspace({ directory, workspaceRoot, runId })
+await ws.start()
+const content = await ws.fs('read', { path: '/work/notes.md' })
+await ws.close()
+```
+
+## 离线测试
+
+无需安装 DSH 或 `ripgrep`，在当前目录运行（需要 Node.js 20+）：
+
+```powershell
+node --test workspace.test.mjs
+```
+
+覆盖 6 项核心用例：工具白名单校验、读写编辑 Schema、越界/盘符/只读写入拦截、junction/symlink 逃逸拦截、虚拟根重定向拒绝、以及 `rg` 参数与路径剥离校验。
