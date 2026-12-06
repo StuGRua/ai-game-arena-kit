@@ -70,6 +70,13 @@
 
 本仓库开源的是**「插件层 + 游戏动作桥接层 + 提示词与公开数据层」**，完全脱离私有实验编排调度器，可按模块独立接入任意支持 MCP / Named Pipe 或 DSH 插件机制的 Agent：
 
+<div align="center">
+  <img src="docs/architecture.png" alt="AI 游戏竞技场 · 开源技术套件分层解耦架构" width="900" />
+</div>
+
+<details>
+<summary>查看文本版架构图（Mermaid，便于复制或 AI 检索）</summary>
+
 ```mermaid
 flowchart LR
     Model["AI 模型 / 任意 Agent 客户端"]
@@ -101,6 +108,8 @@ flowchart LR
     BS <--> G1
     NINAH <--> G2
 ```
+
+</details>
 
 ---
 
