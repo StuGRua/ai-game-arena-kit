@@ -115,12 +115,13 @@ flowchart LR
 
 ## 节目分期索引
 
-| 期数 | 节目与正片 | 实验内容简介 | 本仓收录（提示词 / 战报） | 对应技术组件 |
+| 期数 | 节目与正片 | 内容简介 | 本仓收录 | 对应技术组件 |
 | :---: | :--- | :--- | :--- | :--- |
 | **01–02** | 洛德战（[BV1ibpq6tE18](https://www.bilibili.com/video/BV1ibpq6tE18)）<br>古兰战（[BV1XYHK6hEc3](https://www.bilibili.com/video/BV1XYHK6hEc3)） | 8 位 AI 限时 / 零阵亡挑战《BLACK SOULS II》高难 Boss，验证早期工具调用与回合制战斗规划 | 提示词与数据自 03 期起收录；前两期立绘见 [BS2 公开素材](https://github.com/StuGRua/ai-game-arena-assets/blob/main/docs/bs2.md) | [blacksouls-mcp](games/blacksouls-mcp/README.md) |
 | **03** | [类魂格林杯](episodes/03-grimm-cup/README.md)<br>（[BV1Nssv6gEHD](https://www.bilibili.com/video/BV1Nssv6gEHD)） | 8 位 AI 在类魂格林竞技场展开 15 场、37 局完整杯赛对抗（ATB 战斗 + 配装构筑 + 跨场记忆） | [提示词与规则](episodes/03-grimm-cup/prompts/) · [构筑池与决策目录](episodes/03-grimm-cup/data/) | [blacksouls-mcp](games/blacksouls-mcp/README.md) |
 | **04** | [寻找伪人](episodes/04-ninah/README.md)<br>（[BV1UL1YzgEXg](https://www.bilibili.com/video/BV1UL1YzgEXg)） | 8 位 AI 完成 14 天末日生存与身份甄别（`mechanics-v3`，禁 SL，支持猫眼视觉观察与私人笔记） | [提示词与工具 Schema](episodes/04-ninah/prompts/) · [结构化战报与 8 席时间线](episodes/04-ninah/data/) | [ninah-bridge](games/ninah-bridge/README.md) · [local-workspace](dsh-plugins/local-workspace/README.md) · [image-context](dsh-plugins/image-context/README.md) |
 | **特别篇** | [TGA 2026 赛前预言](episodes/sp01-tga-2026/README.md)<br>（[BV1PEkkzJEuh](https://www.bilibili.com/video/BV1PEkkzJEuh)） | 12 位 AI 预测 TGA 2026 十大奖项（纯净 23 分制封票），同步上线同款互动预测 Toy | [题面与候选名单](episodes/sp01-tga-2026/prompts/) · [封票与离线复算](episodes/sp01-tga-2026/verification/) | [TGA 2026 获奖预测 Toy](https://www.bilibili.com/toy/tga-2026-ballot/index.html) |
+| **特别篇** | [《当 AI 成为玩家》](episodes/special-astra-live2d/README.md) | GPT-6.3 Astra 的实时立绘与 3D 控制权切换演出 | [网格驱动](episodes/special-astra-live2d/driver/portrait_driver.py) · [舞台与立绘着色器](episodes/special-astra-live2d/shaders/) | Python · ModernGL · GLSL 4.30 |
 
 ---
 
@@ -134,6 +135,7 @@ flowchart LR
 | [`dsh-plugins/image-context`](dsh-plugins/image-context/README.md) | 多模态图像按需卸载插件 | 已消费截图自动降级为文本占位，失败/中断回合保留原图，防止视觉上下文爆炸 | 5/5 项 `node --test` |
 | [`episodes/04-ninah/data`](episodes/04-ninah/README.md) | 04 期 8 席结构化战报 | JSON + CSV 总榜 + 8 位 AI 逐阶段收容人数与 3,494 步操作时间线（中文 MD + JSON） | 全量交叉核对通过 |
 | [`episodes/sp01-tga-2026/verification`](episodes/sp01-tga-2026/README.md) | TGA 2026 公开封票复算 | 12 席结构化票面 + 原答卷 SHA-256 指纹 + 23 分制离线计分脚本 | 6/6 组复算测试通过 |
+| [`episodes/special-astra-live2d`](episodes/special-astra-live2d/README.md) | 特别篇 · GPT-6.3 Astra Live2D 驱动与 3D 舞台着色器 | 109×121 变形网格、音频口型、六表情混合与控制台光线步进 | [单帧预览](episodes/special-astra-live2d/README.md#单帧预览) |
 
 ---
 
